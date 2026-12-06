@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-06T13:38:37.836Z",
+      "updatedAt": "2026-12-06T21:55:34.103Z",
       "matches": [
         {
           "id": "openfootball:447c5ac0b712da0faa1a87aa",
@@ -3849,7 +3849,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-06T13:38:37.836Z",
+      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3858,11 +3858,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-06T13:38:37.836Z",
+      "updatedAt": "2026-12-06T21:55:34.103Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-06T13:38:37.836Z",
+      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-06T07:12:30.982Z",
@@ -3873,7 +3873,7 @@
       "name": "esport_ics · CS2",
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
-      "status": "ok",
+      "status": "error",
       "updatedAt": "2026-12-06T13:38:37.836Z",
       "matches": [
         {
@@ -4494,10 +4494,10 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-06T13:38:37.836Z",
+      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
-      "error": null,
+      "error": "structure",
       "coverageNote": null
     },
     "valorant": {
@@ -4505,22 +4505,8 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-06T13:38:37.836Z",
+      "updatedAt": "2026-12-06T21:55:34.103Z",
       "matches": [
-        {
-          "id": "valorant:pandascore-match-1830774@esport-ics",
-          "sport": "valorant",
-          "league": "VCT - Americas Kickoff: Brazil Qualifier 2027 - Playoffs",
-          "stage": "Grand Final",
-          "home": "2GAME",
-          "away": "ELE",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-06T20:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/2game-esports.ics",
-          "timeZone": "UTC"
-        },
         {
           "id": "valorant:pandascore-match-1838216@esport-ics",
           "sport": "valorant",
@@ -4536,45 +4522,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1844458@esport-ics",
+          "id": "valorant:pandascore-match-1844463@esport-ics",
           "sport": "valorant",
           "league": "Spike Series - Convergence EMEA - DACH 2026 - Playoffs",
-          "stage": "Upper Bracket Semifinals Match 1",
+          "stage": "Upper Bracket Final",
           "home": "CGN",
-          "away": "SGE Vision",
+          "away": "Enisorail",
           "homeLogo": "assets/team-logos/cgn.png",
-          "awayLogo": "assets/team-logos/valorant-eintracht-frankfurt-team-vision.png",
-          "start": "2026-12-06T16:00:00Z",
+          "awayLogo": "assets/team-logos/valorant-enisorail.png",
+          "start": "2026-12-08T18:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/cgn-esports.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1844459@esport-ics",
-          "sport": "valorant",
-          "league": "Spike Series - Convergence EMEA - DACH 2026 - Playoffs",
-          "stage": "Upper Bracket Semifinals Match 2",
-          "home": "GSH",
-          "away": "Enisorail",
-          "homeLogo": "assets/team-logos/valorant-gesichtenhausen.png",
-          "awayLogo": "assets/team-logos/valorant-enisorail.png",
-          "start": "2026-12-06T16:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/enisorail.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1834633@esport-ics",
-          "sport": "valorant",
-          "league": "VCT - EMEA Kickoff: Türkiye - Qualifier 2027 - Playoffs",
-          "stage": "Grand Final",
-          "home": "GS",
-          "away": "EF",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-06T15:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/eternal-fire.ics",
           "timeZone": "UTC"
         },
         {
@@ -4596,10 +4554,10 @@
           "sport": "valorant",
           "league": "Spike Series - Convergence EMEA - DACH 2026 - Playoffs",
           "stage": "Lower Bracket Quarterfinals Match 1",
-          "home": "FRG",
-          "away": "TBD",
-          "homeLogo": "assets/team-logos/frg.webp",
-          "awayLogo": null,
+          "home": "GSH",
+          "away": "FRG",
+          "homeLogo": "assets/team-logos/valorant-gesichtenhausen.png",
+          "awayLogo": "assets/team-logos/frg.webp",
           "start": "2026-12-07T18:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/frg.ics",
@@ -4638,10 +4596,10 @@
           "sport": "valorant",
           "league": "Spike Series - Convergence EMEA - DACH 2026 - Playoffs",
           "stage": "Lower Bracket Quarterfinals Match 2",
-          "home": "HK",
-          "away": "TBD",
-          "homeLogo": "assets/team-logos/hook.webp",
-          "awayLogo": null,
+          "home": "SGE Vision",
+          "away": "HK",
+          "homeLogo": "assets/team-logos/valorant-eintracht-frankfurt-team-vision.png",
+          "awayLogo": "assets/team-logos/hook.webp",
           "start": "2026-12-07T18:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/hook-esport.ics",
@@ -4659,20 +4617,6 @@
           "start": "2026-12-08T08:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/jade-lions.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1825539@esport-ics",
-          "sport": "valorant",
-          "league": "VCT - EMEA Kickoff: Middle East & North Africa Qualifier 2027 - Playoffs",
-          "stage": "Grand Final",
-          "home": "MMM",
-          "away": "NONP",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-06T16:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/mix-my-miks.ics",
           "timeZone": "UTC"
         },
         {
@@ -4733,7 +4677,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-06T13:38:37.836Z",
+      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4744,7 +4688,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-06T13:38:37.836Z",
+      "updatedAt": "2026-12-06T21:55:34.103Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -51131,7 +51075,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-06T13:38:37.836Z",
+      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
