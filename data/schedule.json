@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-06T21:55:34.103Z",
+      "updatedAt": "2026-12-07T03:34:12.867Z",
       "matches": [
         {
           "id": "openfootball:447c5ac0b712da0faa1a87aa",
@@ -3849,7 +3849,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
+      "lastAttemptAt": "2026-12-07T03:34:12.867Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3858,11 +3858,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-06T21:55:34.103Z",
+      "updatedAt": "2026-12-07T03:34:12.867Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
+      "lastAttemptAt": "2026-12-07T03:34:12.867Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-06T07:12:30.982Z",
@@ -4494,7 +4494,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
+      "lastAttemptAt": "2026-12-07T03:34:12.867Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": "structure",
@@ -4505,22 +4505,8 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-06T21:55:34.103Z",
+      "updatedAt": "2026-12-07T03:34:12.867Z",
       "matches": [
-        {
-          "id": "valorant:pandascore-match-1838216@esport-ics",
-          "sport": "valorant",
-          "league": "VCT - Americas Kickoff: LATAM South - Qualifier 2027 - Playoffs",
-          "stage": "Grand Final",
-          "home": "9z",
-          "away": "ELL",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-06T22:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/9z-team.ics",
-          "timeZone": "UTC"
-        },
         {
           "id": "valorant:pandascore-match-1844463@esport-ics",
           "sport": "valorant",
@@ -4561,20 +4547,6 @@
           "start": "2026-12-07T18:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/frg.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1838212@esport-ics",
-          "sport": "valorant",
-          "league": "VCT - Americas Kickoff: LATAM North - Qualifier 2027 - Playoffs",
-          "stage": "Grand Final",
-          "home": "Leones",
-          "away": "FEO",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-06T22:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/fuego.ics",
           "timeZone": "UTC"
         },
         {
@@ -4648,20 +4620,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1830684@esport-ics",
-          "sport": "valorant",
-          "league": "VCT - Americas Kickoff: North America Qualifier 2027 - Playoffs",
-          "stage": "Grand Final",
-          "home": "YFP",
-          "away": "SRB",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-06T22:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/shopify-rebellion-black.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "valorant:pandascore-match-1856025@esport-ics",
           "sport": "valorant",
           "league": "VCT - Pacific Kickoff: Southeast Asia - Qualifier 2027 - Playoffs",
@@ -4677,7 +4635,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
+      "lastAttemptAt": "2026-12-07T03:34:12.867Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4688,7 +4646,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-06T21:55:34.103Z",
+      "updatedAt": "2026-12-07T03:34:12.867Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -51075,7 +51033,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-06T21:55:34.103Z",
+      "lastAttemptAt": "2026-12-07T03:34:12.867Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
