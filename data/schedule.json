@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-08T05:07:20.158Z",
+      "updatedAt": "2026-12-08T18:41:42.958Z",
       "matches": [
         {
           "id": "openfootball:447c5ac0b712da0faa1a87aa",
@@ -3849,7 +3849,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-08T05:07:20.158Z",
+      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3858,15 +3858,15 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-08T05:07:20.158Z",
+      "updatedAt": "2026-12-08T18:41:42.958Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-08T05:07:20.158Z",
+      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
       "error": null,
       "availability": "empty",
-      "upstreamLastModified": "2026-12-07T07:47:54.601Z",
-      "upstreamGeneratedAt": "2026-12-07T07:47:54.601Z",
+      "upstreamLastModified": "2026-12-08T10:46:16.019Z",
+      "upstreamGeneratedAt": "2026-12-08T10:46:16.019Z",
       "coverageNote": null
     },
     "cs2": {
@@ -3874,27 +3874,13 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-08T05:07:20.158Z",
+      "updatedAt": "2026-12-08T18:41:42.958Z",
       "matches": [
-        {
-          "id": "cs2:pandascore-match-1858436@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Europe Cup #14 season 52 2026 - Group D",
-          "stage": "Decider Match",
-          "home": "PRIV",
-          "away": "33",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T14:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/33.ics",
-          "timeZone": "UTC"
-        },
         {
           "id": "cs2:pandascore-match-1859174@esport-ics",
           "sport": "cs2",
           "league": "Gamers Club Liga Série A - December 2026 - Playoffs",
-          "stage": "Quarterfinal 2",
+          "stage": "Quarterfinal 1",
           "home": "LN",
           "away": "840",
           "homeLogo": null,
@@ -3905,31 +3891,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1848557@esport-ics",
+          "id": "cs2:pandascore-match-1848564@esport-ics",
           "sport": "cs2",
           "league": "ESL Challenger League - Oceania Cup #4 season 52 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
+          "stage": "Lower Bracket Final",
           "home": "Abyssal",
-          "away": "GZ",
+          "away": "RSTR",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-08T10:00:00Z",
+          "start": "2026-12-09T10:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/abyssal.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1858421@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Europe Cup #14 season 52 2026 - Group A",
-          "stage": "Decider Match",
-          "home": "INF",
-          "away": "ACE",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T14:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/acend.ics",
           "timeZone": "UTC"
         },
         {
@@ -3950,7 +3922,7 @@
           "id": "cs2:pandascore-match-1859173@esport-ics",
           "sport": "cs2",
           "league": "Gamers Club Liga Série A - December 2026 - Playoffs",
-          "stage": "Quarterfinal 1",
+          "stage": "Quarterfinal 2",
           "home": "ALKA",
           "away": "TDM",
           "homeLogo": null,
@@ -3958,20 +3930,6 @@
           "start": "2026-12-08T21:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/alka-gaming.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1848629@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Asia Cup #4 season 52 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
-          "home": "TYLOO",
-          "away": "AVG",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T14:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/avengers.ics",
           "timeZone": "UTC"
         },
         {
@@ -4031,20 +3989,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1832147@esport-ics",
-          "sport": "cs2",
-          "league": "CCT Europe - Series #16 2026 - Group Stage",
-          "stage": "Round 4",
-          "home": "BTF",
-          "away": "DNT",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T18:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/butterfly.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1854533@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Season 11 2026 - Group A",
@@ -4056,6 +4000,20 @@
           "start": "2026-12-09T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/cddx.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1822934@esport-ics",
+          "sport": "cs2",
+          "league": "CROSSFIRE - Season 7 2026 - Playoffs",
+          "stage": "Lower Bracket Final",
+          "home": "MARS",
+          "away": "DTN",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-10T23:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/detonate.ics",
           "timeZone": "UTC"
         },
         {
@@ -4101,15 +4059,15 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1852554@esport-ics",
+          "id": "cs2:pandascore-match-1852555@esport-ics",
           "sport": "cs2",
           "league": "United21 - Season 59 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "TTBS",
+          "stage": "Lower Bracket Final",
+          "home": "STA",
           "away": "EAC",
           "homeLogo": null,
           "awayLogo": "assets/team-logos/cs2-esport-academy-copenhagen.png",
-          "start": "2026-12-08T11:30:00Z",
+          "start": "2026-12-09T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/esport-academy-copenhagen.ics",
           "timeZone": "UTC"
@@ -4171,15 +4129,15 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1854546@esport-ics",
+          "id": "cs2:pandascore-match-1854549@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Season 11 2026 - Group D",
-          "stage": "Stage TBD",
+          "stage": "Winners match",
           "home": "G2.A",
-          "away": "Spirit Academy Green",
+          "away": "TBD",
           "homeLogo": "assets/team-logos/cs2-g2-ares.png",
           "awayLogo": null,
-          "start": "2026-12-08T09:00:00Z",
+          "start": "2026-12-12T11:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/g2-ares.ics",
           "timeZone": "UTC"
@@ -4213,45 +4171,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1832148@esport-ics",
+          "id": "cs2:pandascore-match-1848565@esport-ics",
           "sport": "cs2",
-          "league": "CCT Europe - Series #16 2026 - Group Stage",
-          "stage": "Round 4",
-          "home": "HT",
-          "away": "SPE",
+          "league": "ESL Challenger League - Oceania Cup #4 season 52 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "GZ",
+          "away": "TBD",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-08T15:00:00Z",
+          "start": "2026-12-10T10:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/hype-tech.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1858426@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Europe Cup #14 season 52 2026 - Group B",
-          "stage": "Decider Match",
-          "home": "IC.A",
-          "away": "NEM",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T14:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/inner-circle-academy.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1848641@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Asia Cup #4 season 52 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "KG",
-          "away": "WXM",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T14:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/kaleido-gaming.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/ground-zero.ics",
           "timeZone": "UTC"
         },
         {
@@ -4269,87 +4199,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1858431@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Europe Cup #14 season 52 2026 - Group C",
-          "stage": "Decider Match",
-          "home": "LC",
-          "away": "WBT.A",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T14:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/lazer-cats.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1832146@esport-ics",
-          "sport": "cs2",
-          "league": "CCT Europe - Series #16 2026 - Group Stage",
-          "stage": "Round 4",
-          "home": "Nice Try",
-          "away": "Leo",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T12:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/leo-team.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1848563@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Oceania Cup #4 season 52 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "RSTR",
-          "away": "MandL",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T10:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/markandlarry.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1822934@esport-ics",
-          "sport": "cs2",
-          "league": "CROSSFIRE - Season 7 2026 - Playoffs",
-          "stage": "Lower Bracket Final",
-          "home": "MARS",
-          "away": "TBD",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-10T01:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/marsborne.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1854547@esport-ics",
-          "sport": "cs2",
-          "league": "European Pro League - Season 11 2026 - Group D",
-          "stage": "Stage TBD",
-          "home": "NAVI.J",
-          "away": "PRE",
-          "homeLogo": "assets/team-logos/cs2-navi-junior.png",
-          "awayLogo": "assets/team-logos/cs2-prestige.png",
-          "start": "2026-12-08T11:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/navi-junior.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1848687@esport-ics",
           "sport": "cs2",
           "league": "ESL Challenger League - North America Cup #4 season 52 2026 - Playoffs",
           "stage": "Lower Bracket Semifinal",
           "home": "OT",
-          "away": "TBD",
+          "away": "MARS",
           "homeLogo": null,
           "awayLogo": null,
           "start": "2026-12-09T02:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/overtake-sector.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/marsborne.ics",
           "timeZone": "UTC"
         },
         {
@@ -4403,23 +4263,23 @@
           "away": "TLPR",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-09T09:00:00Z",
+          "start": "2026-12-09T11:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/spectre-esports.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1852549@esport-ics",
+          "id": "cs2:pandascore-match-1854548@esport-ics",
           "sport": "cs2",
-          "league": "United21 - Season 59 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
-          "home": "STA",
-          "away": "PCIFIC",
+          "league": "European Pro League - Season 11 2026 - Group D",
+          "stage": "Elimination match",
+          "home": "Spirit Academy Green",
+          "away": "TBD",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-08T09:00:00Z",
+          "start": "2026-12-12T09:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/state.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/spirit-academy-green.ics",
           "timeZone": "UTC"
         },
         {
@@ -4435,10 +4295,24 @@
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/the-one.ics",
           "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1852556@esport-ics",
+          "sport": "cs2",
+          "league": "United21 - Season 59 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "PCIFIC",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-10T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/wraith-pcific.ics",
+          "timeZone": "UTC"
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-08T05:07:20.158Z",
+      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4449,7 +4323,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-08T05:07:20.158Z",
+      "updatedAt": "2026-12-08T18:41:42.958Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1859184@esport-ics",
@@ -4466,45 +4340,59 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1844463@esport-ics",
+          "id": "valorant:pandascore-match-1858254@esport-ics",
           "sport": "valorant",
-          "league": "Spike Series - Convergence EMEA - DACH 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
-          "home": "CGN",
-          "away": "Enisorail",
-          "homeLogo": "assets/team-logos/cgn.png",
-          "awayLogo": "assets/team-logos/valorant-enisorail.png",
-          "start": "2026-12-08T18:00:00Z",
+          "league": "VALORANT Radiant International Invitational - 2026 - Playoffs",
+          "stage": "Semifinal 2",
+          "home": "AG",
+          "away": "VIT",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-11T09:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/cgn-esports.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/all-gamers.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1856027@esport-ics",
+          "id": "valorant:pandascore-match-1861230@esport-ics",
+          "sport": "valorant",
+          "league": "VCT - Americas Kickoff: Last Chance Qualifier 2027 - Group Stage",
+          "stage": "Stage TBD",
+          "home": "YFP",
+          "away": "ELE",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-17T18:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/elevate.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1861232@esport-ics",
+          "sport": "valorant",
+          "league": "VCT - Americas Kickoff: Last Chance Qualifier 2027 - Group Stage",
+          "stage": "Stage TBD",
+          "home": "TBD",
+          "away": "ELE",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-18T00:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/elevate.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1856030@esport-ics",
           "sport": "valorant",
           "league": "VCT - Pacific Kickoff: Southeast Asia - Qualifier 2027 - Playoffs",
-          "stage": "Upper Bracket Quarterfinal 3",
+          "stage": "Upper Bracket Semifinal 2",
           "home": "FCY",
-          "away": "M&M",
+          "away": "JL",
           "homeLogo": "assets/team-logos/valorant-fancy-united.png",
           "awayLogo": null,
-          "start": "2026-12-08T06:00:00Z",
+          "start": "2026-12-09T06:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/fancy-united.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1844462@esport-ics",
-          "sport": "valorant",
-          "league": "Spike Series - Convergence EMEA - DACH 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "GSH",
-          "away": "SGE Vision",
-          "homeLogo": "assets/team-logos/valorant-gesichtenhausen.png",
-          "awayLogo": "assets/team-logos/valorant-eintracht-frankfurt-team-vision.png",
-          "start": "2026-12-08T18:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/gesichtenhausen.ics",
           "timeZone": "UTC"
         },
         {
@@ -4522,17 +4410,31 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1856028@esport-ics",
+          "id": "valorant:pandascore-match-1858253@esport-ics",
+          "sport": "valorant",
+          "league": "VALORANT Radiant International Invitational - 2026 - Playoffs",
+          "stage": "Semifinal 1",
+          "home": "LEV",
+          "away": "TE",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-10T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/leviatan-esports.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1856033@esport-ics",
           "sport": "valorant",
           "league": "VCT - Pacific Kickoff: Southeast Asia - Qualifier 2027 - Playoffs",
-          "stage": "Upper Bracket Quarterfinal 4",
-          "home": "JL",
+          "stage": "Lower Bracket Round 1 Match 2",
+          "home": "M&M",
           "away": "SPE",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-08T08:00:00Z",
+          "start": "2026-12-09T10:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/jade-lions.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/m-m.ics",
           "timeZone": "UTC"
         },
         {
@@ -4550,15 +4452,15 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1856029@esport-ics",
+          "id": "valorant:pandascore-match-1856035@esport-ics",
           "sport": "valorant",
           "league": "VCT - Pacific Kickoff: Southeast Asia - Qualifier 2027 - Playoffs",
-          "stage": "Upper Bracket Semifinal 1",
-          "home": "XE",
-          "away": "OAS",
-          "homeLogo": null,
-          "awayLogo": "assets/team-logos/valorant-oasis-gaming.png",
-          "start": "2026-12-08T10:00:00Z",
+          "stage": "Lower Bracket Quarterfinal 2",
+          "home": "OAS",
+          "away": "TBD",
+          "homeLogo": "assets/team-logos/valorant-oasis-gaming.png",
+          "awayLogo": null,
+          "start": "2026-12-10T10:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/oasis-gaming.ics",
           "timeZone": "UTC"
@@ -4576,10 +4478,38 @@
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/scarz.ics",
           "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1856031@esport-ics",
+          "sport": "valorant",
+          "league": "VCT - Pacific Kickoff: Southeast Asia - Qualifier 2027 - Playoffs",
+          "stage": "Upper Bracket Final",
+          "home": "XE",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-11T08:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/xipto-esports.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1861231@esport-ics",
+          "sport": "valorant",
+          "league": "VCT - Americas Kickoff: Last Chance Qualifier 2027 - Group Stage",
+          "stage": "Stage TBD",
+          "home": "TBD",
+          "away": "YFP",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-17T21:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/yfp-gaming.ics",
+          "timeZone": "UTC"
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-08T05:07:20.158Z",
+      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4590,7 +4520,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-08T05:07:20.158Z",
+      "updatedAt": "2026-12-08T18:41:42.958Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -4865,6 +4795,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868560",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Boston Red Sox",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-111.png",
+          "start": "2027-02-20T18:05:00.000Z",
+          "sourceDate": "2027-02-20",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868560",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868568",
           "sport": "baseball",
           "league": "MLB",
@@ -5041,22 +4987,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868560",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Boston Red Sox",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-111.png",
-          "start": null,
-          "sourceDate": "2027-02-20",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868560",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868328",
           "sport": "baseball",
           "league": "MLB",
@@ -5134,6 +5064,22 @@
           "sourceDate": "2027-02-21",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868562",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868554",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Baltimore Orioles",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-110.png",
+          "start": "2027-02-21T18:05:00.000Z",
+          "sourceDate": "2027-02-21",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868554",
           "timeZone": "UTC"
         },
         {
@@ -5294,22 +5240,6 @@
           "sourceDate": "2027-02-21",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868336",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868554",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Baltimore Orioles",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": null,
-          "sourceDate": "2027-02-21",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868554",
           "timeZone": "UTC"
         },
         {
@@ -5665,6 +5595,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868533",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "New York Yankees",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-147.png",
+          "start": "2027-02-23T18:05:00.000Z",
+          "sourceDate": "2027-02-23",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868533",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868534",
           "sport": "baseball",
           "league": "MLB",
@@ -5822,22 +5768,6 @@
           "sourceDate": "2027-02-23",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868542",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868533",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "New York Yankees",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-147.png",
-          "start": null,
-          "sourceDate": "2027-02-23",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868533",
           "timeZone": "UTC"
         },
         {
@@ -6113,6 +6043,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868523",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Minnesota Twins",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-142.png",
+          "start": "2027-02-25T18:05:00.000Z",
+          "sourceDate": "2027-02-25",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868523",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868525",
           "sport": "baseball",
           "league": "MLB",
@@ -6286,22 +6232,6 @@
           "sourceDate": "2027-02-25",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868524",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868523",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Minnesota Twins",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-142.png",
-          "start": null,
-          "sourceDate": "2027-02-25",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868523",
           "timeZone": "UTC"
         },
         {
@@ -6641,6 +6571,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868515",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Pittsburgh Pirates",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-134.png",
+          "start": "2027-02-27T18:05:00.000Z",
+          "sourceDate": "2027-02-27",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868515",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868503",
           "sport": "baseball",
           "league": "MLB",
@@ -6798,22 +6744,6 @@
           "sourceDate": "2027-02-27",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868280",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868515",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Pittsburgh Pirates",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-134.png",
-          "start": null,
-          "sourceDate": "2027-02-27",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868515",
           "timeZone": "UTC"
         },
         {
@@ -7137,6 +7067,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868499",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Minnesota Twins",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-142.png",
+          "start": "2027-03-01T18:05:00.000Z",
+          "sourceDate": "2027-03-01",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868499",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868491",
           "sport": "baseball",
           "league": "MLB",
@@ -7246,22 +7192,6 @@
           "sourceDate": "2027-03-01",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868501",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868499",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Minnesota Twins",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-142.png",
-          "start": null,
-          "sourceDate": "2027-03-01",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868499",
           "timeZone": "UTC"
         },
         {
@@ -7665,6 +7595,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868463",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Baltimore Orioles",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-110.png",
+          "start": "2027-03-04T18:05:00.000Z",
+          "sourceDate": "2027-03-04",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868463",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868484",
           "sport": "baseball",
           "league": "MLB",
@@ -7841,22 +7787,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868463",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Baltimore Orioles",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": null,
-          "sourceDate": "2027-03-04",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868463",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868473",
           "sport": "baseball",
           "league": "MLB",
@@ -7902,6 +7832,22 @@
           "sourceDate": "2027-03-05",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868469",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868470",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Boston Red Sox",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-111.png",
+          "start": "2027-03-05T18:05:00.000Z",
+          "sourceDate": "2027-03-05",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868470",
           "timeZone": "UTC"
         },
         {
@@ -8062,22 +8008,6 @@
           "sourceDate": "2027-03-05",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868246",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868470",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Boston Red Sox",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-111.png",
-          "start": null,
-          "sourceDate": "2027-03-05",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868470",
           "timeZone": "UTC"
         },
         {
@@ -8673,6 +8603,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868440",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Baltimore Orioles",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-110.png",
+          "start": "2027-03-08T18:05:00.000Z",
+          "sourceDate": "2027-03-08",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868440",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868435",
           "sport": "baseball",
           "league": "MLB",
@@ -8801,22 +8747,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868440",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Baltimore Orioles",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": null,
-          "sourceDate": "2027-03-08",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868440",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868439",
           "sport": "baseball",
           "league": "MLB",
@@ -8878,6 +8808,22 @@
           "sourceDate": "2027-03-09",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868446",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868443",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Philadelphia Phillies",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-143.png",
+          "start": "2027-03-09T18:05:00.000Z",
+          "sourceDate": "2027-03-09",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868443",
           "timeZone": "UTC"
         },
         {
@@ -9022,22 +8968,6 @@
           "sourceDate": "2027-03-09",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868442",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868443",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Philadelphia Phillies",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-143.png",
-          "start": null,
-          "sourceDate": "2027-03-09",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868443",
           "timeZone": "UTC"
         },
         {
@@ -9537,6 +9467,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868410",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Atlanta Braves",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-144.png",
+          "start": "2027-03-12T18:05:00.000Z",
+          "sourceDate": "2027-03-12",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868410",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868187",
           "sport": "baseball",
           "league": "MLB",
@@ -9678,22 +9624,6 @@
           "sourceDate": "2027-03-12",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868186",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868410",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Atlanta Braves",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-144.png",
-          "start": null,
-          "sourceDate": "2027-03-12",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868410",
           "timeZone": "UTC"
         },
         {
@@ -10017,6 +9947,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868399",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Pittsburgh Pirates",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-134.png",
+          "start": "2027-03-14T17:05:00.000Z",
+          "sourceDate": "2027-03-14",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868399",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868396",
           "sport": "baseball",
           "league": "MLB",
@@ -10206,22 +10152,6 @@
           "sourceDate": "2027-03-14",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868405",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868399",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Pittsburgh Pirates",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-134.png",
-          "start": null,
-          "sourceDate": "2027-03-14",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868399",
           "timeZone": "UTC"
         },
         {
@@ -10497,6 +10427,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868389",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Atlanta Braves",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-144.png",
+          "start": "2027-03-16T17:05:00.000Z",
+          "sourceDate": "2027-03-16",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868389",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868382",
           "sport": "baseball",
           "league": "MLB",
@@ -10606,22 +10552,6 @@
           "sourceDate": "2027-03-16",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868159",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868389",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Atlanta Braves",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-144.png",
-          "start": null,
-          "sourceDate": "2027-03-16",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868389",
           "timeZone": "UTC"
         },
         {
@@ -11393,6 +11323,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868358",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Toronto Blue Jays",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-141.png",
+          "start": "2027-03-20T17:05:00.000Z",
+          "sourceDate": "2027-03-20",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868358",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868354",
           "sport": "baseball",
           "league": "MLB",
@@ -11550,22 +11496,6 @@
           "sourceDate": "2027-03-20",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868120",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868358",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Toronto Blue Jays",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-141.png",
-          "start": null,
-          "sourceDate": "2027-03-20",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868358",
           "timeZone": "UTC"
         },
         {
@@ -50977,7 +50907,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-08T05:07:20.158Z",
+      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
