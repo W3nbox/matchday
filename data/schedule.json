@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-08T18:41:42.958Z",
+      "updatedAt": "2026-12-09T04:51:23.556Z",
       "matches": [
         {
           "id": "openfootball:447c5ac0b712da0faa1a87aa",
@@ -3849,7 +3849,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
+      "lastAttemptAt": "2026-12-09T04:51:23.556Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3858,11 +3858,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-08T18:41:42.958Z",
+      "updatedAt": "2026-12-09T04:51:23.556Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
+      "lastAttemptAt": "2026-12-09T04:51:23.556Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-08T10:46:16.019Z",
@@ -3874,18 +3874,32 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-08T18:41:42.958Z",
+      "updatedAt": "2026-12-09T04:51:23.556Z",
       "matches": [
         {
-          "id": "cs2:pandascore-match-1859174@esport-ics",
+          "id": "cs2:pandascore-match-1858442@esport-ics",
           "sport": "cs2",
-          "league": "Gamers Club Liga Série A - December 2026 - Playoffs",
-          "stage": "Quarterfinal 1",
-          "home": "LN",
-          "away": "840",
+          "league": "ESL Challenger League - Europe Cup #14 season 52 2026 - Playoffs",
+          "stage": "Semifinal 2",
+          "home": "MGC",
+          "away": "33",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-08T19:00:00Z",
+          "start": "2026-12-09T14:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/33.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1859177@esport-ics",
+          "sport": "cs2",
+          "league": "Gamers Club Liga Série A - December 2026 - Playoffs",
+          "stage": "Semifinal 1",
+          "home": "840",
+          "away": "ALKA",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-10T19:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/840.ics",
           "timeZone": "UTC"
@@ -3919,45 +3933,31 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1859173@esport-ics",
+          "id": "cs2:pandascore-match-1848642@esport-ics",
           "sport": "cs2",
-          "league": "Gamers Club Liga Série A - December 2026 - Playoffs",
-          "stage": "Quarterfinal 2",
-          "home": "ALKA",
-          "away": "TDM",
+          "league": "ESL Challenger League - Asia Cup #4 season 52 2026 - Playoffs",
+          "stage": "Lower Bracket Final",
+          "home": "AVG",
+          "away": "WXM",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-08T21:30:00Z",
+          "start": "2026-12-09T14:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/alka-gaming.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/avengers.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1846625@esport-ics",
+          "id": "cs2:pandascore-match-1846628@esport-ics",
           "sport": "cs2",
           "league": "ESEA - Advanced Europe season 59 2026 - Playoffs",
-          "stage": "Lower bracket round 4 match 2",
-          "home": "OBOYS",
-          "away": "B8.A",
-          "homeLogo": "assets/team-logos/cs2-oldboys.png",
-          "awayLogo": "assets/team-logos/cs2-b8-academy.png",
-          "start": "2026-12-08T19:00:00Z",
+          "stage": "Lower bracket quarterfinal 1",
+          "home": "B8.A",
+          "away": "TBD",
+          "homeLogo": "assets/team-logos/cs2-b8-academy.png",
+          "awayLogo": null,
+          "start": "2026-12-11T19:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/b8-academy.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1848605@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - South America Cup #4 season 52 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "DEN",
-          "away": "BAR",
-          "homeLogo": "assets/team-logos/cs2-dendele-cs.png",
-          "awayLogo": null,
-          "start": "2026-12-08T22:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/barca.ics",
           "timeZone": "UTC"
         },
         {
@@ -4000,6 +4000,20 @@
           "start": "2026-12-09T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/cddx.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1848606@esport-ics",
+          "sport": "cs2",
+          "league": "ESL Challenger League - South America Cup #4 season 52 2026 - Playoffs",
+          "stage": "Lower Bracket Final",
+          "home": "paiN",
+          "away": "DEN",
+          "homeLogo": null,
+          "awayLogo": "assets/team-logos/cs2-dendele-cs.png",
+          "start": "2026-12-09T22:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/dendele-cs.ics",
           "timeZone": "UTC"
         },
         {
@@ -4134,9 +4148,9 @@
           "league": "European Pro League - Season 11 2026 - Group D",
           "stage": "Winners match",
           "home": "G2.A",
-          "away": "TBD",
+          "away": "PRE",
           "homeLogo": "assets/team-logos/cs2-g2-ares.png",
-          "awayLogo": null,
+          "awayLogo": "assets/team-logos/cs2-prestige.png",
           "start": "2026-12-12T11:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/g2-ares.ics",
@@ -4185,45 +4199,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1848674@esport-ics",
+          "id": "cs2:pandascore-match-1854548@esport-ics",
           "sport": "cs2",
-          "league": "ESL Challenger League - North America Cup #4 season 52 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
-          "home": "VOCA",
-          "away": "LAG",
+          "league": "European Pro League - Season 11 2026 - Group D",
+          "stage": "Elimination match",
+          "home": "Spirit Academy Green",
+          "away": "NAVI.J",
           "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-09T02:00:00Z",
+          "awayLogo": "assets/team-logos/cs2-navi-junior.png",
+          "start": "2026-12-12T09:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/lag-gaming.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1848687@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - North America Cup #4 season 52 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "OT",
-          "away": "MARS",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-09T02:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/marsborne.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1848592@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - South America Cup #4 season 52 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
-          "home": "SHIN",
-          "away": "paiN",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-08T22:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/pain.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/navi-junior.ics",
           "timeZone": "UTC"
         },
         {
@@ -4255,6 +4241,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1848607@esport-ics",
+          "sport": "cs2",
+          "league": "ESL Challenger League - South America Cup #4 season 52 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "SHIN",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-10T22:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/shinden.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1854534@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Season 11 2026 - Group A",
@@ -4269,17 +4269,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1854548@esport-ics",
+          "id": "cs2:pandascore-match-1858441@esport-ics",
           "sport": "cs2",
-          "league": "European Pro League - Season 11 2026 - Group D",
-          "stage": "Elimination match",
-          "home": "Spirit Academy Green",
-          "away": "TBD",
+          "league": "ESL Challenger League - Europe Cup #14 season 52 2026 - Playoffs",
+          "stage": "Semifinal 1",
+          "home": "WBT.A",
+          "away": "NEM",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-12T09:00:00Z",
+          "start": "2026-12-09T14:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/spirit-academy-green.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-nemesis.ics",
           "timeZone": "UTC"
         },
         {
@@ -4294,6 +4294,20 @@
           "start": "2026-12-11T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/the-one.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1848643@esport-ics",
+          "sport": "cs2",
+          "league": "ESL Challenger League - Asia Cup #4 season 52 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "TYLOO",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-10T14:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/tyloo.ics",
           "timeZone": "UTC"
         },
         {
@@ -4312,7 +4326,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
+      "lastAttemptAt": "2026-12-09T04:51:23.556Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4323,7 +4337,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-08T18:41:42.958Z",
+      "updatedAt": "2026-12-09T04:51:23.556Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1859184@esport-ics",
@@ -4354,6 +4368,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "valorant:pandascore-match-1844465@esport-ics",
+          "sport": "valorant",
+          "league": "Spike Series - Convergence EMEA - DACH 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "CGN",
+          "away": "TBD",
+          "homeLogo": "assets/team-logos/cgn.png",
+          "awayLogo": null,
+          "start": "2026-12-13T16:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/cgn-esports.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "valorant:pandascore-match-1861230@esport-ics",
           "sport": "valorant",
           "league": "VCT - Americas Kickoff: Last Chance Qualifier 2027 - Group Stage",
@@ -4379,6 +4407,20 @@
           "start": "2026-12-18T00:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/elevate.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1844464@esport-ics",
+          "sport": "valorant",
+          "league": "Spike Series - Convergence EMEA - DACH 2026 - Playoffs",
+          "stage": "Lower Bracket Final",
+          "home": "Enisorail",
+          "away": "GSH",
+          "homeLogo": "assets/team-logos/valorant-enisorail.png",
+          "awayLogo": "assets/team-logos/valorant-gesichtenhausen.png",
+          "start": "2026-12-09T18:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/enisorail.ics",
           "timeZone": "UTC"
         },
         {
@@ -4509,7 +4551,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
+      "lastAttemptAt": "2026-12-09T04:51:23.556Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4520,7 +4562,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-08T18:41:42.958Z",
+      "updatedAt": "2026-12-09T04:51:23.556Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -4632,6 +4674,22 @@
           "sourceDate": "2027-02-19",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868341",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868344",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Cleveland Guardians",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-114.png",
+          "start": "2027-02-19T20:05:00.000Z",
+          "sourceDate": "2027-02-19",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868344",
           "timeZone": "UTC"
         },
         {
@@ -4760,22 +4818,6 @@
           "sourceDate": "2027-02-19",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868570",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868344",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Cleveland Guardians",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-114.png",
-          "start": null,
-          "sourceDate": "2027-02-19",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868344",
           "timeZone": "UTC"
         },
         {
@@ -4939,6 +4981,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868332",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "San Francisco Giants",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-137.png",
+          "start": "2027-02-20T20:05:00.000Z",
+          "sourceDate": "2027-02-20",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868332",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868339",
           "sport": "baseball",
           "league": "MLB",
@@ -5016,22 +5074,6 @@
           "sourceDate": "2027-02-20",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868331",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868332",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "San Francisco Giants",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-137.png",
-          "start": null,
-          "sourceDate": "2027-02-20",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868332",
           "timeZone": "UTC"
         },
         {
@@ -5227,6 +5269,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868318",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Chicago White Sox",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-145.png",
+          "start": "2027-02-21T20:05:00.000Z",
+          "sourceDate": "2027-02-21",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868318",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868336",
           "sport": "baseball",
           "league": "MLB",
@@ -5256,22 +5314,6 @@
           "sourceDate": "2027-02-21",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868563",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868318",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Chicago White Sox",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-145.png",
-          "start": null,
-          "sourceDate": "2027-02-21",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868318",
           "timeZone": "UTC"
         },
         {
@@ -5384,6 +5426,22 @@
           "sourceDate": "2027-02-22",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868545",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868314",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Kansas City Royals",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-118.png",
+          "start": "2027-02-22T20:05:00.000Z",
+          "sourceDate": "2027-02-22",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868314",
           "timeZone": "UTC"
         },
         {
@@ -5512,22 +5570,6 @@
           "sourceDate": "2027-02-22",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868550",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868314",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Kansas City Royals",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-118.png",
-          "start": null,
-          "sourceDate": "2027-02-22",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868314",
           "timeZone": "UTC"
         },
         {
@@ -5707,6 +5749,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868307",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Milwaukee Brewers",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-158.png",
+          "start": "2027-02-23T20:05:00.000Z",
+          "sourceDate": "2027-02-23",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868307",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868303",
           "sport": "baseball",
           "league": "MLB",
@@ -5768,22 +5826,6 @@
           "sourceDate": "2027-02-23",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868542",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868307",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Milwaukee Brewers",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-158.png",
-          "start": null,
-          "sourceDate": "2027-02-23",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868307",
           "timeZone": "UTC"
         },
         {
@@ -5931,6 +5973,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868311",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Los Angeles Dodgers",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-119.png",
+          "start": "2027-02-24T20:05:00.000Z",
+          "sourceDate": "2027-02-24",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868311",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868313",
           "sport": "baseball",
           "league": "MLB",
@@ -6027,22 +6085,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868311",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Los Angeles Dodgers",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-119.png",
-          "start": null,
-          "sourceDate": "2027-02-24",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868311",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868523",
           "sport": "baseball",
           "league": "MLB",
@@ -6120,6 +6162,22 @@
           "sourceDate": "2027-02-25",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868298",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868299",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Arizona Diamondbacks",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-109.png",
+          "start": "2027-02-25T20:05:00.000Z",
+          "sourceDate": "2027-02-25",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868299",
           "timeZone": "UTC"
         },
         {
@@ -6235,22 +6293,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868299",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Arizona Diamondbacks",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-109.png",
-          "start": null,
-          "sourceDate": "2027-02-25",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868299",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868288",
           "sport": "baseball",
           "league": "MLB",
@@ -6360,6 +6402,22 @@
           "sourceDate": "2027-02-26",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868509",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868290",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Colorado Rockies",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-115.png",
+          "start": "2027-02-26T20:05:00.000Z",
+          "sourceDate": "2027-02-26",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868290",
           "timeZone": "UTC"
         },
         {
@@ -6523,22 +6581,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868290",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Colorado Rockies",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-115.png",
-          "start": null,
-          "sourceDate": "2027-02-26",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868290",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868508",
           "sport": "baseball",
           "league": "MLB",
@@ -6667,6 +6709,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868278",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "San Diego Padres",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-135.png",
+          "start": "2027-02-27T20:05:00.000Z",
+          "sourceDate": "2027-02-27",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868278",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868277",
           "sport": "baseball",
           "league": "MLB",
@@ -6776,22 +6834,6 @@
           "sourceDate": "2027-02-27",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868279",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868278",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "San Diego Padres",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-135.png",
-          "start": null,
-          "sourceDate": "2027-02-27",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868278",
           "timeZone": "UTC"
         },
         {
@@ -6987,6 +7029,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868262",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Milwaukee Brewers",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-158.png",
+          "start": "2027-02-28T20:05:00.000Z",
+          "sourceDate": "2027-02-28",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868262",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868275",
           "sport": "baseball",
           "league": "MLB",
@@ -7032,22 +7090,6 @@
           "sourceDate": "2027-02-28",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868264",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868262",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Milwaukee Brewers",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-158.png",
-          "start": null,
-          "sourceDate": "2027-02-28",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868262",
           "timeZone": "UTC"
         },
         {
@@ -7163,6 +7205,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868268",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Chicago White Sox",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-145.png",
+          "start": "2027-03-01T20:05:00.000Z",
+          "sourceDate": "2027-03-01",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868268",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868270",
           "sport": "baseball",
           "league": "MLB",
@@ -7227,22 +7285,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868268",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Chicago White Sox",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-145.png",
-          "start": null,
-          "sourceDate": "2027-03-01",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868268",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868496",
           "sport": "baseball",
           "league": "MLB",
@@ -7256,6 +7298,22 @@
           "sourceDate": "2027-03-02",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868496",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868250",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "San Diego Padres",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-135.png",
+          "start": "2027-03-02T20:05:00.000Z",
+          "sourceDate": "2027-03-02",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868250",
           "timeZone": "UTC"
         },
         {
@@ -7371,22 +7429,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868250",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "San Diego Padres",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-135.png",
-          "start": null,
-          "sourceDate": "2027-03-02",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868250",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868483",
           "sport": "baseball",
           "league": "MLB",
@@ -7499,6 +7541,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868254",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Chicago Cubs",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-112.png",
+          "start": "2027-03-04T01:05:00.000Z",
+          "sourceDate": "2027-03-03",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868254",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868256",
           "sport": "baseball",
           "league": "MLB",
@@ -7544,22 +7602,6 @@
           "sourceDate": "2027-03-03",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868255",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868254",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Chicago Cubs",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-112.png",
-          "start": null,
-          "sourceDate": "2027-03-03",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868254",
           "timeZone": "UTC"
         },
         {
@@ -7656,6 +7698,22 @@
           "sourceDate": "2027-03-04",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868481",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868243",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Athletics",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-133.png",
+          "start": "2027-03-04T20:05:00.000Z",
+          "sourceDate": "2027-03-04",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868243",
           "timeZone": "UTC"
         },
         {
@@ -7803,22 +7861,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868243",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Athletics",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-133.png",
-          "start": null,
-          "sourceDate": "2027-03-04",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868243",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868469",
           "sport": "baseball",
           "league": "MLB",
@@ -7947,6 +7989,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868236",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "San Francisco Giants",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-137.png",
+          "start": "2027-03-05T20:05:00.000Z",
+          "sourceDate": "2027-03-05",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868236",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868245",
           "sport": "baseball",
           "league": "MLB",
@@ -8059,22 +8117,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868236",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "San Francisco Giants",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-137.png",
-          "start": null,
-          "sourceDate": "2027-03-05",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868236",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868460",
           "sport": "baseball",
           "league": "MLB",
@@ -8168,6 +8210,22 @@
           "sourceDate": "2027-03-06",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868475",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868225",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Athletics",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-133.png",
+          "start": "2027-03-06T20:05:00.000Z",
+          "sourceDate": "2027-03-06",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868225",
           "timeZone": "UTC"
         },
         {
@@ -8315,22 +8373,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868225",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Athletics",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-133.png",
-          "start": null,
-          "sourceDate": "2027-03-06",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868225",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868452",
           "sport": "baseball",
           "league": "MLB",
@@ -8440,6 +8482,22 @@
           "sourceDate": "2027-03-07",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868450",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868229",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Los Angeles Angels",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-108.png",
+          "start": "2027-03-07T20:05:00.000Z",
+          "sourceDate": "2027-03-07",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868229",
           "timeZone": "UTC"
         },
         {
@@ -8571,22 +8629,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868229",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Los Angeles Angels",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-108.png",
-          "start": null,
-          "sourceDate": "2027-03-07",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868229",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868441",
           "sport": "baseball",
           "league": "MLB",
@@ -8664,6 +8706,22 @@
           "sourceDate": "2027-03-08",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868445",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868214",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Cincinnati Reds",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-113.png",
+          "start": "2027-03-08T20:05:00.000Z",
+          "sourceDate": "2027-03-08",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868214",
           "timeZone": "UTC"
         },
         {
@@ -8760,22 +8818,6 @@
           "sourceDate": "2027-03-08",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868439",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868214",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Cincinnati Reds",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-113.png",
-          "start": null,
-          "sourceDate": "2027-03-08",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868214",
           "timeZone": "UTC"
         },
         {
@@ -8923,6 +8965,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868197",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Milwaukee Brewers",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-158.png",
+          "start": "2027-03-09T20:05:00.000Z",
+          "sourceDate": "2027-03-09",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868197",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868212",
           "sport": "baseball",
           "league": "MLB",
@@ -8984,22 +9042,6 @@
           "sourceDate": "2027-03-09",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868207",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868197",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Milwaukee Brewers",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-158.png",
-          "start": null,
-          "sourceDate": "2027-03-09",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868197",
           "timeZone": "UTC"
         },
         {
@@ -9291,6 +9333,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868205",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Texas Rangers",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-140.png",
+          "start": "2027-03-11T20:05:00.000Z",
+          "sourceDate": "2027-03-11",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868205",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868195",
           "sport": "baseball",
           "league": "MLB",
@@ -9384,22 +9442,6 @@
           "sourceDate": "2027-03-11",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868196",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868205",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Texas Rangers",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-140.png",
-          "start": null,
-          "sourceDate": "2027-03-11",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868205",
           "timeZone": "UTC"
         },
         {
@@ -9512,6 +9554,22 @@
           "sourceDate": "2027-03-12",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868189",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868183",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Seattle Mariners",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-136.png",
+          "start": "2027-03-12T20:05:00.000Z",
+          "sourceDate": "2027-03-12",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868183",
           "timeZone": "UTC"
         },
         {
@@ -9656,22 +9714,6 @@
           "sourceDate": "2027-03-12",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868194",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868183",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Seattle Mariners",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-136.png",
-          "start": null,
-          "sourceDate": "2027-03-12",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868183",
           "timeZone": "UTC"
         },
         {
@@ -9899,6 +9941,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868178",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Texas Rangers",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-140.png",
+          "start": "2027-03-13T21:05:00.000Z",
+          "sourceDate": "2027-03-13",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868178",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868406",
           "sport": "baseball",
           "league": "MLB",
@@ -9928,22 +9986,6 @@
           "sourceDate": "2027-03-13",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868418",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868178",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Texas Rangers",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-140.png",
-          "start": null,
-          "sourceDate": "2027-03-13",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868178",
           "timeZone": "UTC"
         },
         {
@@ -10075,6 +10117,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868170",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Seattle Mariners",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-136.png",
+          "start": "2027-03-14T20:05:00.000Z",
+          "sourceDate": "2027-03-14",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868170",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868174",
           "sport": "baseball",
           "league": "MLB",
@@ -10171,22 +10229,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868170",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Seattle Mariners",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-136.png",
-          "start": null,
-          "sourceDate": "2027-03-14",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868170",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868173",
           "sport": "baseball",
           "league": "MLB",
@@ -10264,6 +10306,22 @@
           "sourceDate": "2027-03-15",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868384",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868161",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Los Angeles Angels",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-108.png",
+          "start": "2027-03-15T20:05:00.000Z",
+          "sourceDate": "2027-03-15",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868161",
           "timeZone": "UTC"
         },
         {
@@ -10376,22 +10434,6 @@
           "sourceDate": "2027-03-15",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868398",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868161",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Los Angeles Angels",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-108.png",
-          "start": null,
-          "sourceDate": "2027-03-15",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868161",
           "timeZone": "UTC"
         },
         {
@@ -10539,6 +10581,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868162",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Chicago Cubs",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-112.png",
+          "start": "2027-03-17T01:05:00.000Z",
+          "sourceDate": "2027-03-16",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868162",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868159",
           "sport": "baseball",
           "league": "MLB",
@@ -10552,22 +10610,6 @@
           "sourceDate": "2027-03-16",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868159",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868162",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Chicago Cubs",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-112.png",
-          "start": null,
-          "sourceDate": "2027-03-16",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868162",
           "timeZone": "UTC"
         },
         {
@@ -10648,6 +10690,22 @@
           "sourceDate": "2027-03-17",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868394",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868152",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Kansas City Royals",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-118.png",
+          "start": "2027-03-17T20:05:00.000Z",
+          "sourceDate": "2027-03-17",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868152",
           "timeZone": "UTC"
         },
         {
@@ -10795,22 +10853,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868152",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Kansas City Royals",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-118.png",
-          "start": null,
-          "sourceDate": "2027-03-17",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868152",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868150",
           "sport": "baseball",
           "league": "MLB",
@@ -10872,6 +10914,22 @@
           "sourceDate": "2027-03-18",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868378",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868148",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Los Angeles Dodgers",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-119.png",
+          "start": "2027-03-18T20:05:00.000Z",
+          "sourceDate": "2027-03-18",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868148",
           "timeZone": "UTC"
         },
         {
@@ -11019,22 +11077,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868148",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Los Angeles Dodgers",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-119.png",
-          "start": null,
-          "sourceDate": "2027-03-18",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868148",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868380",
           "sport": "baseball",
           "league": "MLB",
@@ -11163,6 +11205,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868144",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Colorado Rockies",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-115.png",
+          "start": "2027-03-20T01:05:00.000Z",
+          "sourceDate": "2027-03-19",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868144",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868132",
           "sport": "baseball",
           "league": "MLB",
@@ -11240,22 +11298,6 @@
           "sourceDate": "2027-03-19",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868367",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868144",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Colorado Rockies",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-115.png",
-          "start": null,
-          "sourceDate": "2027-03-19",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868144",
           "timeZone": "UTC"
         },
         {
@@ -11467,6 +11509,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868140",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cleveland Guardians",
+          "away": "Arizona Diamondbacks",
+          "homeLogo": "assets/team-logos/mlb-114.png",
+          "awayLogo": "assets/team-logos/mlb-109.png",
+          "start": "2027-03-20T20:05:00.000Z",
+          "sourceDate": "2027-03-20",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868140",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868129",
           "sport": "baseball",
           "league": "MLB",
@@ -11512,22 +11570,6 @@
           "sourceDate": "2027-03-20",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868363",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868140",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cleveland Guardians",
-          "away": "Arizona Diamondbacks",
-          "homeLogo": "assets/team-logos/mlb-114.png",
-          "awayLogo": "assets/team-logos/mlb-109.png",
-          "start": null,
-          "sourceDate": "2027-03-20",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868140",
           "timeZone": "UTC"
         },
         {
@@ -11627,6 +11669,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868123",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Cleveland Guardians",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-114.png",
+          "start": "2027-03-21T19:05:00.000Z",
+          "sourceDate": "2027-03-21",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868123",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868127",
           "sport": "baseball",
           "league": "MLB",
@@ -11720,22 +11778,6 @@
           "sourceDate": "2027-03-21",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868361",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868123",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Cleveland Guardians",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-114.png",
-          "start": null,
-          "sourceDate": "2027-03-21",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868123",
           "timeZone": "UTC"
         },
         {
@@ -42484,7 +42526,7 @@
           "away": "Athletics",
           "homeLogo": "assets/team-logos/mlb-158.png",
           "awayLogo": "assets/team-logos/mlb-133.png",
-          "start": "2027-08-18T19:10:00.000Z",
+          "start": "2027-08-18T18:10:00.000Z",
           "sourceDate": "2027-08-18",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853180",
@@ -50907,7 +50949,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-08T18:41:42.958Z",
+      "lastAttemptAt": "2026-12-09T04:51:23.556Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
