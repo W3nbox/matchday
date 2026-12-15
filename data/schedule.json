@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-14T14:24:19.844Z",
+      "updatedAt": "2026-12-15T12:46:35.941Z",
       "matches": [
         {
           "id": "openfootball:08039cf1ca82e1f203b726e6",
@@ -3689,7 +3689,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-14T14:24:19.844Z",
+      "lastAttemptAt": "2026-12-15T12:46:35.941Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3698,11 +3698,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-14T14:24:19.844Z",
+      "updatedAt": "2026-12-15T12:46:35.941Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-14T14:24:19.844Z",
+      "lastAttemptAt": "2026-12-15T12:46:35.941Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-14T13:49:39.827Z",
@@ -3714,22 +3714,8 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-14T14:24:19.844Z",
+      "updatedAt": "2026-12-15T12:46:35.941Z",
       "matches": [
-        {
-          "id": "cs2:pandascore-match-1871218@esport-ics",
-          "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Upper Bracket Round 1 Match 2",
-          "home": "YNG",
-          "away": "1wing Lab",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-14T21:45:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/1wing-lab.ics",
-          "timeZone": "UTC"
-        },
         {
           "id": "cs2:pandascore-match-1865913@esport-ics",
           "sport": "cs2",
@@ -3843,20 +3829,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1865341@esport-ics",
-          "sport": "cs2",
-          "league": "DraculaN - Season 8 2026 - Group D",
-          "stage": "Stage TBD",
-          "home": "BBL",
-          "away": "AA",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-15T10:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/aimclub-academy.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1865342@esport-ics",
           "sport": "cs2",
           "league": "DraculaN - Season 8 2026 - Group D",
@@ -3955,20 +3927,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1872493@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Asia-Pacific Finals season 52 2026 - Playoffs",
-          "stage": "Quarterfinal 2",
-          "home": "NEXVOID",
-          "away": "AVG",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-15T10:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/avengers.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1865387@esport-ics",
           "sport": "cs2",
           "league": "DraculaN - Season 8 2026 - Group G",
@@ -3980,20 +3938,6 @@
           "start": "2026-12-16T15:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/b8.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1868397@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Season 60 2026 - Group A",
-          "stage": "Winners match",
-          "home": "TBD",
-          "away": "BBV",
-          "homeLogo": null,
-          "awayLogo": "assets/team-logos/cs2-bad-beavers.png",
-          "start": "2026-12-15T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/bad-beavers.ics",
           "timeZone": "UTC"
         },
         {
@@ -4095,17 +4039,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1871219@esport-ics",
+          "id": "cs2:pandascore-match-1873576@esport-ics",
           "sport": "cs2",
           "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Upper Bracket Round 1 Match 3",
-          "home": "FOR",
-          "away": "Borealis",
+          "stage": "Lower Bracket Round 1 Match 2",
+          "home": "TBD",
+          "away": "BoysBand",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-14T19:00:00Z",
+          "start": "2026-12-15T19:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/borealis.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/boysband.ics",
           "timeZone": "UTC"
         },
         {
@@ -4165,6 +4109,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1873577@esport-ics",
+          "sport": "cs2",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Upper Bracket Quarterfinal 1",
+          "home": "TBD",
+          "away": "DNK",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-15T21:45:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/dnk.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1856459@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Season 11 2026 - Playoffs",
@@ -4193,20 +4151,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1856456@esport-ics",
-          "sport": "cs2",
-          "league": "European Pro League - Season 11 2026 - Playoffs",
-          "stage": "Round of 16 Match 2",
-          "home": "Nice Try",
-          "away": "DRAMA",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-15T11:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/drama-esports.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1868385@esport-ics",
           "sport": "cs2",
           "league": "Epicbet Open - Season 2 2026 - Group B",
@@ -4221,20 +4165,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1871223@esport-ics",
-          "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Upper Bracket Round 1 Match 7",
-          "home": "ENCELADE",
-          "away": "jouluposti2005",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-14T21:45:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/encelade.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1865386@esport-ics",
           "sport": "cs2",
           "league": "DraculaN - Season 8 2026 - Group F",
@@ -4246,20 +4176,6 @@
           "start": "2026-12-16T15:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/eternal-fire.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1872492@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Asia-Pacific Finals season 52 2026 - Playoffs",
-          "stage": "Quarterfinal 1",
-          "home": "GZ",
-          "away": "ex-Alter Ego",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-15T10:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/ex-alter-ego.ics",
           "timeZone": "UTC"
         },
         {
@@ -4333,20 +4249,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1856455@esport-ics",
-          "sport": "cs2",
-          "league": "European Pro League - Season 11 2026 - Playoffs",
-          "stage": "Round of 16 Match 1",
-          "home": "G1",
-          "away": "G2.A",
-          "homeLogo": null,
-          "awayLogo": "assets/team-logos/cs2-g2-ares.png",
-          "start": "2026-12-15T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/g2-ares.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1868394@esport-ics",
           "sport": "cs2",
           "league": "Epicbet Open - Season 2 2026 - Playoffs",
@@ -4358,6 +4260,20 @@
           "start": "2026-12-19T13:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/havu.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1873582@esport-ics",
+          "sport": "cs2",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Upper Bracket Quarterfinal 4",
+          "home": "TBD",
+          "away": "Haze",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-16T21:45:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/haze.ics",
           "timeZone": "UTC"
         },
         {
@@ -4417,17 +4333,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1868378@esport-ics",
+          "id": "cs2:pandascore-match-1868408@esport-ics",
           "sport": "cs2",
-          "league": "Epicbet Open - Season 2 2026 - Group A",
-          "stage": "Stage TBD",
-          "home": "INF",
-          "away": "Þór",
+          "league": "United21 - Season 60 2026 - Group D",
+          "stage": "Winners match",
+          "home": "THE GRIT",
+          "away": "Invicta",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-14T16:00:00Z",
+          "start": "2026-12-18T09:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/infurity-gaming.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/invicta.ics",
           "timeZone": "UTC"
         },
         {
@@ -4470,20 +4386,6 @@
           "start": "2026-12-16T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/kappa-bar.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1868379@esport-ics",
-          "sport": "cs2",
-          "league": "Epicbet Open - Season 2 2026 - Group A",
-          "stage": "Stage TBD",
-          "home": "KOMANDA",
-          "away": "LEO",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-14T16:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/komanda.ics",
           "timeZone": "UTC"
         },
         {
@@ -4571,20 +4473,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1865392@esport-ics",
-          "sport": "cs2",
-          "league": "DraculaN - Season 8 2026 - Group H",
-          "stage": "Stage TBD",
-          "home": "LG",
-          "away": "MNTE",
-          "homeLogo": "assets/team-logos/cs2-luminosity.png",
-          "awayLogo": null,
-          "start": "2026-12-15T11:45:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/luminosity.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1872495@esport-ics",
           "sport": "cs2",
           "league": "ESL Challenger League - Asia-Pacific Finals season 52 2026 - Playoffs",
@@ -4613,20 +4501,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1872494@esport-ics",
-          "sport": "cs2",
-          "league": "ESL Challenger League - Asia-Pacific Finals season 52 2026 - Playoffs",
-          "stage": "Quarterfinal 3",
-          "home": "MandL",
-          "away": "TYLOO",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-15T10:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/markandlarry.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1868386@esport-ics",
           "sport": "cs2",
           "league": "Epicbet Open - Season 2 2026 - Group B",
@@ -4638,6 +4512,34 @@
           "start": "2026-12-16T16:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/masonic.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1873575@esport-ics",
+          "sport": "cs2",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 1",
+          "home": "TBD",
+          "away": "MASQ",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-15T19:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/masq.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1871184@esport-ics",
+          "sport": "cs2",
+          "league": "ESL Challenger League - Europe Finals season 52 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 2",
+          "home": "MOUZ.N",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-15T14:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/mouz-nxt.ics",
           "timeZone": "UTC"
         },
         {
@@ -4683,6 +4585,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1871186@esport-ics",
+          "sport": "cs2",
+          "league": "ESL Challenger League - Europe Finals season 52 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 4",
+          "home": "Noir Verse",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-15T14:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/noir-verse.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1868400@esport-ics",
           "sport": "cs2",
           "league": "United21 - Season 60 2026 - Group B",
@@ -4694,6 +4610,34 @@
           "start": "2026-12-16T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/passion-academy.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1873581@esport-ics",
+          "sport": "cs2",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Upper Bracket Quarterfinal 3",
+          "home": "TBD",
+          "away": "POOHANK",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-16T21:45:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/poohank.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1868409@esport-ics",
+          "sport": "cs2",
+          "league": "United21 - Season 60 2026 - Group D",
+          "stage": "Elimination match",
+          "home": "TCF",
+          "away": "Prestige Academy",
+          "homeLogo": "assets/team-logos/cs2-the-chosen-few.png",
+          "awayLogo": null,
+          "start": "2026-12-18T11:30:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/prestige-academy.ics",
           "timeZone": "UTC"
         },
         {
@@ -4753,20 +4697,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1871222@esport-ics",
-          "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Upper Bracket Round 1 Match 6",
-          "home": "Rise Esports",
-          "away": "TravaMonaco",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-14T19:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/rise-esports.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1865618@esport-ics",
           "sport": "cs2",
           "league": "Roman Imperium Cup - Season 10 2026 - Playoffs",
@@ -4778,6 +4708,20 @@
           "start": "2026-12-17T11:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/saw.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1871185@esport-ics",
+          "sport": "cs2",
+          "league": "ESL Challenger League - Europe Finals season 52 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 3",
+          "home": "Y.TigeRES",
+          "away": "SPE",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-15T14:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/spectre-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -4809,17 +4753,31 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1868398@esport-ics",
+          "id": "cs2:pandascore-match-1873579@esport-ics",
           "sport": "cs2",
-          "league": "United21 - Season 60 2026 - Group A",
-          "stage": "Elimination match",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 3",
           "home": "TBD",
-          "away": "TheChampionGG",
+          "away": "TPE",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-15T11:30:00Z",
+          "start": "2026-12-16T19:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/thechampiongg.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/trafficpills-esports.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1871183@esport-ics",
+          "sport": "cs2",
+          "league": "ESL Challenger League - Europe Finals season 52 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 1",
+          "home": "VLQ",
+          "away": "XMETA",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-15T14:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/velqor.ics",
           "timeZone": "UTC"
         },
         {
@@ -4835,10 +4793,38 @@
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/wbt-academy.ics",
           "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1873580@esport-ics",
+          "sport": "cs2",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 4",
+          "home": "TBD",
+          "away": "Y23",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-16T19:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/y23.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1873578@esport-ics",
+          "sport": "cs2",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Upper Bracket Quarterfinal 2",
+          "home": "TBD",
+          "away": "Y27",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-15T21:45:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/young27.ics",
+          "timeZone": "UTC"
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-14T14:24:19.844Z",
+      "lastAttemptAt": "2026-12-15T12:46:35.941Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4849,7 +4835,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-14T14:24:19.844Z",
+      "updatedAt": "2026-12-15T12:46:35.941Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1859184@esport-ics",
@@ -5021,7 +5007,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-14T14:24:19.844Z",
+      "lastAttemptAt": "2026-12-15T12:46:35.941Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -5032,7 +5018,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-14T14:24:19.844Z",
+      "updatedAt": "2026-12-15T12:46:35.941Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -51419,7 +51405,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-14T14:24:19.844Z",
+      "lastAttemptAt": "2026-12-15T12:46:35.941Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
