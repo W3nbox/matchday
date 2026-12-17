@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-17T08:32:48.439Z",
+      "updatedAt": "2026-12-17T16:39:57.001Z",
       "matches": [
         {
           "id": "openfootball:08039cf1ca82e1f203b726e6",
@@ -3689,7 +3689,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-17T08:32:48.439Z",
+      "lastAttemptAt": "2026-12-17T16:39:57.001Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3698,11 +3698,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-17T08:32:48.439Z",
+      "updatedAt": "2026-12-17T16:39:57.001Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-17T08:32:48.439Z",
+      "lastAttemptAt": "2026-12-17T16:39:57.001Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-17T05:38:19.236Z",
@@ -5020,7 +5020,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-17T08:32:48.439Z",
+      "lastAttemptAt": "2026-12-17T16:39:57.001Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": "structure",
@@ -5031,7 +5031,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-17T08:32:48.439Z",
+      "updatedAt": "2026-12-17T16:39:57.001Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1864400@esport-ics",
@@ -5132,20 +5132,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1874459@esport-ics",
-          "sport": "valorant",
-          "league": "TESFED Turkish Cup - 2026 - Playoffs",
-          "stage": "Upper Bracket Semifinal 1",
-          "home": "FUT",
-          "away": "EF",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-17T14:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/eternal-fire.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "valorant:pandascore-match-1877217@esport-ics",
           "sport": "valorant",
           "league": "Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs",
@@ -5185,20 +5171,6 @@
           "start": "2026-12-20T05:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/gen-g-esports.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1875598@esport-ics",
-          "sport": "valorant",
-          "league": "VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs",
-          "stage": "Upper Bracket Semifinal 2",
-          "home": "KRY",
-          "away": "MeatZn",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-17T10:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/kryon-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -5270,10 +5242,38 @@
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/pcific-esports.ics",
           "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1875600@esport-ics",
+          "sport": "valorant",
+          "league": "VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs",
+          "stage": "Lower Bracket Semifinals",
+          "home": "RXS",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-18T10:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/revenant-xspark.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1875599@esport-ics",
+          "sport": "valorant",
+          "league": "VCT - Pacific Kickoff - Last Chance Qualifier 2026 - Playoffs",
+          "stage": "Upper Bracket Final",
+          "home": "SPE",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-18T08:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/sharper-esport.ics",
+          "timeZone": "UTC"
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-17T08:32:48.439Z",
+      "lastAttemptAt": "2026-12-17T16:39:57.001Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -5284,7 +5284,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-17T08:32:48.439Z",
+      "updatedAt": "2026-12-17T16:39:57.001Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -51671,7 +51671,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-17T08:32:48.439Z",
+      "lastAttemptAt": "2026-12-17T16:39:57.001Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
