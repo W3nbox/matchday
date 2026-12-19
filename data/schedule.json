@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-19T18:37:18.682Z",
+      "updatedAt": "2026-12-19T23:08:51.758Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-19T18:37:18.682Z",
+      "lastAttemptAt": "2026-12-19T23:08:51.758Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,11 +3538,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-19T18:37:18.682Z",
+      "updatedAt": "2026-12-19T23:08:51.758Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-19T18:37:18.682Z",
+      "lastAttemptAt": "2026-12-19T23:08:51.758Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-19T04:54:37.305Z",
@@ -3554,7 +3554,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-19T18:37:18.682Z",
+      "updatedAt": "2026-12-19T23:08:51.758Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1876566@esport-ics",
@@ -3568,20 +3568,6 @@
           "start": "2026-12-20T04:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/100ra.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1873591@esport-ics",
-          "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Lower Bracket Quarterfinal 1",
-          "home": "1wing Lab",
-          "away": "FOR",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-19T19:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/1wing-lab.ics",
           "timeZone": "UTC"
         },
         {
@@ -3599,17 +3585,31 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1865431@esport-ics",
+          "id": "cs2:pandascore-match-1865432@esport-ics",
           "sport": "cs2",
           "league": "DraculaN - Season 8 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinals",
-          "home": "B8",
-          "away": "WBT",
-          "homeLogo": null,
+          "stage": "Lower Bracket Final",
+          "home": "ICE",
+          "away": "B8",
+          "homeLogo": "assets/team-logos/cs2-inner-circle-esports.png",
           "awayLogo": null,
-          "start": "2026-12-19T19:00:00Z",
+          "start": "2026-12-20T14:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/b8.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1868407@esport-ics",
+          "sport": "cs2",
+          "league": "United21 - Season 60 2026 - Group C",
+          "stage": "Decider match",
+          "home": "KOMANDA",
+          "away": "BALU TEAM",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-20T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/balu-team.ics",
           "timeZone": "UTC"
         },
         {
@@ -3655,17 +3655,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1873592@esport-ics",
+          "id": "cs2:pandascore-match-1875141@esport-ics",
           "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Lower Bracket Quarterfinal 2",
-          "home": "ENCELADE",
-          "away": "POOHANK",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-19T22:00:00Z",
+          "league": "ESEA - European Finals season 59 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "FAL.F",
+          "away": "TTG Esports",
+          "homeLogo": "assets/team-logos/cs2-falcons-force.png",
+          "awayLogo": "assets/team-logos/cs2-ttg-esports.png",
+          "start": "2026-12-20T18:30:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/encelade.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/falcons-force.ics",
           "timeZone": "UTC"
         },
         {
@@ -3691,7 +3691,7 @@
           "away": "feet67",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-20T01:30:00Z",
+          "start": "2026-12-20T01:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/feet67.ics",
           "timeZone": "UTC"
@@ -3711,6 +3711,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1873598@esport-ics",
+          "sport": "cs2",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Lower Bracket Semifinal",
+          "home": "FOR",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-20T21:45:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fortress.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1856464@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Season 11 2026 - Playoffs",
@@ -3725,17 +3739,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1868396@esport-ics",
+          "id": "cs2:pandascore-match-1865433@esport-ics",
           "sport": "cs2",
-          "league": "Epicbet Open - Season 2 2026 - Playoffs",
-          "stage": "Grand final",
-          "home": "HAVU",
+          "league": "DraculaN - Season 8 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "HERO",
           "away": "TBD",
-          "homeLogo": "assets/team-logos/cs2-havu.png",
+          "homeLogo": "assets/team-logos/cs2-heroic.png",
           "awayLogo": null,
-          "start": "2026-12-19T19:00:00Z",
+          "start": "2026-12-20T18:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/havu.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/heroic.ics",
           "timeZone": "UTC"
         },
         {
@@ -3767,17 +3781,31 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1868407@esport-ics",
+          "id": "cs2:pandascore-match-1871772@esport-ics",
           "sport": "cs2",
-          "league": "United21 - Season 60 2026 - Group C",
-          "stage": "Decider match",
-          "home": "KOMANDA",
-          "away": "TBD",
+          "league": "Punto Gamers Cup - Season 2 2026 - Playoffs",
+          "stage": "Lower Bracket Semifinal",
+          "home": "LFC",
+          "away": "PPG",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-20T09:00:00Z",
+          "start": "2026-12-20T16:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/komanda.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/la-falconeta.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1884275@esport-ics",
+          "sport": "cs2",
+          "league": "CyberClash - Season 3 2026 - Playoffs",
+          "stage": "Upper bracket semifinal 1",
+          "home": "WW",
+          "away": "LUN",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-25T12:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/luntiki.ics",
           "timeZone": "UTC"
         },
         {
@@ -3823,20 +3851,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1871770@esport-ics",
-          "sport": "cs2",
-          "league": "Punto Gamers Cup - Season 2 2026 - Playoffs",
-          "stage": "Upper Bracket Semifinal 2",
-          "home": "SHIN",
-          "away": "PPG",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-19T19:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/papagaio.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1882373@esport-ics",
           "sport": "cs2",
           "league": "BetBoom Streamers Battle - Season 7 2026 - Group A",
@@ -3848,20 +3862,6 @@
           "start": "2026-12-21T15:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-aunkere.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1882362@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Group B",
-          "stage": "Stage TBD",
-          "home": "CHO",
-          "away": "buster",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-19T19:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-buster.ics",
           "timeZone": "UTC"
         },
         {
@@ -3890,6 +3890,20 @@
           "start": "2026-12-21T18:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-buster.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1884276@esport-ics",
+          "sport": "cs2",
+          "league": "CyberClash - Season 3 2026 - Playoffs",
+          "stage": "Upper bracket semifinal 2",
+          "home": "NEM",
+          "away": "Y27",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-25T15:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-nemesis.ics",
           "timeZone": "UTC"
         },
         {
@@ -3950,7 +3964,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-19T18:37:18.682Z",
+      "lastAttemptAt": "2026-12-19T23:08:51.758Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3961,7 +3975,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-19T18:37:18.682Z",
+      "updatedAt": "2026-12-19T23:08:51.758Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1881140@esport-ics",
@@ -4010,8 +4024,8 @@
           "sport": "valorant",
           "league": "Project Blender - Phase 3 2026 - Playoffs",
           "stage": "Grand final",
-          "home": "SGE",
-          "away": "TBD",
+          "home": "M8",
+          "away": "SGE",
           "homeLogo": null,
           "awayLogo": null,
           "start": "2026-12-20T16:00:00Z",
@@ -4034,31 +4048,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1881138@esport-ics",
+          "id": "valorant:pandascore-match-1877218@esport-ics",
           "sport": "valorant",
-          "league": "SEN City Classic - 2026 - Group  Stage",
-          "stage": "Stage TBD",
-          "home": "FNC",
-          "away": "LOUD",
+          "league": "Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs",
+          "stage": "Lower Bracket Semifinal ",
+          "home": "MISA",
+          "away": "FF",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-19T20:00:00Z",
+          "start": "2026-12-20T17:30:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/fnatic.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1881139@esport-ics",
-          "sport": "valorant",
-          "league": "SEN City Classic - 2026 - Group  Stage",
-          "stage": "Stage TBD",
-          "home": "SEN",
-          "away": "FNC",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-19T22:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/fnatic.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/fire-flux-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -4087,20 +4087,6 @@
           "start": "2026-12-20T08:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/meatzn.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1877218@esport-ics",
-          "sport": "valorant",
-          "league": "Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal ",
-          "home": "MISA",
-          "away": "TBD",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-20T17:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/misa-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -4133,7 +4119,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-19T18:37:18.682Z",
+      "lastAttemptAt": "2026-12-19T23:08:51.758Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4144,7 +4130,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-19T18:37:18.682Z",
+      "updatedAt": "2026-12-19T23:08:51.758Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50531,7 +50517,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-19T18:37:18.682Z",
+      "lastAttemptAt": "2026-12-19T23:08:51.758Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
