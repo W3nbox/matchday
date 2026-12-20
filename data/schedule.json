@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-20T18:32:57.976Z",
+      "updatedAt": "2026-12-20T23:40:19.298Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-20T18:32:57.976Z",
+      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,11 +3538,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-20T18:32:57.976Z",
+      "updatedAt": "2026-12-20T23:40:19.298Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-20T18:32:57.976Z",
+      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-20T04:44:20.337Z",
@@ -3866,7 +3866,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-20T18:32:57.976Z",
+      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": "structure",
@@ -3877,7 +3877,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-20T18:32:57.976Z",
+      "updatedAt": "2026-12-20T23:40:19.298Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1881143@esport-ics",
@@ -3888,7 +3888,7 @@
           "away": "TBD",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-20T22:30:00Z",
+          "start": "2026-12-21T00:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/100-thieves.ics",
           "timeZone": "UTC"
@@ -3989,20 +3989,6 @@
           "start": "2026-12-21T17:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/eternal-fire.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1881142@esport-ics",
-          "sport": "valorant",
-          "league": "SEN City Classic - 2026 - Playoffs",
-          "stage": "Semifinals",
-          "home": "SEN",
-          "away": "FNC",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-20T20:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/fnatic.ics",
           "timeZone": "UTC"
         },
         {
@@ -4160,6 +4146,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "valorant:pandascore-match-1877219@esport-ics",
+          "sport": "valorant",
+          "league": "Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs",
+          "stage": "Lower Bracket Final ",
+          "home": "TT",
+          "away": "MISA",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-23T16:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/misa-esports.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "valorant:pandascore-match-1885097@esport-ics",
           "sport": "valorant",
           "league": "VCT - Americas Kickoff 2027 - Playoffs",
@@ -4185,6 +4185,20 @@
           "start": "2027-01-14T10:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/paper-rex.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1877220@esport-ics",
+          "sport": "valorant",
+          "league": "Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "PCFIC",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-26T16:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/pcific-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -4273,7 +4287,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-20T18:32:57.976Z",
+      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4284,7 +4298,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-20T18:32:57.976Z",
+      "updatedAt": "2026-12-20T23:40:19.298Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50671,7 +50685,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-20T18:32:57.976Z",
+      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
