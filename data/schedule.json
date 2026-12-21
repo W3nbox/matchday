@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-20T23:40:19.298Z",
+      "updatedAt": "2026-12-21T05:50:35.225Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
+      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,15 +3538,15 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-20T23:40:19.298Z",
+      "updatedAt": "2026-12-21T05:50:35.225Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
+      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
       "error": null,
       "availability": "empty",
-      "upstreamLastModified": "2026-12-20T04:44:20.337Z",
-      "upstreamGeneratedAt": "2026-12-20T04:44:20.337Z",
+      "upstreamLastModified": "2026-12-21T05:15:03.488Z",
+      "upstreamGeneratedAt": "2026-12-21T05:15:03.488Z",
       "coverageNote": null
     },
     "cs2": {
@@ -3866,7 +3866,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
+      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": "structure",
@@ -3877,22 +3877,8 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-20T23:40:19.298Z",
+      "updatedAt": "2026-12-21T05:50:35.225Z",
       "matches": [
-        {
-          "id": "valorant:pandascore-match-1881143@esport-ics",
-          "sport": "valorant",
-          "league": "SEN City Classic - 2026 - Playoffs",
-          "stage": "Grand Final",
-          "home": "100T",
-          "away": "TBD",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-21T00:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/100-thieves.ics",
-          "timeZone": "UTC"
-        },
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
           "sport": "valorant",
@@ -4287,7 +4273,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
+      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4298,7 +4284,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-20T23:40:19.298Z",
+      "updatedAt": "2026-12-21T05:50:35.225Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50685,7 +50671,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-20T23:40:19.298Z",
+      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
