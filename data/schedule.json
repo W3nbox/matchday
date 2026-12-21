@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-21T05:50:35.225Z",
+      "updatedAt": "2026-12-21T15:40:47.180Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
+      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,11 +3538,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-21T05:50:35.225Z",
+      "updatedAt": "2026-12-21T15:40:47.180Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
+      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-21T05:15:03.488Z",
@@ -3553,8 +3553,8 @@
       "name": "esport_ics · CS2",
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
-      "status": "error",
-      "updatedAt": "2026-12-20T12:32:29.207Z",
+      "status": "ok",
+      "updatedAt": "2026-12-21T15:40:47.180Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1865913@esport-ics",
@@ -3571,43 +3571,57 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1871773@esport-ics",
+          "id": "cs2:pandascore-match-1885394@esport-ics",
           "sport": "cs2",
-          "league": "Punto Gamers Cup - Season 2 2026 - Playoffs",
-          "stage": "Lower Bracket Final",
-          "home": "9z",
-          "away": "TBD",
-          "homeLogo": "assets/team-logos/cs2-9z.png",
-          "awayLogo": null,
-          "start": "2026-12-20T19:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/9z.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1865432@esport-ics",
-          "sport": "cs2",
-          "league": "DraculaN - Season 8 2026 - Playoffs",
-          "stage": "Lower Bracket Final",
-          "home": "ICE",
-          "away": "B8",
-          "homeLogo": "assets/team-logos/cs2-inner-circle-esports.png",
-          "awayLogo": null,
-          "start": "2026-12-20T14:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/b8.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1873597@esport-ics",
-          "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
-          "home": "DNK",
-          "away": "Haze",
+          "league": "LG UltraGear Cup - 2026 - Group A",
+          "stage": "Stage TBD",
+          "home": "AA",
+          "away": "DNK",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-20T19:00:00Z",
+          "start": "2026-12-23T06:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/alienn-academy.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1885231@esport-ics",
+          "sport": "cs2",
+          "league": "United21 - Season 60 2026 - Playoffs",
+          "stage": "Upper Bracket Semifinal 1",
+          "home": "BBV",
+          "away": "TBD",
+          "homeLogo": "assets/team-logos/cs2-bad-beavers.png",
+          "awayLogo": null,
+          "start": "2026-12-24T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/bad-beavers.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1885398@esport-ics",
+          "sport": "cs2",
+          "league": "LG UltraGear Cup - 2026 - Group B",
+          "stage": "Stage TBD",
+          "home": "DEPO",
+          "away": "CE",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-23T06:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/chaos-enforcers.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1873599@esport-ics",
+          "sport": "cs2",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
+          "stage": "Lower Bracket Final",
+          "home": "DNK",
+          "away": "ENCELADE",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-21T19:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/dnk.ics",
           "timeZone": "UTC"
@@ -3627,87 +3641,59 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1873598@esport-ics",
+          "id": "cs2:pandascore-match-1885393@esport-ics",
           "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "FOR",
-          "away": "ENCELADE",
+          "league": "LG UltraGear Cup - 2026 - Group A",
+          "stage": "Stage TBD",
+          "home": "LUN",
+          "away": "ELI",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-20T21:45:00Z",
+          "start": "2026-12-23T06:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/encelade.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/elimai-esports.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1875141@esport-ics",
+          "id": "cs2:pandascore-match-1885230@esport-ics",
           "sport": "cs2",
-          "league": "ESEA - European Finals season 59 2026 - Playoffs",
-          "stage": "Grand Final",
-          "home": "FAL.F",
-          "away": "TTG Esports",
-          "homeLogo": "assets/team-logos/cs2-falcons-force.png",
-          "awayLogo": "assets/team-logos/cs2-ttg-esports.png",
-          "start": "2026-12-20T18:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/falcons-force.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1877807@esport-ics",
-          "sport": "cs2",
-          "league": "ESEA - North American Finals season 59 2026 - Playoffs",
-          "stage": "Grand Final",
-          "home": "MARS",
-          "away": "FV",
+          "league": "United21 - Season 60 2026 - Playoffs",
+          "stage": "Upper Bracket Round 1 match 4",
+          "home": "Invicta",
+          "away": "EAC",
           "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-21T01:30:00Z",
+          "awayLogo": "assets/team-logos/cs2-esport-academy-copenhagen.png",
+          "start": "2026-12-22T11:30:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/farmville.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/esport-academy-copenhagen.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1856467@esport-ics",
+          "id": "cs2:pandascore-match-1856471@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Season 11 2026 - Playoffs",
-          "stage": "Semifinal 1",
-          "home": "Nice Try",
-          "away": "FF",
-          "homeLogo": null,
-          "awayLogo": "assets/team-logos/cs2-fire-flux-esports.png",
-          "start": "2026-12-21T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fire-flux-esports.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1856468@esport-ics",
-          "sport": "cs2",
-          "league": "European Pro League - Season 11 2026 - Playoffs",
-          "stage": "Semifinal 2",
+          "stage": "Grand Final",
           "home": "FF",
           "away": "TBD",
           "homeLogo": "assets/team-logos/cs2-fire-flux-esports.png",
           "awayLogo": null,
-          "start": "2026-12-21T11:30:00Z",
+          "start": "2026-12-23T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fire-flux-esports.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1865433@esport-ics",
+          "id": "cs2:pandascore-match-1873600@esport-ics",
           "sport": "cs2",
-          "league": "DraculaN - Season 8 2026 - Playoffs",
+          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
           "stage": "Grand Final",
-          "home": "HERO",
+          "home": "Haze",
           "away": "TBD",
-          "homeLogo": "assets/team-logos/cs2-heroic.png",
+          "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-20T18:00:00Z",
+          "start": "2026-12-21T21:45:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/heroic.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/haze.ics",
           "timeZone": "UTC"
         },
         {
@@ -3725,20 +3711,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1871772@esport-ics",
-          "sport": "cs2",
-          "league": "Punto Gamers Cup - Season 2 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "LFC",
-          "away": "PPG",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-20T16:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/la-falconeta.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1884275@esport-ics",
           "sport": "cs2",
           "league": "CyberClash - Season 3 2026 - Playoffs",
@@ -3753,45 +3725,31 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1871774@esport-ics",
+          "id": "cs2:pandascore-match-1856469@esport-ics",
           "sport": "cs2",
-          "league": "Punto Gamers Cup - Season 2 2026 - Playoffs",
-          "stage": "Grand Final",
-          "home": "SHIN",
+          "league": "European Pro League - Season 11 2026 - Playoffs",
+          "stage": "3rd Place Match",
+          "home": "Nice Try",
           "away": "TBD",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-20T23:00:00Z",
+          "start": "2026-12-22T09:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/shinden.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/nice-try.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1882373@esport-ics",
+          "id": "cs2:pandascore-match-1885229@esport-ics",
           "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Group A",
-          "stage": "Stage TBD",
-          "home": "OverDrive",
-          "away": "AUNK",
+          "league": "United21 - Season 60 2026 - Playoffs",
+          "stage": "Upper Bracket Round 1 match 3",
+          "home": "VOIT",
+          "away": "PSN.A",
           "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-21T15:00:00Z",
+          "awayLogo": "assets/team-logos/cs2-passion-academy.png",
+          "start": "2026-12-22T09:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-aunkere.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1882363@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Group B",
-          "stage": "Stage TBD",
-          "home": "buster",
-          "away": "Team VladRagovsky",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-20T15:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-buster.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/passion-academy.ics",
           "timeZone": "UTC"
         },
         {
@@ -3823,31 +3781,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1882371@esport-ics",
+          "id": "cs2:pandascore-match-1885240@esport-ics",
           "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Group A",
-          "stage": "Stage TBD",
-          "home": "OverDrive",
-          "away": "StRoGo",
-          "homeLogo": null,
+          "league": "United21 - Season 60 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 1",
+          "home": "TCF",
+          "away": "TBD",
+          "homeLogo": "assets/team-logos/cs2-the-chosen-few.png",
           "awayLogo": null,
-          "start": "2026-12-20T18:00:00Z",
+          "start": "2026-12-23T09:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-overdrive.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1882372@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Group A",
-          "stage": "Stage TBD",
-          "home": "OverDrive",
-          "away": "Solo",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-21T12:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-overdrive.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/the-chosen-few.ics",
           "timeZone": "UTC"
         },
         {
@@ -3863,13 +3807,27 @@
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/the-huns-esports.ics",
           "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1885399@esport-ics",
+          "sport": "cs2",
+          "league": "LG UltraGear Cup - 2026 - Group B",
+          "stage": "Stage TBD",
+          "home": "WW",
+          "away": "Y27",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-23T06:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/ww-team.ics",
+          "timeZone": "UTC"
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
+      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
-      "error": "structure",
+      "error": null,
       "coverageNote": null
     },
     "valorant": {
@@ -3877,7 +3835,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-21T05:50:35.225Z",
+      "updatedAt": "2026-12-21T15:40:47.180Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -3919,20 +3877,6 @@
           "start": "2027-01-15T16:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/barca-esports.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1874461@esport-ics",
-          "sport": "valorant",
-          "league": "TESFED Turkish Cup - 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
-          "home": "FUT",
-          "away": "BBL",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-21T14:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/bbl-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -4273,7 +4217,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
+      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4284,7 +4228,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-21T05:50:35.225Z",
+      "updatedAt": "2026-12-21T15:40:47.180Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -12495,22 +12439,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852750",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "San Diego Padres",
-          "away": "Arizona Diamondbacks",
-          "homeLogo": "assets/team-logos/mlb-135.png",
-          "awayLogo": "assets/team-logos/mlb-109.png",
-          "start": "2027-03-28T20:10:00.000Z",
-          "sourceDate": "2027-03-28",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852750",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852579",
           "sport": "baseball",
           "league": "MLB",
@@ -12524,6 +12452,22 @@
           "sourceDate": "2027-03-28",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852579",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852750",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "San Diego Padres",
+          "away": "Arizona Diamondbacks",
+          "homeLogo": "assets/team-logos/mlb-135.png",
+          "awayLogo": "assets/team-logos/mlb-109.png",
+          "start": "2027-03-28T23:20:00.000Z",
+          "sourceDate": "2027-03-28",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852750",
           "timeZone": "UTC"
         },
         {
@@ -15887,22 +15831,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853708",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Detroit Tigers",
-          "away": "New York Yankees",
-          "homeLogo": "assets/team-logos/mlb-116.png",
-          "awayLogo": "assets/team-logos/mlb-147.png",
-          "start": "2027-04-14T22:40:00.000Z",
-          "sourceDate": "2027-04-14",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853708",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852177",
           "sport": "baseball",
           "league": "MLB",
@@ -15932,6 +15860,22 @@
           "sourceDate": "2027-04-14",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853057",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853708",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Detroit Tigers",
+          "away": "New York Yankees",
+          "homeLogo": "assets/team-logos/mlb-116.png",
+          "awayLogo": "assets/team-logos/mlb-147.png",
+          "start": "2027-04-14T23:10:00.000Z",
+          "sourceDate": "2027-04-14",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853708",
           "timeZone": "UTC"
         },
         {
@@ -16984,7 +16928,7 @@
           "away": "Houston Astros",
           "homeLogo": "assets/team-logos/mlb-136.png",
           "awayLogo": "assets/team-logos/mlb-117.png",
-          "start": "2027-04-18T20:10:00.000Z",
+          "start": "2027-04-18T23:20:00.000Z",
           "sourceDate": "2027-04-18",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852575",
@@ -17727,22 +17671,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852891",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Philadelphia Phillies",
-          "away": "Los Angeles Dodgers",
-          "homeLogo": "assets/team-logos/mlb-143.png",
-          "awayLogo": "assets/team-logos/mlb-119.png",
-          "start": "2027-04-22T22:05:00.000Z",
-          "sourceDate": "2027-04-22",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852891",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:854276",
           "sport": "baseball",
           "league": "MLB",
@@ -17756,6 +17684,22 @@
           "sourceDate": "2027-04-22",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854276",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852891",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Philadelphia Phillies",
+          "away": "Los Angeles Dodgers",
+          "homeLogo": "assets/team-logos/mlb-143.png",
+          "awayLogo": "assets/team-logos/mlb-119.png",
+          "start": "2027-04-22T23:10:00.000Z",
+          "sourceDate": "2027-04-22",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852891",
           "timeZone": "UTC"
         },
         {
@@ -19759,6 +19703,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853296",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Miami Marlins",
+          "away": "Houston Astros",
+          "homeLogo": "assets/team-logos/mlb-146.png",
+          "awayLogo": "assets/team-logos/mlb-117.png",
+          "start": "2027-05-02T16:15:00.000Z",
+          "sourceDate": "2027-05-02",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853296",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852811",
           "sport": "baseball",
           "league": "MLB",
@@ -19823,22 +19783,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853296",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Miami Marlins",
-          "away": "Houston Astros",
-          "homeLogo": "assets/team-logos/mlb-146.png",
-          "awayLogo": "assets/team-logos/mlb-117.png",
-          "start": "2027-05-02T17:40:00.000Z",
-          "sourceDate": "2027-05-02",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853296",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853213",
           "sport": "baseball",
           "league": "MLB",
@@ -19887,22 +19831,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852658",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "San Francisco Giants",
-          "away": "Philadelphia Phillies",
-          "homeLogo": "assets/team-logos/mlb-137.png",
-          "awayLogo": "assets/team-logos/mlb-143.png",
-          "start": "2027-05-02T20:05:00.000Z",
-          "sourceDate": "2027-05-02",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852658",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:854513",
           "sport": "baseball",
           "league": "MLB",
@@ -19948,6 +19876,22 @@
           "sourceDate": "2027-05-02",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852571",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852658",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "San Francisco Giants",
+          "away": "Philadelphia Phillies",
+          "homeLogo": "assets/team-logos/mlb-137.png",
+          "awayLogo": "assets/team-logos/mlb-143.png",
+          "start": "2027-05-02T23:20:00.000Z",
+          "sourceDate": "2027-05-02",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852658",
           "timeZone": "UTC"
         },
         {
@@ -20591,6 +20535,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852319",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Texas Rangers",
+          "away": "Houston Astros",
+          "homeLogo": "assets/team-logos/mlb-140.png",
+          "awayLogo": "assets/team-logos/mlb-117.png",
+          "start": "2027-05-05T23:10:00.000Z",
+          "sourceDate": "2027-05-05",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852319",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854348",
           "sport": "baseball",
           "league": "MLB",
@@ -20604,22 +20564,6 @@
           "sourceDate": "2027-05-05",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854348",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852319",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Texas Rangers",
-          "away": "Houston Astros",
-          "homeLogo": "assets/team-logos/mlb-140.png",
-          "awayLogo": "assets/team-logos/mlb-117.png",
-          "start": "2027-05-06T00:10:00.000Z",
-          "sourceDate": "2027-05-05",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852319",
           "timeZone": "UTC"
         },
         {
@@ -21327,6 +21271,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:854270",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Baltimore Orioles",
+          "away": "Chicago White Sox",
+          "homeLogo": "assets/team-logos/mlb-110.png",
+          "awayLogo": "assets/team-logos/mlb-145.png",
+          "start": "2027-05-09T16:15:00.000Z",
+          "sourceDate": "2027-05-09",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/854270",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852889",
           "sport": "baseball",
           "league": "MLB",
@@ -21343,22 +21303,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:854270",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Baltimore Orioles",
-          "away": "Chicago White Sox",
-          "homeLogo": "assets/team-logos/mlb-110.png",
-          "awayLogo": "assets/team-logos/mlb-145.png",
-          "start": "2027-05-09T17:35:00.000Z",
-          "sourceDate": "2027-05-09",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/854270",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853944",
           "sport": "baseball",
           "league": "MLB",
@@ -21372,22 +21316,6 @@
           "sourceDate": "2027-05-09",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853944",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853702",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Detroit Tigers",
-          "away": "San Diego Padres",
-          "homeLogo": "assets/team-logos/mlb-116.png",
-          "awayLogo": "assets/team-logos/mlb-135.png",
-          "start": "2027-05-09T17:40:00.000Z",
-          "sourceDate": "2027-05-09",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853702",
           "timeZone": "UTC"
         },
         {
@@ -21516,6 +21444,22 @@
           "sourceDate": "2027-05-09",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854518",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853702",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Detroit Tigers",
+          "away": "San Diego Padres",
+          "homeLogo": "assets/team-logos/mlb-116.png",
+          "awayLogo": "assets/team-logos/mlb-135.png",
+          "start": "2027-05-09T23:20:00.000Z",
+          "sourceDate": "2027-05-09",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853702",
           "timeZone": "UTC"
         },
         {
@@ -22799,6 +22743,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852403",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "St. Louis Cardinals",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-138.png",
+          "start": "2027-05-16T16:15:00.000Z",
+          "sourceDate": "2027-05-16",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852403",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852161",
           "sport": "baseball",
           "league": "MLB",
@@ -22863,22 +22823,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852403",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "St. Louis Cardinals",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-138.png",
-          "start": "2027-05-16T17:40:00.000Z",
-          "sourceDate": "2027-05-16",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852403",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853623",
           "sport": "baseball",
           "league": "MLB",
@@ -22908,22 +22852,6 @@
           "sourceDate": "2027-05-16",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853212",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852316",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Texas Rangers",
-          "away": "Detroit Tigers",
-          "homeLogo": "assets/team-logos/mlb-140.png",
-          "awayLogo": "assets/team-logos/mlb-116.png",
-          "start": "2027-05-16T18:40:00.000Z",
-          "sourceDate": "2027-05-16",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852316",
           "timeZone": "UTC"
         },
         {
@@ -23004,6 +22932,22 @@
           "sourceDate": "2027-05-16",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852558",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852316",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Texas Rangers",
+          "away": "Detroit Tigers",
+          "homeLogo": "assets/team-logos/mlb-140.png",
+          "awayLogo": "assets/team-logos/mlb-116.png",
+          "start": "2027-05-16T23:20:00.000Z",
+          "sourceDate": "2027-05-16",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852316",
           "timeZone": "UTC"
         },
         {
@@ -24303,6 +24247,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852470",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "St. Louis Cardinals",
+          "away": "Detroit Tigers",
+          "homeLogo": "assets/team-logos/mlb-138.png",
+          "awayLogo": "assets/team-logos/mlb-116.png",
+          "start": "2027-05-23T17:15:00.000Z",
+          "sourceDate": "2027-05-23",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852470",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852882",
           "sport": "baseball",
           "league": "MLB",
@@ -24399,38 +24359,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853532",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Kansas City Royals",
-          "away": "Atlanta Braves",
-          "homeLogo": "assets/team-logos/mlb-118.png",
-          "awayLogo": "assets/team-logos/mlb-144.png",
-          "start": "2027-05-23T18:10:00.000Z",
-          "sourceDate": "2027-05-23",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853532",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852470",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "St. Louis Cardinals",
-          "away": "Detroit Tigers",
-          "homeLogo": "assets/team-logos/mlb-138.png",
-          "awayLogo": "assets/team-logos/mlb-116.png",
-          "start": "2027-05-23T18:15:00.000Z",
-          "sourceDate": "2027-05-23",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852470",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:854426",
           "sport": "baseball",
           "league": "MLB",
@@ -24476,6 +24404,22 @@
           "sourceDate": "2027-05-23",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852557",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853532",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Kansas City Royals",
+          "away": "Atlanta Braves",
+          "homeLogo": "assets/team-logos/mlb-118.png",
+          "awayLogo": "assets/team-logos/mlb-144.png",
+          "start": "2027-05-23T23:45:00.000Z",
+          "sourceDate": "2027-05-23",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853532",
           "timeZone": "UTC"
         },
         {
@@ -25775,6 +25719,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852236",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Toronto Blue Jays",
+          "away": "Minnesota Twins",
+          "homeLogo": "assets/team-logos/mlb-141.png",
+          "awayLogo": "assets/team-logos/mlb-142.png",
+          "start": "2027-05-30T16:15:00.000Z",
+          "sourceDate": "2027-05-30",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852236",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854249",
           "sport": "baseball",
           "league": "MLB",
@@ -25807,22 +25767,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852236",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Toronto Blue Jays",
-          "away": "Minnesota Twins",
-          "homeLogo": "assets/team-logos/mlb-141.png",
-          "awayLogo": "assets/team-logos/mlb-142.png",
-          "start": "2027-05-30T17:37:00.000Z",
-          "sourceDate": "2027-05-30",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852236",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853694",
           "sport": "baseball",
           "league": "MLB",
@@ -25852,22 +25796,6 @@
           "sourceDate": "2027-05-30",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852395",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853052",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "New York Mets",
-          "away": "New York Yankees",
-          "homeLogo": "assets/team-logos/mlb-121.png",
-          "awayLogo": "assets/team-logos/mlb-147.png",
-          "start": "2027-05-30T17:40:00.000Z",
-          "sourceDate": "2027-05-30",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853052",
           "timeZone": "UTC"
         },
         {
@@ -25996,6 +25924,22 @@
           "sourceDate": "2027-05-30",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854339",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853052",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "New York Mets",
+          "away": "New York Yankees",
+          "homeLogo": "assets/team-logos/mlb-121.png",
+          "awayLogo": "assets/team-logos/mlb-147.png",
+          "start": "2027-05-30T23:20:00.000Z",
+          "sourceDate": "2027-05-30",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853052",
           "timeZone": "UTC"
         },
         {
@@ -26184,7 +26128,7 @@
           "away": "Cincinnati Reds",
           "homeLogo": "assets/team-logos/mlb-109.png",
           "awayLogo": "assets/team-logos/mlb-113.png",
-          "start": "2027-06-01T00:10:00.000Z",
+          "start": "2027-05-31T23:10:00.000Z",
           "sourceDate": "2027-05-31",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854504",
@@ -26671,6 +26615,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852305",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Texas Rangers",
+          "away": "Cleveland Guardians",
+          "homeLogo": "assets/team-logos/mlb-140.png",
+          "awayLogo": "assets/team-logos/mlb-114.png",
+          "start": "2027-06-02T23:40:00.000Z",
+          "sourceDate": "2027-06-02",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852305",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:853601",
           "sport": "baseball",
           "league": "MLB",
@@ -26684,22 +26644,6 @@
           "sourceDate": "2027-06-02",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853601",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852305",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Texas Rangers",
-          "away": "Cleveland Guardians",
-          "homeLogo": "assets/team-logos/mlb-140.png",
-          "awayLogo": "assets/team-logos/mlb-114.png",
-          "start": "2027-06-03T00:10:00.000Z",
-          "sourceDate": "2027-06-02",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852305",
           "timeZone": "UTC"
         },
         {
@@ -27288,7 +27232,7 @@
           "away": "Toronto Blue Jays",
           "homeLogo": "assets/team-logos/mlb-134.png",
           "awayLogo": "assets/team-logos/mlb-141.png",
-          "start": "2027-06-06T17:35:00.000Z",
+          "start": "2027-06-06T16:15:00.000Z",
           "sourceDate": "2027-06-06",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852799",
@@ -28751,6 +28695,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:854251",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Baltimore Orioles",
+          "away": "Tampa Bay Rays",
+          "homeLogo": "assets/team-logos/mlb-110.png",
+          "awayLogo": "assets/team-logos/mlb-139.png",
+          "start": "2027-06-13T16:15:00.000Z",
+          "sourceDate": "2027-06-13",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/854251",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852150",
           "sport": "baseball",
           "league": "MLB",
@@ -28764,38 +28724,6 @@
           "sourceDate": "2027-06-13",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852150",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:854251",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Baltimore Orioles",
-          "away": "Tampa Bay Rays",
-          "homeLogo": "assets/team-logos/mlb-110.png",
-          "awayLogo": "assets/team-logos/mlb-139.png",
-          "start": "2027-06-13T17:35:00.000Z",
-          "sourceDate": "2027-06-13",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/854251",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852952",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "New York Yankees",
-          "away": "Boston Red Sox",
-          "homeLogo": "assets/team-logos/mlb-147.png",
-          "awayLogo": "assets/team-logos/mlb-111.png",
-          "start": "2027-06-13T17:35:00.000Z",
-          "sourceDate": "2027-06-13",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852952",
           "timeZone": "UTC"
         },
         {
@@ -28895,22 +28823,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853196",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Milwaukee Brewers",
-          "away": "St. Louis Cardinals",
-          "homeLogo": "assets/team-logos/mlb-158.png",
-          "awayLogo": "assets/team-logos/mlb-138.png",
-          "start": "2027-06-13T18:10:00.000Z",
-          "sourceDate": "2027-06-13",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853196",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852310",
           "sport": "baseball",
           "league": "MLB",
@@ -28924,6 +28836,22 @@
           "sourceDate": "2027-06-13",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852310",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853196",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Milwaukee Brewers",
+          "away": "St. Louis Cardinals",
+          "homeLogo": "assets/team-logos/mlb-158.png",
+          "awayLogo": "assets/team-logos/mlb-138.png",
+          "start": "2027-06-13T19:10:00.000Z",
+          "sourceDate": "2027-06-13",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853196",
           "timeZone": "UTC"
         },
         {
@@ -28956,6 +28884,22 @@
           "sourceDate": "2027-06-13",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854414",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852952",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "New York Yankees",
+          "away": "Boston Red Sox",
+          "homeLogo": "assets/team-logos/mlb-147.png",
+          "awayLogo": "assets/team-logos/mlb-111.png",
+          "start": "2027-06-13T23:20:00.000Z",
+          "sourceDate": "2027-06-13",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852952",
           "timeZone": "UTC"
         },
         {
@@ -29535,22 +29479,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:854253",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Baltimore Orioles",
-          "away": "Cleveland Guardians",
-          "homeLogo": "assets/team-logos/mlb-110.png",
-          "awayLogo": "assets/team-logos/mlb-114.png",
-          "start": "2027-06-16T22:35:00.000Z",
-          "sourceDate": "2027-06-16",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/854253",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852385",
           "sport": "baseball",
           "league": "MLB",
@@ -29564,6 +29492,22 @@
           "sourceDate": "2027-06-16",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852385",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:854253",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Baltimore Orioles",
+          "away": "Cleveland Guardians",
+          "homeLogo": "assets/team-logos/mlb-110.png",
+          "awayLogo": "assets/team-logos/mlb-114.png",
+          "start": "2027-06-16T23:10:00.000Z",
+          "sourceDate": "2027-06-16",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/854253",
           "timeZone": "UTC"
         },
         {
@@ -30303,22 +30247,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852384",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Milwaukee Brewers",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-158.png",
-          "start": "2027-06-20T17:40:00.000Z",
-          "sourceDate": "2027-06-20",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852384",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853611",
           "sport": "baseball",
           "league": "MLB",
@@ -30428,6 +30356,22 @@
           "sourceDate": "2027-06-20",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852552",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852384",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Milwaukee Brewers",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-158.png",
+          "start": "2027-06-20T23:20:00.000Z",
+          "sourceDate": "2027-06-20",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852384",
           "timeZone": "UTC"
         },
         {
@@ -31743,6 +31687,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853594",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Houston Astros",
+          "away": "Seattle Mariners",
+          "homeLogo": "assets/team-logos/mlb-117.png",
+          "awayLogo": "assets/team-logos/mlb-136.png",
+          "start": "2027-06-27T17:15:00.000Z",
+          "sourceDate": "2027-06-27",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853594",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854234",
           "sport": "baseball",
           "league": "MLB",
@@ -31839,22 +31799,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853594",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Houston Astros",
-          "away": "Seattle Mariners",
-          "homeLogo": "assets/team-logos/mlb-117.png",
-          "awayLogo": "assets/team-logos/mlb-136.png",
-          "start": "2027-06-27T18:10:00.000Z",
-          "sourceDate": "2027-06-27",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853594",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853114",
           "sport": "baseball",
           "league": "MLB",
@@ -31919,22 +31863,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852629",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "San Francisco Giants",
-          "away": "Chicago Cubs",
-          "homeLogo": "assets/team-logos/mlb-137.png",
-          "awayLogo": "assets/team-logos/mlb-112.png",
-          "start": "2027-06-27T20:05:00.000Z",
-          "sourceDate": "2027-06-27",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852629",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853428",
           "sport": "baseball",
           "league": "MLB",
@@ -31948,6 +31876,22 @@
           "sourceDate": "2027-06-27",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853428",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852629",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "San Francisco Giants",
+          "away": "Chicago Cubs",
+          "homeLogo": "assets/team-logos/mlb-137.png",
+          "awayLogo": "assets/team-logos/mlb-112.png",
+          "start": "2027-06-27T23:20:00.000Z",
+          "sourceDate": "2027-06-27",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852629",
           "timeZone": "UTC"
         },
         {
@@ -33295,6 +33239,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852300",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Texas Rangers",
+          "away": "Chicago White Sox",
+          "homeLogo": "assets/team-logos/mlb-140.png",
+          "awayLogo": "assets/team-logos/mlb-145.png",
+          "start": "2027-07-04T17:15:00.000Z",
+          "sourceDate": "2027-07-04",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852300",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852869",
           "sport": "baseball",
           "league": "MLB",
@@ -33388,22 +33348,6 @@
           "sourceDate": "2027-07-04",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853506",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852300",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Texas Rangers",
-          "away": "Chicago White Sox",
-          "homeLogo": "assets/team-logos/mlb-140.png",
-          "awayLogo": "assets/team-logos/mlb-145.png",
-          "start": "2027-07-04T18:40:00.000Z",
-          "sourceDate": "2027-07-04",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852300",
           "timeZone": "UTC"
         },
         {
@@ -33839,22 +33783,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853672",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Detroit Tigers",
-          "away": "Baltimore Orioles",
-          "homeLogo": "assets/team-logos/mlb-116.png",
-          "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": "2027-07-07T22:40:00.000Z",
-          "sourceDate": "2027-07-07",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853672",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852777",
           "sport": "baseball",
           "league": "MLB",
@@ -33900,6 +33828,22 @@
           "sourceDate": "2027-07-07",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852132",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853672",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Detroit Tigers",
+          "away": "Baltimore Orioles",
+          "homeLogo": "assets/team-logos/mlb-116.png",
+          "awayLogo": "assets/team-logos/mlb-110.png",
+          "start": "2027-07-07T23:10:00.000Z",
+          "sourceDate": "2027-07-07",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853672",
           "timeZone": "UTC"
         },
         {
@@ -34015,22 +33959,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852533",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Seattle Mariners",
-          "away": "San Diego Padres",
-          "homeLogo": "assets/team-logos/mlb-136.png",
-          "awayLogo": "assets/team-logos/mlb-135.png",
-          "start": "2027-07-08T01:40:00.000Z",
-          "sourceDate": "2027-07-07",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852533",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:854394",
           "sport": "baseball",
           "league": "MLB",
@@ -34044,6 +33972,22 @@
           "sourceDate": "2027-07-07",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854394",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852533",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Seattle Mariners",
+          "away": "San Diego Padres",
+          "homeLogo": "assets/team-logos/mlb-136.png",
+          "awayLogo": "assets/team-logos/mlb-135.png",
+          "start": "2027-07-08T02:10:00.000Z",
+          "sourceDate": "2027-07-07",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852533",
           "timeZone": "UTC"
         },
         {
@@ -34207,6 +34151,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853597",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Houston Astros",
+          "away": "Cincinnati Reds",
+          "homeLogo": "assets/team-logos/mlb-117.png",
+          "awayLogo": "assets/team-logos/mlb-113.png",
+          "start": "2027-07-08T23:40:00.000Z",
+          "sourceDate": "2027-07-08",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853597",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852462",
           "sport": "baseball",
           "league": "MLB",
@@ -34220,22 +34180,6 @@
           "sourceDate": "2027-07-08",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852462",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853597",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Houston Astros",
-          "away": "Cincinnati Reds",
-          "homeLogo": "assets/team-logos/mlb-117.png",
-          "awayLogo": "assets/team-logos/mlb-113.png",
-          "start": "2027-07-09T00:10:00.000Z",
-          "sourceDate": "2027-07-08",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853597",
           "timeZone": "UTC"
         },
         {
@@ -34799,6 +34743,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852783",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Pittsburgh Pirates",
+          "away": "Miami Marlins",
+          "homeLogo": "assets/team-logos/mlb-134.png",
+          "awayLogo": "assets/team-logos/mlb-146.png",
+          "start": "2027-07-11T16:15:00.000Z",
+          "sourceDate": "2027-07-11",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852783",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852129",
           "sport": "baseball",
           "league": "MLB",
@@ -34828,22 +34788,6 @@
           "sourceDate": "2027-07-11",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854314",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852783",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Pittsburgh Pirates",
-          "away": "Miami Marlins",
-          "homeLogo": "assets/team-logos/mlb-134.png",
-          "awayLogo": "assets/team-logos/mlb-146.png",
-          "start": "2027-07-11T17:35:00.000Z",
-          "sourceDate": "2027-07-11",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852783",
           "timeZone": "UTC"
         },
         {
@@ -34959,6 +34903,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853437",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Los Angeles Angels",
+          "away": "Toronto Blue Jays",
+          "homeLogo": "assets/team-logos/mlb-108.png",
+          "awayLogo": "assets/team-logos/mlb-141.png",
+          "start": "2027-07-11T19:15:00.000Z",
+          "sourceDate": "2027-07-11",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853437",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854399",
           "sport": "baseball",
           "league": "MLB",
@@ -34972,22 +34932,6 @@
           "sourceDate": "2027-07-11",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854399",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853437",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Los Angeles Angels",
-          "away": "Toronto Blue Jays",
-          "homeLogo": "assets/team-logos/mlb-108.png",
-          "awayLogo": "assets/team-logos/mlb-141.png",
-          "start": "2027-07-11T20:07:00.000Z",
-          "sourceDate": "2027-07-11",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853437",
           "timeZone": "UTC"
         },
         {
@@ -35519,6 +35463,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853512",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Kansas City Royals",
+          "away": "St. Louis Cardinals",
+          "homeLogo": "assets/team-logos/mlb-118.png",
+          "awayLogo": "assets/team-logos/mlb-138.png",
+          "start": "2027-07-18T17:15:00.000Z",
+          "sourceDate": "2027-07-18",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853512",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854245",
           "sport": "baseball",
           "league": "MLB",
@@ -35612,22 +35572,6 @@
           "sourceDate": "2027-07-18",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853267",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853512",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Kansas City Royals",
-          "away": "St. Louis Cardinals",
-          "homeLogo": "assets/team-logos/mlb-118.png",
-          "awayLogo": "assets/team-logos/mlb-138.png",
-          "start": "2027-07-18T18:10:00.000Z",
-          "sourceDate": "2027-07-18",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853512",
           "timeZone": "UTC"
         },
         {
@@ -35919,22 +35863,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:854481",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Arizona Diamondbacks",
-          "away": "St. Louis Cardinals",
-          "homeLogo": "assets/team-logos/mlb-109.png",
-          "awayLogo": "assets/team-logos/mlb-138.png",
-          "start": "2027-07-20T01:40:00.000Z",
-          "sourceDate": "2027-07-19",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/854481",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852608",
           "sport": "baseball",
           "league": "MLB",
@@ -35948,6 +35876,22 @@
           "sourceDate": "2027-07-19",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852608",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:854481",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Arizona Diamondbacks",
+          "away": "St. Louis Cardinals",
+          "homeLogo": "assets/team-logos/mlb-109.png",
+          "awayLogo": "assets/team-logos/mlb-138.png",
+          "start": "2027-07-20T02:10:00.000Z",
+          "sourceDate": "2027-07-19",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/854481",
           "timeZone": "UTC"
         },
         {
@@ -37071,6 +37015,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852773",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Pittsburgh Pirates",
+          "away": "Arizona Diamondbacks",
+          "homeLogo": "assets/team-logos/mlb-134.png",
+          "awayLogo": "assets/team-logos/mlb-109.png",
+          "start": "2027-07-25T16:15:00.000Z",
+          "sourceDate": "2027-07-25",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852773",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854226",
           "sport": "baseball",
           "league": "MLB",
@@ -37084,22 +37044,6 @@
           "sourceDate": "2027-07-25",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854226",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852773",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Pittsburgh Pirates",
-          "away": "Arizona Diamondbacks",
-          "homeLogo": "assets/team-logos/mlb-134.png",
-          "awayLogo": "assets/team-logos/mlb-109.png",
-          "start": "2027-07-25T17:35:00.000Z",
-          "sourceDate": "2027-07-25",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852773",
           "timeZone": "UTC"
         },
         {
@@ -37167,22 +37111,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853023",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "New York Mets",
-          "away": "Philadelphia Phillies",
-          "homeLogo": "assets/team-logos/mlb-121.png",
-          "awayLogo": "assets/team-logos/mlb-143.png",
-          "start": "2027-07-25T17:40:00.000Z",
-          "sourceDate": "2027-07-25",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853023",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853599",
           "sport": "baseball",
           "league": "MLB",
@@ -37247,22 +37175,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852616",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "San Francisco Giants",
-          "away": "San Diego Padres",
-          "homeLogo": "assets/team-logos/mlb-137.png",
-          "awayLogo": "assets/team-logos/mlb-135.png",
-          "start": "2027-07-25T20:05:00.000Z",
-          "sourceDate": "2027-07-25",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852616",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852534",
           "sport": "baseball",
           "league": "MLB",
@@ -37279,6 +37191,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853023",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "New York Mets",
+          "away": "Philadelphia Phillies",
+          "homeLogo": "assets/team-logos/mlb-121.png",
+          "awayLogo": "assets/team-logos/mlb-143.png",
+          "start": "2027-07-25T23:10:00.000Z",
+          "sourceDate": "2027-07-25",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853023",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:853424",
           "sport": "baseball",
           "league": "MLB",
@@ -37292,6 +37220,22 @@
           "sourceDate": "2027-07-25",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853424",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852616",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "San Francisco Giants",
+          "away": "San Diego Padres",
+          "homeLogo": "assets/team-logos/mlb-137.png",
+          "awayLogo": "assets/team-logos/mlb-135.png",
+          "start": "2027-07-26T02:10:00.000Z",
+          "sourceDate": "2027-07-25",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852616",
           "timeZone": "UTC"
         },
         {
@@ -37375,6 +37319,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853591",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Houston Astros",
+          "away": "Detroit Tigers",
+          "homeLogo": "assets/team-logos/mlb-117.png",
+          "awayLogo": "assets/team-logos/mlb-116.png",
+          "start": "2027-07-26T23:40:00.000Z",
+          "sourceDate": "2027-07-26",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853591",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:853102",
           "sport": "baseball",
           "league": "MLB",
@@ -37404,22 +37364,6 @@
           "sourceDate": "2027-07-26",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852451",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853591",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Houston Astros",
-          "away": "Detroit Tigers",
-          "homeLogo": "assets/team-logos/mlb-117.png",
-          "awayLogo": "assets/team-logos/mlb-116.png",
-          "start": "2027-07-27T00:10:00.000Z",
-          "sourceDate": "2027-07-26",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853591",
           "timeZone": "UTC"
         },
         {
@@ -37807,22 +37751,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852374",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Texas Rangers",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-140.png",
-          "start": "2027-07-28T22:40:00.000Z",
-          "sourceDate": "2027-07-28",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852374",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852868",
           "sport": "baseball",
           "league": "MLB",
@@ -37852,6 +37780,22 @@
           "sourceDate": "2027-07-28",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852769",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852374",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Texas Rangers",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-140.png",
+          "start": "2027-07-28T23:10:00.000Z",
+          "sourceDate": "2027-07-28",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852374",
           "timeZone": "UTC"
         },
         {
@@ -38719,22 +38663,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853579",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Houston Astros",
-          "away": "San Diego Padres",
-          "homeLogo": "assets/team-logos/mlb-117.png",
-          "awayLogo": "assets/team-logos/mlb-135.png",
-          "start": "2027-08-01T18:10:00.000Z",
-          "sourceDate": "2027-08-01",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853579",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853505",
           "sport": "baseball",
           "league": "MLB",
@@ -38808,10 +38736,26 @@
           "away": "Baltimore Orioles",
           "homeLogo": "assets/team-logos/mlb-136.png",
           "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": "2027-08-01T20:10:00.000Z",
+          "start": "2027-08-01T20:15:00.000Z",
           "sourceDate": "2027-08-01",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852528",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853579",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Houston Astros",
+          "away": "San Diego Padres",
+          "homeLogo": "assets/team-logos/mlb-117.png",
+          "awayLogo": "assets/team-logos/mlb-135.png",
+          "start": "2027-08-01T23:20:00.000Z",
+          "sourceDate": "2027-08-01",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853579",
           "timeZone": "UTC"
         },
         {
@@ -38920,7 +38864,7 @@
           "away": "San Diego Padres",
           "homeLogo": "assets/team-logos/mlb-158.png",
           "awayLogo": "assets/team-logos/mlb-135.png",
-          "start": "2027-08-02T23:40:00.000Z",
+          "start": "2027-08-02T23:10:00.000Z",
           "sourceDate": "2027-08-02",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853179",
@@ -38936,7 +38880,7 @@
           "away": "Tampa Bay Rays",
           "homeLogo": "assets/team-logos/mlb-109.png",
           "awayLogo": "assets/team-logos/mlb-139.png",
-          "start": "2027-08-03T01:40:00.000Z",
+          "start": "2027-08-03T02:10:00.000Z",
           "sourceDate": "2027-08-02",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854478",
@@ -40079,6 +40023,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853106",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Minnesota Twins",
+          "away": "Cleveland Guardians",
+          "homeLogo": "assets/team-logos/mlb-142.png",
+          "awayLogo": "assets/team-logos/mlb-114.png",
+          "start": "2027-08-08T17:15:00.000Z",
+          "sourceDate": "2027-08-08",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853106",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854228",
           "sport": "baseball",
           "league": "MLB",
@@ -40156,22 +40116,6 @@
           "sourceDate": "2027-08-08",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852366",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853106",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Minnesota Twins",
-          "away": "Cleveland Guardians",
-          "homeLogo": "assets/team-logos/mlb-142.png",
-          "awayLogo": "assets/team-logos/mlb-114.png",
-          "start": "2027-08-08T18:10:00.000Z",
-          "sourceDate": "2027-08-08",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853106",
           "timeZone": "UTC"
         },
         {
@@ -41551,6 +41495,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852753",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Pittsburgh Pirates",
+          "away": "Texas Rangers",
+          "homeLogo": "assets/team-logos/mlb-134.png",
+          "awayLogo": "assets/team-logos/mlb-140.png",
+          "start": "2027-08-15T16:15:00.000Z",
+          "sourceDate": "2027-08-15",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852753",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852124",
           "sport": "baseball",
           "league": "MLB",
@@ -41567,22 +41527,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852753",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Pittsburgh Pirates",
-          "away": "Texas Rangers",
-          "homeLogo": "assets/team-logos/mlb-134.png",
-          "awayLogo": "assets/team-logos/mlb-140.png",
-          "start": "2027-08-15T17:35:00.000Z",
-          "sourceDate": "2027-08-15",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852753",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:854313",
           "sport": "baseball",
           "league": "MLB",
@@ -41596,22 +41540,6 @@
           "sourceDate": "2027-08-15",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854313",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853008",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "New York Mets",
-          "away": "St. Louis Cardinals",
-          "homeLogo": "assets/team-logos/mlb-121.png",
-          "awayLogo": "assets/team-logos/mlb-138.png",
-          "start": "2027-08-15T17:40:00.000Z",
-          "sourceDate": "2027-08-15",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853008",
           "timeZone": "UTC"
         },
         {
@@ -41679,6 +41607,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853008",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "New York Mets",
+          "away": "St. Louis Cardinals",
+          "homeLogo": "assets/team-logos/mlb-121.png",
+          "awayLogo": "assets/team-logos/mlb-138.png",
+          "start": "2027-08-15T19:10:00.000Z",
+          "sourceDate": "2027-08-15",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853008",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:853738",
           "sport": "baseball",
           "league": "MLB",
@@ -41711,22 +41655,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852522",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Seattle Mariners",
-          "away": "Detroit Tigers",
-          "homeLogo": "assets/team-logos/mlb-136.png",
-          "awayLogo": "assets/team-logos/mlb-116.png",
-          "start": "2027-08-15T20:10:00.000Z",
-          "sourceDate": "2027-08-15",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852522",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:854469",
           "sport": "baseball",
           "league": "MLB",
@@ -41740,6 +41668,22 @@
           "sourceDate": "2027-08-15",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854469",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852522",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Seattle Mariners",
+          "away": "Detroit Tigers",
+          "homeLogo": "assets/team-logos/mlb-136.png",
+          "awayLogo": "assets/team-logos/mlb-116.png",
+          "start": "2027-08-16T02:10:00.000Z",
+          "sourceDate": "2027-08-15",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852522",
           "timeZone": "UTC"
         },
         {
@@ -41807,22 +41751,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853897",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Cincinnati Reds",
-          "away": "Pittsburgh Pirates",
-          "homeLogo": "assets/team-logos/mlb-113.png",
-          "awayLogo": "assets/team-logos/mlb-134.png",
-          "start": "2027-08-16T22:40:00.000Z",
-          "sourceDate": "2027-08-16",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853897",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:853255",
           "sport": "baseball",
           "league": "MLB",
@@ -41852,6 +41780,22 @@
           "sourceDate": "2027-08-16",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852921",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853897",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Cincinnati Reds",
+          "away": "Pittsburgh Pirates",
+          "homeLogo": "assets/team-logos/mlb-113.png",
+          "awayLogo": "assets/team-logos/mlb-134.png",
+          "start": "2027-08-16T23:40:00.000Z",
+          "sourceDate": "2027-08-16",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853897",
           "timeZone": "UTC"
         },
         {
@@ -43087,22 +43031,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:854301",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Atlanta Braves",
-          "away": "New York Mets",
-          "homeLogo": "assets/team-logos/mlb-144.png",
-          "awayLogo": "assets/team-logos/mlb-121.png",
-          "start": "2027-08-22T17:35:00.000Z",
-          "sourceDate": "2027-08-22",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/854301",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852925",
           "sport": "baseball",
           "league": "MLB",
@@ -43228,6 +43156,22 @@
           "sourceDate": "2027-08-22",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852677",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:854301",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Atlanta Braves",
+          "away": "New York Mets",
+          "homeLogo": "assets/team-logos/mlb-144.png",
+          "awayLogo": "assets/team-logos/mlb-121.png",
+          "start": "2027-08-22T23:20:00.000Z",
+          "sourceDate": "2027-08-22",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/854301",
           "timeZone": "UTC"
         },
         {
@@ -44511,6 +44455,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852195",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Toronto Blue Jays",
+          "away": "Baltimore Orioles",
+          "homeLogo": "assets/team-logos/mlb-141.png",
+          "awayLogo": "assets/team-logos/mlb-110.png",
+          "start": "2027-08-29T16:15:00.000Z",
+          "sourceDate": "2027-08-29",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852195",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852116",
           "sport": "baseball",
           "league": "MLB",
@@ -44540,22 +44500,6 @@
           "sourceDate": "2027-08-29",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852765",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852195",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Toronto Blue Jays",
-          "away": "Baltimore Orioles",
-          "homeLogo": "assets/team-logos/mlb-141.png",
-          "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": "2027-08-29T17:37:00.000Z",
-          "sourceDate": "2027-08-29",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852195",
           "timeZone": "UTC"
         },
         {
@@ -44671,22 +44615,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853398",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Los Angeles Angels",
-          "away": "Cleveland Guardians",
-          "homeLogo": "assets/team-logos/mlb-108.png",
-          "awayLogo": "assets/team-logos/mlb-114.png",
-          "start": "2027-08-29T20:07:00.000Z",
-          "sourceDate": "2027-08-29",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853398",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852518",
           "sport": "baseball",
           "league": "MLB",
@@ -44716,6 +44644,22 @@
           "sourceDate": "2027-08-29",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854462",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853398",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Los Angeles Angels",
+          "away": "Cleveland Guardians",
+          "homeLogo": "assets/team-logos/mlb-108.png",
+          "awayLogo": "assets/team-logos/mlb-114.png",
+          "start": "2027-08-30T02:10:00.000Z",
+          "sourceDate": "2027-08-29",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853398",
           "timeZone": "UTC"
         },
         {
@@ -45999,19 +45943,19 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852839",
+          "id": "mlb:853070",
           "sport": "baseball",
           "league": "MLB",
           "stage": "2027 Season · Regular Season",
           "season": "2027",
-          "home": "Philadelphia Phillies",
-          "away": "New York Mets",
-          "homeLogo": "assets/team-logos/mlb-143.png",
-          "awayLogo": "assets/team-logos/mlb-121.png",
-          "start": "2027-09-05T17:35:00.000Z",
+          "home": "Minnesota Twins",
+          "away": "Baltimore Orioles",
+          "homeLogo": "assets/team-logos/mlb-142.png",
+          "awayLogo": "assets/team-logos/mlb-110.png",
+          "start": "2027-09-05T17:15:00.000Z",
           "sourceDate": "2027-09-05",
           "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852839",
+          "sourceUrl": "https://www.mlb.com/gameday/853070",
           "timeZone": "UTC"
         },
         {
@@ -46095,22 +46039,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:853070",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Minnesota Twins",
-          "away": "Baltimore Orioles",
-          "homeLogo": "assets/team-logos/mlb-142.png",
-          "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": "2027-09-05T18:10:00.000Z",
-          "sourceDate": "2027-09-05",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853070",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:852436",
           "sport": "baseball",
           "league": "MLB",
@@ -46120,7 +46048,7 @@
           "away": "San Francisco Giants",
           "homeLogo": "assets/team-logos/mlb-138.png",
           "awayLogo": "assets/team-logos/mlb-137.png",
-          "start": "2027-09-05T18:15:00.000Z",
+          "start": "2027-09-05T19:10:00.000Z",
           "sourceDate": "2027-09-05",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852436",
@@ -46156,6 +46084,22 @@
           "sourceDate": "2027-09-05",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852686",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:852839",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Philadelphia Phillies",
+          "away": "New York Mets",
+          "homeLogo": "assets/team-logos/mlb-143.png",
+          "awayLogo": "assets/team-logos/mlb-121.png",
+          "start": "2027-09-05T23:20:00.000Z",
+          "sourceDate": "2027-09-05",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852839",
           "timeZone": "UTC"
         },
         {
@@ -46236,22 +46180,6 @@
           "sourceDate": "2027-09-06",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854210",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853153",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Milwaukee Brewers",
-          "away": "Chicago Cubs",
-          "homeLogo": "assets/team-logos/mlb-158.png",
-          "awayLogo": "assets/team-logos/mlb-112.png",
-          "start": "2027-09-06T18:10:00.000Z",
-          "sourceDate": "2027-09-06",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853153",
           "timeZone": "UTC"
         },
         {
@@ -46380,6 +46308,22 @@
           "sourceDate": "2027-09-06",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852680",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:853153",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Milwaukee Brewers",
+          "away": "Chicago Cubs",
+          "homeLogo": "assets/team-logos/mlb-158.png",
+          "awayLogo": "assets/team-logos/mlb-112.png",
+          "start": "2027-09-06T23:20:00.000Z",
+          "sourceDate": "2027-09-06",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853153",
           "timeZone": "UTC"
         },
         {
@@ -47455,6 +47399,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852348",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Tampa Bay Rays",
+          "away": "Miami Marlins",
+          "homeLogo": "assets/team-logos/mlb-139.png",
+          "awayLogo": "assets/team-logos/mlb-146.png",
+          "start": "2027-09-12T16:15:00.000Z",
+          "sourceDate": "2027-09-12",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852348",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854219",
           "sport": "baseball",
           "league": "MLB",
@@ -47516,22 +47476,6 @@
           "sourceDate": "2027-09-12",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852994",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852348",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Tampa Bay Rays",
-          "away": "Miami Marlins",
-          "homeLogo": "assets/team-logos/mlb-139.png",
-          "awayLogo": "assets/team-logos/mlb-146.png",
-          "start": "2027-09-12T17:40:00.000Z",
-          "sourceDate": "2027-09-12",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852348",
           "timeZone": "UTC"
         },
         {
@@ -47599,6 +47543,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:854453",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Arizona Diamondbacks",
+          "away": "Kansas City Royals",
+          "homeLogo": "assets/team-logos/mlb-109.png",
+          "awayLogo": "assets/team-logos/mlb-118.png",
+          "start": "2027-09-12T19:15:00.000Z",
+          "sourceDate": "2027-09-12",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/854453",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852593",
           "sport": "baseball",
           "league": "MLB",
@@ -47628,22 +47588,6 @@
           "sourceDate": "2027-09-12",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854372",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:854453",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Arizona Diamondbacks",
-          "away": "Kansas City Royals",
-          "homeLogo": "assets/team-logos/mlb-109.png",
-          "awayLogo": "assets/team-logos/mlb-118.png",
-          "start": "2027-09-12T20:10:00.000Z",
-          "sourceDate": "2027-09-12",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/854453",
           "timeZone": "UTC"
         },
         {
@@ -48232,7 +48176,7 @@
           "away": "Atlanta Braves",
           "homeLogo": "assets/team-logos/mlb-135.png",
           "awayLogo": "assets/team-logos/mlb-144.png",
-          "start": "2027-09-16T01:40:00.000Z",
+          "start": "2027-09-16T02:10:00.000Z",
           "sourceDate": "2027-09-15",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852670",
@@ -48991,6 +48935,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853229",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Miami Marlins",
+          "away": "Minnesota Twins",
+          "homeLogo": "assets/team-logos/mlb-146.png",
+          "awayLogo": "assets/team-logos/mlb-142.png",
+          "start": "2027-09-19T16:15:00.000Z",
+          "sourceDate": "2027-09-19",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853229",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852749",
           "sport": "baseball",
           "league": "MLB",
@@ -49068,22 +49028,6 @@
           "sourceDate": "2027-09-19",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852346",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853229",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Miami Marlins",
-          "away": "Minnesota Twins",
-          "homeLogo": "assets/team-logos/mlb-146.png",
-          "awayLogo": "assets/team-logos/mlb-142.png",
-          "start": "2027-09-19T17:40:00.000Z",
-          "sourceDate": "2027-09-19",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853229",
           "timeZone": "UTC"
         },
         {
@@ -50671,7 +50615,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-21T05:50:35.225Z",
+      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
