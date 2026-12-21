@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-21T15:40:47.180Z",
+      "updatedAt": "2026-12-21T23:04:56.017Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
+      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,11 +3538,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-21T15:40:47.180Z",
+      "updatedAt": "2026-12-21T23:04:56.017Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
+      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-21T05:15:03.488Z",
@@ -3554,7 +3554,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-21T15:40:47.180Z",
+      "updatedAt": "2026-12-21T23:04:56.017Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1865913@esport-ics",
@@ -3590,7 +3590,7 @@
           "league": "United21 - Season 60 2026 - Playoffs",
           "stage": "Upper Bracket Semifinal 1",
           "home": "BBV",
-          "away": "TBD",
+          "away": "KOMANDA",
           "homeLogo": "assets/team-logos/cs2-bad-beavers.png",
           "awayLogo": null,
           "start": "2026-12-24T09:00:00Z",
@@ -3610,20 +3610,6 @@
           "start": "2026-12-23T06:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/chaos-enforcers.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1873599@esport-ics",
-          "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Lower Bracket Final",
-          "home": "DNK",
-          "away": "ENCELADE",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-21T19:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/dnk.ics",
           "timeZone": "UTC"
         },
         {
@@ -3674,26 +3660,40 @@
           "league": "European Pro League - Season 11 2026 - Playoffs",
           "stage": "Grand Final",
           "home": "FF",
-          "away": "TBD",
+          "away": "NAVI.J",
           "homeLogo": "assets/team-logos/cs2-fire-flux-esports.png",
-          "awayLogo": null,
+          "awayLogo": "assets/team-logos/cs2-navi-junior.png",
           "start": "2026-12-23T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fire-flux-esports.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1873600@esport-ics",
+          "id": "cs2:pandascore-match-1885240@esport-ics",
           "sport": "cs2",
-          "league": "CCT Europe - Contenders #12 2026 - Playoffs",
-          "stage": "Grand Final",
-          "home": "Haze",
-          "away": "TBD",
+          "league": "United21 - Season 60 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 1",
+          "home": "TCF",
+          "away": "FOR",
+          "homeLogo": "assets/team-logos/cs2-the-chosen-few.png",
+          "awayLogo": null,
+          "start": "2026-12-23T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fortress.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1856469@esport-ics",
+          "sport": "cs2",
+          "league": "European Pro League - Season 11 2026 - Playoffs",
+          "stage": "3rd Place Match",
+          "home": "Nice Try",
+          "away": "GLT",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-21T21:45:00Z",
+          "start": "2026-12-22T09:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/haze.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/glitch-agency.ics",
           "timeZone": "UTC"
         },
         {
@@ -3725,20 +3725,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1856469@esport-ics",
-          "sport": "cs2",
-          "league": "European Pro League - Season 11 2026 - Playoffs",
-          "stage": "3rd Place Match",
-          "home": "Nice Try",
-          "away": "TBD",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-22T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/nice-try.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1885229@esport-ics",
           "sport": "cs2",
           "league": "United21 - Season 60 2026 - Playoffs",
@@ -3753,20 +3739,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1882364@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Group B",
-          "stage": "Stage TBD",
-          "home": "buster",
-          "away": "Shadowkek",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-21T18:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-buster.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1884276@esport-ics",
           "sport": "cs2",
           "league": "CyberClash - Season 3 2026 - Playoffs",
@@ -3778,20 +3750,6 @@
           "start": "2026-12-25T15:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-nemesis.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1885240@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Season 60 2026 - Playoffs",
-          "stage": "Lower Bracket Round 1 Match 1",
-          "home": "TCF",
-          "away": "TBD",
-          "homeLogo": "assets/team-logos/cs2-the-chosen-few.png",
-          "awayLogo": null,
-          "start": "2026-12-23T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/the-chosen-few.ics",
           "timeZone": "UTC"
         },
         {
@@ -3824,7 +3782,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
+      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3835,7 +3793,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-21T15:40:47.180Z",
+      "updatedAt": "2026-12-21T23:04:56.017Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -3880,6 +3838,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "valorant:pandascore-match-1874463@esport-ics",
+          "sport": "valorant",
+          "league": "TESFED Turkish Cup - 2026 - Playoffs",
+          "stage": "Lower Bracket Final",
+          "home": "BBL",
+          "away": "EF",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-22T15:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/bbl-esports.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "valorant:pandascore-match-1885061@esport-ics",
           "sport": "valorant",
           "league": "VCT - EMEA Kickoff 2027 - Playoffs",
@@ -3908,20 +3880,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1874462@esport-ics",
-          "sport": "valorant",
-          "league": "TESFED Turkish Cup - 2026 - Playoffs",
-          "stage": "Lower Bracket Semifinal",
-          "home": "EF",
-          "away": "PCFIC",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-21T17:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/eternal-fire.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "valorant:pandascore-match-1885006@esport-ics",
           "sport": "valorant",
           "league": "VCT - Pacific Kickoff 2027 - Playoffs",
@@ -3933,6 +3891,20 @@
           "start": "2027-01-14T13:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/full-sense.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "valorant:pandascore-match-1874464@esport-ics",
+          "sport": "valorant",
+          "league": "TESFED Turkish Cup - 2026 - Playoffs",
+          "stage": "Grand Final",
+          "home": "FUT",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-27T16:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/fut-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -4217,7 +4189,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
+      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4228,7 +4200,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-21T15:40:47.180Z",
+      "updatedAt": "2026-12-21T23:04:56.017Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50615,7 +50587,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-21T15:40:47.180Z",
+      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
