@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-21T23:04:56.017Z",
+      "updatedAt": "2026-12-22T06:49:12.491Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
+      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,15 +3538,15 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-21T23:04:56.017Z",
+      "updatedAt": "2026-12-22T06:49:12.491Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
+      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
       "error": null,
       "availability": "empty",
-      "upstreamLastModified": "2026-12-21T05:15:03.488Z",
-      "upstreamGeneratedAt": "2026-12-21T05:15:03.488Z",
+      "upstreamLastModified": "2026-12-22T06:31:38.121Z",
+      "upstreamGeneratedAt": "2026-12-22T06:31:38.121Z",
       "coverageNote": null
     },
     "cs2": {
@@ -3554,7 +3554,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-21T23:04:56.017Z",
+      "updatedAt": "2026-12-22T06:49:12.491Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1865913@esport-ics",
@@ -3739,6 +3739,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1882376@esport-ics",
+          "sport": "cs2",
+          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
+          "stage": "Upper Bracket Quarterfinal 1",
+          "home": "CHO",
+          "away": "AUNK",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-22T12:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-aunkere.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1884276@esport-ics",
           "sport": "cs2",
           "league": "CyberClash - Season 3 2026 - Playoffs",
@@ -3750,6 +3764,48 @@
           "start": "2026-12-25T15:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-nemesis.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1882377@esport-ics",
+          "sport": "cs2",
+          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
+          "stage": "Upper Bracket Quarterfinal 2",
+          "home": "OverDrive",
+          "away": "Shadowkek",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-22T15:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-overdrive.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1882378@esport-ics",
+          "sport": "cs2",
+          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
+          "stage": "Upper Bracket Semifinal 1",
+          "home": "Solo",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-22T18:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-solo.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1882379@esport-ics",
+          "sport": "cs2",
+          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
+          "stage": "Upper Bracket Semifinal 2",
+          "home": "Team VladRagovsky",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-23T12:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-vladragovsky.ics",
           "timeZone": "UTC"
         },
         {
@@ -3782,7 +3838,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
+      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3793,7 +3849,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-21T23:04:56.017Z",
+      "updatedAt": "2026-12-22T06:49:12.491Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4189,7 +4245,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
+      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4200,7 +4256,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-21T23:04:56.017Z",
+      "updatedAt": "2026-12-22T06:49:12.491Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50587,7 +50643,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-21T23:04:56.017Z",
+      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
