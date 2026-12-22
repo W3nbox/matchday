@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-22T06:49:12.491Z",
+      "updatedAt": "2026-12-22T15:56:17.030Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
+      "lastAttemptAt": "2026-12-22T15:56:17.030Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,11 +3538,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-22T06:49:12.491Z",
+      "updatedAt": "2026-12-22T15:56:17.030Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
+      "lastAttemptAt": "2026-12-22T15:56:17.030Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-22T06:31:38.121Z",
@@ -3554,7 +3554,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-22T06:49:12.491Z",
+      "updatedAt": "2026-12-22T15:56:17.030Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1865913@esport-ics",
@@ -3641,20 +3641,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1885230@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Season 60 2026 - Playoffs",
-          "stage": "Upper Bracket Round 1 match 4",
-          "home": "Invicta",
-          "away": "EAC",
-          "homeLogo": null,
-          "awayLogo": "assets/team-logos/cs2-esport-academy-copenhagen.png",
-          "start": "2026-12-22T11:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/esport-academy-copenhagen.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1856471@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Season 11 2026 - Playoffs",
@@ -3680,20 +3666,6 @@
           "start": "2026-12-23T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fortress.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1856469@esport-ics",
-          "sport": "cs2",
-          "league": "European Pro League - Season 11 2026 - Playoffs",
-          "stage": "3rd Place Match",
-          "home": "Nice Try",
-          "away": "GLT",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-22T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/glitch-agency.ics",
           "timeZone": "UTC"
         },
         {
@@ -3725,31 +3697,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1885229@esport-ics",
+          "id": "cs2:pandascore-match-1885232@esport-ics",
           "sport": "cs2",
           "league": "United21 - Season 60 2026 - Playoffs",
-          "stage": "Upper Bracket Round 1 match 3",
-          "home": "VOIT",
-          "away": "PSN.A",
-          "homeLogo": null,
-          "awayLogo": "assets/team-logos/cs2-passion-academy.png",
-          "start": "2026-12-22T09:00:00Z",
+          "stage": "Upper Bracket Semifinal 2",
+          "home": "PSN.A",
+          "away": "TBD",
+          "homeLogo": "assets/team-logos/cs2-passion-academy.png",
+          "awayLogo": null,
+          "start": "2026-12-24T11:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/passion-academy.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1882376@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
-          "stage": "Upper Bracket Quarterfinal 1",
-          "home": "CHO",
-          "away": "AUNK",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-22T12:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-aunkere.ics",
           "timeZone": "UTC"
         },
         {
@@ -3764,20 +3722,6 @@
           "start": "2026-12-25T15:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-nemesis.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1882377@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
-          "stage": "Upper Bracket Quarterfinal 2",
-          "home": "OverDrive",
-          "away": "Shadowkek",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-22T15:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-overdrive.ics",
           "timeZone": "UTC"
         },
         {
@@ -3823,6 +3767,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1885241@esport-ics",
+          "sport": "cs2",
+          "league": "United21 - Season 60 2026 - Playoffs",
+          "stage": "Lower Bracket Round 1 Match 2",
+          "home": "VOIT",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-23T11:30:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/voit.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1885399@esport-ics",
           "sport": "cs2",
           "league": "LG UltraGear Cup - 2026 - Group B",
@@ -3838,7 +3796,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
+      "lastAttemptAt": "2026-12-22T15:56:17.030Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3849,7 +3807,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-22T06:49:12.491Z",
+      "updatedAt": "2026-12-22T15:56:17.030Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -3891,20 +3849,6 @@
           "start": "2027-01-15T16:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/barca-esports.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "valorant:pandascore-match-1874463@esport-ics",
-          "sport": "valorant",
-          "league": "TESFED Turkish Cup - 2026 - Playoffs",
-          "stage": "Lower Bracket Final",
-          "home": "BBL",
-          "away": "EF",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-22T15:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/bbl-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -4112,7 +4056,7 @@
           "away": "MISA",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-23T16:00:00Z",
+          "start": "2026-12-23T15:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/misa-esports.ics",
           "timeZone": "UTC"
@@ -4245,7 +4189,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
+      "lastAttemptAt": "2026-12-22T15:56:17.030Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4256,7 +4200,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-22T06:49:12.491Z",
+      "updatedAt": "2026-12-22T15:56:17.030Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -13059,6 +13003,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852988",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "New York Yankees",
+          "away": "Athletics",
+          "homeLogo": "assets/team-logos/mlb-147.png",
+          "awayLogo": "assets/team-logos/mlb-133.png",
+          "start": "2027-03-31T17:35:00.000Z",
+          "sourceDate": "2027-03-31",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852988",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:853230",
           "sport": "baseball",
           "league": "MLB",
@@ -13168,22 +13128,6 @@
           "sourceDate": "2027-03-31",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/854283",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852988",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "New York Yankees",
-          "away": "Athletics",
-          "homeLogo": "assets/team-logos/mlb-147.png",
-          "awayLogo": "assets/team-logos/mlb-133.png",
-          "start": null,
-          "sourceDate": "2027-03-31",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/852988",
           "timeZone": "UTC"
         },
         {
@@ -37203,6 +37147,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:853424",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Los Angeles Angels",
+          "away": "Athletics",
+          "homeLogo": "assets/team-logos/mlb-108.png",
+          "awayLogo": "assets/team-logos/mlb-133.png",
+          "start": "2027-07-25T20:07:00.000Z",
+          "sourceDate": "2027-07-25",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/853424",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852534",
           "sport": "baseball",
           "league": "MLB",
@@ -37232,22 +37192,6 @@
           "sourceDate": "2027-07-25",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853023",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:853424",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Los Angeles Angels",
-          "away": "Athletics",
-          "homeLogo": "assets/team-logos/mlb-108.png",
-          "awayLogo": "assets/team-logos/mlb-133.png",
-          "start": "2027-07-26T02:07:00.000Z",
-          "sourceDate": "2027-07-25",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/853424",
           "timeZone": "UTC"
         },
         {
@@ -42195,6 +42139,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852919",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "New York Yankees",
+          "away": "Baltimore Orioles",
+          "homeLogo": "assets/team-logos/mlb-147.png",
+          "awayLogo": "assets/team-logos/mlb-110.png",
+          "start": "2027-08-18T17:35:00.000Z",
+          "sourceDate": "2027-08-18",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852919",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:853086",
           "sport": "baseball",
           "league": "MLB",
@@ -42368,22 +42328,6 @@
           "sourceDate": "2027-08-18",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/854145",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852919",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "New York Yankees",
-          "away": "Baltimore Orioles",
-          "homeLogo": "assets/team-logos/mlb-147.png",
-          "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": null,
-          "sourceDate": "2027-08-18",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/852919",
           "timeZone": "UTC"
         },
         {
@@ -45331,6 +45275,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852928",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "New York Yankees",
+          "away": "San Diego Padres",
+          "homeLogo": "assets/team-logos/mlb-147.png",
+          "awayLogo": "assets/team-logos/mlb-135.png",
+          "start": "2027-09-02T17:35:00.000Z",
+          "sourceDate": "2027-09-02",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852928",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:853088",
           "sport": "baseball",
           "league": "MLB",
@@ -45440,22 +45400,6 @@
           "sourceDate": "2027-09-02",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/854141",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852928",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "New York Yankees",
-          "away": "San Diego Padres",
-          "homeLogo": "assets/team-logos/mlb-147.png",
-          "awayLogo": "assets/team-logos/mlb-135.png",
-          "start": null,
-          "sourceDate": "2027-09-02",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/852928",
           "timeZone": "UTC"
         },
         {
@@ -50643,7 +50587,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-22T06:49:12.491Z",
+      "lastAttemptAt": "2026-12-22T15:56:17.030Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
