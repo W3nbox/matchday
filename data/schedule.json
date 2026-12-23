@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:33.785Z",
+      "updatedAt": "2026-12-23T19:05:46.025Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-23T11:35:33.785Z",
+      "lastAttemptAt": "2026-12-23T19:05:46.025Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,11 +3538,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:33.785Z",
+      "updatedAt": "2026-12-23T19:05:46.025Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-23T11:35:33.785Z",
+      "lastAttemptAt": "2026-12-23T19:05:46.025Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-23T05:48:30.145Z",
@@ -3554,7 +3554,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:33.785Z",
+      "updatedAt": "2026-12-23T19:05:46.025Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1865913@esport-ics",
@@ -3613,6 +3613,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1885238@esport-ics",
+          "sport": "cs2",
+          "league": "United21 - Season 60 2026 - Playoffs",
+          "stage": "Lower Bracket Quarterfinal 1",
+          "home": "FOR",
+          "away": "TBD",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-25T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fortress.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1865906@esport-ics",
           "sport": "cs2",
           "league": "VOID Masters - 2026 - Group A",
@@ -3655,20 +3669,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1882381@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
-          "stage": "Lower Bracket Quarterfinal 1",
-          "home": "CHO",
-          "away": "TBD",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-23T18:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-chopper.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1884276@esport-ics",
           "sport": "cs2",
           "league": "CyberClash - Season 3 2026 - Playoffs",
@@ -3697,20 +3697,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1882379@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
-          "stage": "Upper Bracket Semifinal 2",
-          "home": "Team VladRagovsky",
-          "away": "Shadowkek",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-23T15:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-shadowkek.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1865914@esport-ics",
           "sport": "cs2",
           "league": "VOID Masters - 2026 - Group B",
@@ -3726,7 +3712,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-23T11:35:33.785Z",
+      "lastAttemptAt": "2026-12-23T19:05:46.025Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3737,7 +3723,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:33.785Z",
+      "updatedAt": "2026-12-23T19:05:46.025Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -3978,20 +3964,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "valorant:pandascore-match-1877219@esport-ics",
-          "sport": "valorant",
-          "league": "Spike Series - Convergence EMEA - Türkiye 2026 - Playoffs",
-          "stage": "Lower Bracket Final ",
-          "home": "TT",
-          "away": "MISA",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-23T15:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/valorant/misa-esports.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "valorant:pandascore-match-1885097@esport-ics",
           "sport": "valorant",
           "league": "VCT - Americas Kickoff 2027 - Playoffs",
@@ -4119,7 +4091,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-23T11:35:33.785Z",
+      "lastAttemptAt": "2026-12-23T19:05:46.025Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4130,7 +4102,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-23T11:35:33.785Z",
+      "updatedAt": "2026-12-23T19:05:46.025Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50517,7 +50489,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-23T11:35:33.785Z",
+      "lastAttemptAt": "2026-12-23T19:05:46.025Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
