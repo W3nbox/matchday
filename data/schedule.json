@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:31.454Z",
+      "updatedAt": "2026-12-25T06:20:13.633Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-24T23:02:31.454Z",
+      "lastAttemptAt": "2026-12-25T06:20:13.633Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,15 +3538,15 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:31.454Z",
+      "updatedAt": "2026-12-25T06:20:13.633Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-24T23:02:31.454Z",
+      "lastAttemptAt": "2026-12-25T06:20:13.633Z",
       "error": null,
       "availability": "empty",
-      "upstreamLastModified": "2026-12-24T05:56:46.603Z",
-      "upstreamGeneratedAt": "2026-12-24T05:56:46.603Z",
+      "upstreamLastModified": "2026-12-25T05:42:47.835Z",
+      "upstreamGeneratedAt": "2026-12-25T05:42:47.835Z",
       "coverageNote": null
     },
     "cs2": {
@@ -3554,46 +3554,32 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:31.454Z",
+      "updatedAt": "2026-12-25T06:20:13.633Z",
       "matches": [
-        {
-          "id": "cs2:pandascore-match-1865913@esport-ics",
-          "sport": "cs2",
-          "league": "VOID Masters - 2026 - Group B",
-          "stage": "Stage TBD",
-          "home": "5S",
-          "away": "BG",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-25T05:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/5star.ics",
-          "timeZone": "UTC"
-        },
         {
           "id": "cs2:pandascore-match-1885239@esport-ics",
           "sport": "cs2",
           "league": "United21 - Season 60 2026 - Playoffs",
           "stage": "Lower Bracket Quarterfinal 2",
-          "home": "Invicta",
-          "away": "BBV",
-          "homeLogo": null,
-          "awayLogo": "assets/team-logos/cs2-bad-beavers.png",
+          "home": "BBV",
+          "away": "Invicta",
+          "homeLogo": "assets/team-logos/cs2-bad-beavers.png",
+          "awayLogo": null,
           "start": "2026-12-25T11:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/bad-beavers.ics",
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1865905@esport-ics",
+          "id": "cs2:pandascore-match-1865908@esport-ics",
           "sport": "cs2",
           "league": "VOID Masters - 2026 - Group A",
-          "stage": "Stage TBD",
-          "home": "LVG",
-          "away": "DQZS",
-          "homeLogo": "assets/team-logos/cs2-lynn-vision.png",
+          "stage": "Elimination match",
+          "home": "DQZS",
+          "away": "TBD",
+          "homeLogo": null,
           "awayLogo": null,
-          "start": "2026-12-25T03:00:00Z",
+          "start": "2026-12-26T07:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/dqzs.ics",
           "timeZone": "UTC"
@@ -3603,10 +3589,10 @@
           "sport": "cs2",
           "league": "United21 - Season 60 2026 - Playoffs",
           "stage": "Upper Bracket Final",
-          "home": "EAC",
-          "away": "KOMANDA",
-          "homeLogo": "assets/team-logos/cs2-esport-academy-copenhagen.png",
-          "awayLogo": null,
+          "home": "KOMANDA",
+          "away": "EAC",
+          "homeLogo": null,
+          "awayLogo": "assets/team-logos/cs2-esport-academy-copenhagen.png",
           "start": "2026-12-26T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/esport-academy-copenhagen.ics",
@@ -3655,6 +3641,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1865907@esport-ics",
+          "sport": "cs2",
+          "league": "VOID Masters - 2026 - Group A",
+          "stage": "Winners match",
+          "home": "LVG",
+          "away": "TBD",
+          "homeLogo": "assets/team-logos/cs2-lynn-vision.png",
+          "awayLogo": null,
+          "start": "2026-12-26T03:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/lynn-vision.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1882385@esport-ics",
           "sport": "cs2",
           "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
@@ -3669,6 +3669,20 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1882384@esport-ics",
+          "sport": "cs2",
+          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
+          "stage": "Lower Bracket Final",
+          "home": "Shadowkek",
+          "away": "CHO",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2026-12-27T15:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-chopper.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1884276@esport-ics",
           "sport": "cs2",
           "league": "CyberClash - Season 3 2026 - Playoffs",
@@ -3680,20 +3694,6 @@
           "start": "2026-12-25T15:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-nemesis.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1882384@esport-ics",
-          "sport": "cs2",
-          "league": "BetBoom Streamers Battle - Season 7 2026 - Playoffs",
-          "stage": "Lower Bracket Final",
-          "home": "Shadowkek",
-          "away": "TBD",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-27T15:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/team-shadowkek.ics",
           "timeZone": "UTC"
         },
         {
@@ -3712,7 +3712,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-24T23:02:31.454Z",
+      "lastAttemptAt": "2026-12-25T06:20:13.633Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3723,7 +3723,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:31.454Z",
+      "updatedAt": "2026-12-25T06:20:13.633Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4091,7 +4091,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-24T23:02:31.454Z",
+      "lastAttemptAt": "2026-12-25T06:20:13.633Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4102,7 +4102,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-24T23:02:31.454Z",
+      "updatedAt": "2026-12-25T06:20:13.633Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50489,7 +50489,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-24T23:02:31.454Z",
+      "lastAttemptAt": "2026-12-25T06:20:13.633Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
