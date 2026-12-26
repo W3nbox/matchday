@@ -3,24 +3,8 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-26T17:43:28.934Z",
+      "updatedAt": "2026-12-26T21:58:55.783Z",
       "matches": [
-        {
-          "id": "openfootball:ad037d668e50c941590fbe79",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 17",
-          "season": "2026/27",
-          "home": "Newcastle United FC",
-          "away": "Manchester City FC",
-          "homeLogo": "assets/team-logos/newcastle-united.png",
-          "awayLogo": "assets/team-logos/manchester-city.png",
-          "start": "2026-12-26T20:00:00.000Z",
-          "sourceDate": "2026-12-26",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
         {
           "id": "openfootball:1bc52bfafebac9322020b8f7",
           "sport": "football",
@@ -3433,7 +3417,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-26T17:43:28.934Z",
+      "lastAttemptAt": "2026-12-26T21:58:55.783Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3442,11 +3426,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-26T17:43:28.934Z",
+      "updatedAt": "2026-12-26T21:58:55.783Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-26T17:43:28.934Z",
+      "lastAttemptAt": "2026-12-26T21:58:55.783Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-26T05:38:07.356Z",
@@ -3458,7 +3442,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-26T17:43:28.934Z",
+      "updatedAt": "2026-12-26T21:58:55.783Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1865917@esport-ics",
@@ -3522,7 +3506,7 @@
           "league": "CyberClash - Season 3 2026 - Playoffs",
           "stage": "Lower bracket final",
           "home": "LUN",
-          "away": "TBD",
+          "away": "NEM",
           "homeLogo": null,
           "awayLogo": null,
           "start": "2026-12-27T12:00:00Z",
@@ -3574,7 +3558,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-26T17:43:28.934Z",
+      "lastAttemptAt": "2026-12-26T21:58:55.783Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3585,7 +3569,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-26T17:43:28.934Z",
+      "updatedAt": "2026-12-26T21:58:55.783Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -3939,7 +3923,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-26T17:43:28.934Z",
+      "lastAttemptAt": "2026-12-26T21:58:55.783Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3950,7 +3934,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-26T17:43:28.934Z",
+      "updatedAt": "2026-12-26T21:58:55.783Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -4529,6 +4513,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868563",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Minnesota Twins",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-142.png",
+          "start": "2027-02-21T18:05:00.000Z",
+          "sourceDate": "2027-02-21",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868563",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868561",
           "sport": "baseball",
           "league": "MLB",
@@ -4689,22 +4689,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868563",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Minnesota Twins",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-142.png",
-          "start": null,
-          "sourceDate": "2027-02-21",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868563",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868319",
           "sport": "baseball",
           "league": "MLB",
@@ -4750,6 +4734,22 @@
           "sourceDate": "2027-02-22",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868546",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868550",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "St. Louis Cardinals",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-138.png",
+          "start": "2027-02-22T18:05:00.000Z",
+          "sourceDate": "2027-02-22",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868550",
           "timeZone": "UTC"
         },
         {
@@ -4945,22 +4945,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868550",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "St. Louis Cardinals",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-138.png",
-          "start": null,
-          "sourceDate": "2027-02-22",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868550",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:868325",
           "sport": "baseball",
           "league": "MLB",
@@ -5006,6 +4990,22 @@
           "sourceDate": "2027-02-23",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868529",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "mlb:868542",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Philadelphia Phillies",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-143.png",
+          "start": "2027-02-23T18:05:00.000Z",
+          "sourceDate": "2027-02-23",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868542",
           "timeZone": "UTC"
         },
         {
@@ -5198,22 +5198,6 @@
           "sourceDate": "2027-02-23",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868532",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868542",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Philadelphia Phillies",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-143.png",
-          "start": null,
-          "sourceDate": "2027-02-23",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868542",
           "timeZone": "UTC"
         },
         {
@@ -5473,6 +5457,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868528",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Baltimore Orioles",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-110.png",
+          "start": "2027-02-25T18:05:00.000Z",
+          "sourceDate": "2027-02-25",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868528",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868523",
           "sport": "baseball",
           "league": "MLB",
@@ -5646,22 +5646,6 @@
           "sourceDate": "2027-02-25",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868527",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868528",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Baltimore Orioles",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-110.png",
-          "start": null,
-          "sourceDate": "2027-02-25",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868528",
           "timeZone": "UTC"
         },
         {
@@ -6033,6 +6017,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868507",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Atlanta Braves",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-144.png",
+          "start": "2027-02-27T18:05:00.000Z",
+          "sourceDate": "2027-02-27",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868507",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868514",
           "sport": "baseball",
           "league": "MLB",
@@ -6190,22 +6190,6 @@
           "sourceDate": "2027-02-27",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868280",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868507",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Atlanta Braves",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-144.png",
-          "start": null,
-          "sourceDate": "2027-02-27",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868507",
           "timeZone": "UTC"
         },
         {
@@ -6497,6 +6481,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868501",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Tampa Bay Rays",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-139.png",
+          "start": "2027-03-01T18:05:00.000Z",
+          "sourceDate": "2027-03-01",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868501",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868499",
           "sport": "baseball",
           "league": "MLB",
@@ -6622,22 +6622,6 @@
           "sourceDate": "2027-03-01",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868270",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868501",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Tampa Bay Rays",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-139.png",
-          "start": null,
-          "sourceDate": "2027-03-01",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868501",
           "timeZone": "UTC"
         },
         {
@@ -7281,6 +7265,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868462",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Minnesota Twins",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-142.png",
+          "start": "2027-03-05T18:05:00.000Z",
+          "sourceDate": "2027-03-05",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868462",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868472",
           "sport": "baseball",
           "league": "MLB",
@@ -7454,22 +7454,6 @@
           "sourceDate": "2027-03-05",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868246",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868462",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Minnesota Twins",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-142.png",
-          "start": null,
-          "sourceDate": "2027-03-05",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868462",
           "timeZone": "UTC"
         },
         {
@@ -7793,6 +7777,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868454",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Toronto Blue Jays",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-141.png",
+          "start": "2027-03-07T18:05:00.000Z",
+          "sourceDate": "2027-03-07",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868454",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868449",
           "sport": "baseball",
           "league": "MLB",
@@ -7998,22 +7998,6 @@
           "sourceDate": "2027-03-07",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868232",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868454",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Toronto Blue Jays",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-141.png",
-          "start": null,
-          "sourceDate": "2027-03-07",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868454",
           "timeZone": "UTC"
         },
         {
@@ -8497,6 +8481,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868447",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Atlanta Braves",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-144.png",
+          "start": "2027-03-10T18:05:00.000Z",
+          "sourceDate": "2027-03-10",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868447",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868421",
           "sport": "baseball",
           "league": "MLB",
@@ -8625,19 +8625,19 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:868447",
+          "id": "mlb:868424",
           "sport": "baseball",
           "league": "MLB",
           "stage": "2027 Season · Spring Training",
           "season": "2027",
           "home": "Boston Red Sox",
-          "away": "Atlanta Braves",
+          "away": "Washington Nationals",
           "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-144.png",
-          "start": null,
-          "sourceDate": "2027-03-10",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868447",
+          "awayLogo": "assets/team-logos/mlb-120.png",
+          "start": "2027-03-11T18:05:00.000Z",
+          "sourceDate": "2027-03-11",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868424",
           "timeZone": "UTC"
         },
         {
@@ -8798,22 +8798,6 @@
           "sourceDate": "2027-03-11",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868198",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868424",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Washington Nationals",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-120.png",
-          "start": null,
-          "sourceDate": "2027-03-11",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868424",
           "timeZone": "UTC"
         },
         {
@@ -9121,6 +9105,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868418",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Tampa Bay Rays",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-139.png",
+          "start": "2027-03-13T18:05:00.000Z",
+          "sourceDate": "2027-03-13",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868418",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868412",
           "sport": "baseball",
           "league": "MLB",
@@ -9358,22 +9358,6 @@
           "sourceDate": "2027-03-13",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868406",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868418",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Tampa Bay Rays",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-139.png",
-          "start": null,
-          "sourceDate": "2027-03-13",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868418",
           "timeZone": "UTC"
         },
         {
@@ -9633,6 +9617,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868398",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Detroit Tigers",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-116.png",
+          "start": "2027-03-15T17:05:00.000Z",
+          "sourceDate": "2027-03-15",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868398",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868407",
           "sport": "baseball",
           "league": "MLB",
@@ -9806,22 +9806,6 @@
           "sourceDate": "2027-03-15",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868163",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868398",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Detroit Tigers",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-116.png",
-          "start": null,
-          "sourceDate": "2027-03-15",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868398",
           "timeZone": "UTC"
         },
         {
@@ -10065,6 +10049,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868390",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "New York Yankees",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-147.png",
+          "start": "2027-03-17T17:05:00.000Z",
+          "sourceDate": "2027-03-17",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868390",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868394",
           "sport": "baseball",
           "league": "MLB",
@@ -10222,22 +10222,6 @@
           "sourceDate": "2027-03-17",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868391",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868390",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "New York Yankees",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-147.png",
-          "start": null,
-          "sourceDate": "2027-03-17",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868390",
           "timeZone": "UTC"
         },
         {
@@ -10465,6 +10449,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868367",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Pittsburgh Pirates",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-134.png",
+          "start": "2027-03-19T17:05:00.000Z",
+          "sourceDate": "2027-03-19",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868367",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868380",
           "sport": "baseball",
           "league": "MLB",
@@ -10670,22 +10670,6 @@
           "sourceDate": "2027-03-19",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/868135",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868367",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Pittsburgh Pirates",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-134.png",
-          "start": null,
-          "sourceDate": "2027-03-19",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868367",
           "timeZone": "UTC"
         },
         {
@@ -10993,6 +10977,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:868361",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Spring Training",
+          "season": "2027",
+          "home": "Boston Red Sox",
+          "away": "Minnesota Twins",
+          "homeLogo": "assets/team-logos/mlb-111.png",
+          "awayLogo": "assets/team-logos/mlb-142.png",
+          "start": "2027-03-21T17:05:00.000Z",
+          "sourceDate": "2027-03-21",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/868361",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:868362",
           "sport": "baseball",
           "league": "MLB",
@@ -11150,22 +11150,6 @@
           "sourceDate": "2027-03-21",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/868685",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:868361",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Spring Training",
-          "season": "2027",
-          "home": "Boston Red Sox",
-          "away": "Minnesota Twins",
-          "homeLogo": "assets/team-logos/mlb-111.png",
-          "awayLogo": "assets/team-logos/mlb-142.png",
-          "start": null,
-          "sourceDate": "2027-03-21",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/868361",
           "timeZone": "UTC"
         },
         {
@@ -23857,6 +23841,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852476",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "St. Louis Cardinals",
+          "away": "Detroit Tigers",
+          "homeLogo": "assets/team-logos/mlb-138.png",
+          "awayLogo": "assets/team-logos/mlb-116.png",
+          "start": "2027-05-22T23:15:00.000Z",
+          "sourceDate": "2027-05-22",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852476",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854418",
           "sport": "baseball",
           "league": "MLB",
@@ -23934,22 +23934,6 @@
           "sourceDate": "2027-05-22",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/854100",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852476",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "St. Louis Cardinals",
-          "away": "Detroit Tigers",
-          "homeLogo": "assets/team-logos/mlb-138.png",
-          "awayLogo": "assets/team-logos/mlb-116.png",
-          "start": null,
-          "sourceDate": "2027-05-22",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/852476",
           "timeZone": "UTC"
         },
         {
@@ -25361,6 +25345,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852474",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "St. Louis Cardinals",
+          "away": "Chicago Cubs",
+          "homeLogo": "assets/team-logos/mlb-138.png",
+          "awayLogo": "assets/team-logos/mlb-112.png",
+          "start": "2027-05-29T23:15:00.000Z",
+          "sourceDate": "2027-05-29",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852474",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:852303",
           "sport": "baseball",
           "league": "MLB",
@@ -25406,22 +25406,6 @@
           "sourceDate": "2027-05-29",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/853444",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852474",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "St. Louis Cardinals",
-          "away": "Chicago Cubs",
-          "homeLogo": "assets/team-logos/mlb-138.png",
-          "awayLogo": "assets/team-logos/mlb-112.png",
-          "start": null,
-          "sourceDate": "2027-05-29",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/852474",
           "timeZone": "UTC"
         },
         {
@@ -45889,6 +45873,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852840",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "Philadelphia Phillies",
+          "away": "Miami Marlins",
+          "homeLogo": "assets/team-logos/mlb-143.png",
+          "awayLogo": "assets/team-logos/mlb-146.png",
+          "start": "2027-09-06T17:05:00.000Z",
+          "sourceDate": "2027-09-06",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852840",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:854210",
           "sport": "baseball",
           "league": "MLB",
@@ -46094,22 +46094,6 @@
           "sourceDate": "2027-09-06",
           "status": "Time TBD",
           "sourceUrl": "https://www.mlb.com/gameday/853812",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "mlb:852840",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "Philadelphia Phillies",
-          "away": "Miami Marlins",
-          "homeLogo": "assets/team-logos/mlb-143.png",
-          "awayLogo": "assets/team-logos/mlb-146.png",
-          "start": null,
-          "sourceDate": "2027-09-06",
-          "status": "Time TBD",
-          "sourceUrl": "https://www.mlb.com/gameday/852840",
           "timeZone": "UTC"
         },
         {
@@ -50337,7 +50321,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-26T17:43:28.934Z",
+      "lastAttemptAt": "2026-12-26T21:58:55.783Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
