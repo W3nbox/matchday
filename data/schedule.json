@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-26T02:23:25.507Z",
+      "updatedAt": "2026-12-26T11:02:59.134Z",
       "matches": [
         {
           "id": "openfootball:c3b0579922681c898c1a6c75",
@@ -3529,7 +3529,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-26T02:23:25.507Z",
+      "lastAttemptAt": "2026-12-26T11:02:59.134Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3538,15 +3538,15 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-26T02:23:25.507Z",
+      "updatedAt": "2026-12-26T11:02:59.134Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-26T02:23:25.507Z",
+      "lastAttemptAt": "2026-12-26T11:02:59.134Z",
       "error": null,
       "availability": "empty",
-      "upstreamLastModified": "2026-12-25T05:42:47.835Z",
-      "upstreamGeneratedAt": "2026-12-25T05:42:47.835Z",
+      "upstreamLastModified": "2026-12-26T05:38:07.356Z",
+      "upstreamGeneratedAt": "2026-12-26T05:38:07.356Z",
       "coverageNote": null
     },
     "cs2": {
@@ -3554,64 +3554,8 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-26T02:23:25.507Z",
+      "updatedAt": "2026-12-26T11:02:59.134Z",
       "matches": [
-        {
-          "id": "cs2:pandascore-match-1865915@esport-ics",
-          "sport": "cs2",
-          "league": "VOID Masters - 2026 - Group B",
-          "stage": "Winners match",
-          "home": "5S",
-          "away": "WXM",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-26T05:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/5star.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1865916@esport-ics",
-          "sport": "cs2",
-          "league": "VOID Masters - 2026 - Group B",
-          "stage": "Elimination match",
-          "home": "BG",
-          "away": "THE",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-26T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/beast-gaming.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1865908@esport-ics",
-          "sport": "cs2",
-          "league": "VOID Masters - 2026 - Group A",
-          "stage": "Elimination match",
-          "home": "DQZS",
-          "away": "KG",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-26T07:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/dqzs.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1885233@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Season 60 2026 - Playoffs",
-          "stage": "Upper Bracket Final",
-          "home": "KOMANDA",
-          "away": "EAC",
-          "homeLogo": null,
-          "awayLogo": "assets/team-logos/cs2-esport-academy-copenhagen.png",
-          "start": "2026-12-26T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/esport-academy-copenhagen.ics",
-          "timeZone": "UTC"
-        },
         {
           "id": "cs2:pandascore-match-1885237@esport-ics",
           "sport": "cs2",
@@ -3638,20 +3582,6 @@
           "start": "2026-12-26T12:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/luntiki.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1865907@esport-ics",
-          "sport": "cs2",
-          "league": "VOID Masters - 2026 - Group A",
-          "stage": "Winners match",
-          "home": "LVG",
-          "away": "MSTAR",
-          "homeLogo": "assets/team-logos/cs2-lynn-vision.png",
-          "awayLogo": null,
-          "start": "2026-12-26T03:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/lynn-vision.ics",
           "timeZone": "UTC"
         },
         {
@@ -3698,7 +3628,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-26T02:23:25.507Z",
+      "lastAttemptAt": "2026-12-26T11:02:59.134Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3709,7 +3639,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-26T02:23:25.507Z",
+      "updatedAt": "2026-12-26T11:02:59.134Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4077,7 +4007,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-26T02:23:25.507Z",
+      "lastAttemptAt": "2026-12-26T11:02:59.134Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4088,7 +4018,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-26T02:23:25.507Z",
+      "updatedAt": "2026-12-26T11:02:59.134Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50475,7 +50405,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-26T02:23:25.507Z",
+      "lastAttemptAt": "2026-12-26T11:02:59.134Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
