@@ -3,24 +3,8 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-27T16:59:23.523Z",
+      "updatedAt": "2026-12-27T22:25:27.886Z",
       "matches": [
-        {
-          "id": "openfootball:18e227ee83ee244b363feec6",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 17",
-          "season": "2026/27",
-          "home": "Crystal Palace FC",
-          "away": "Arsenal FC",
-          "homeLogo": "assets/team-logos/crystal-palace.png",
-          "awayLogo": "assets/team-logos/arsenal.png",
-          "start": "2026-12-27T19:00:00.000Z",
-          "sourceDate": "2026-12-27",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
         {
           "id": "openfootball:61cf059c2286a4a63c012004",
           "sport": "football",
@@ -3385,7 +3369,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-27T16:59:23.523Z",
+      "lastAttemptAt": "2026-12-27T22:25:27.886Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3394,11 +3378,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-27T16:59:23.523Z",
+      "updatedAt": "2026-12-27T22:25:27.886Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-27T16:59:23.523Z",
+      "lastAttemptAt": "2026-12-27T22:25:27.886Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-27T05:29:02.695Z",
@@ -3410,8 +3394,22 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-27T16:59:23.523Z",
+      "updatedAt": "2026-12-27T22:25:27.886Z",
       "matches": [
+        {
+          "id": "cs2:pandascore-match-1900135@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - Europe season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 1",
+          "home": "BIG",
+          "away": "1113",
+          "homeLogo": "assets/team-logos/big.svg",
+          "awayLogo": null,
+          "start": "2027-01-02T10:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/1113.ics",
+          "timeZone": "UTC"
+        },
         {
           "id": "cs2:pandascore-match-1865899@esport-ics",
           "sport": "cs2",
@@ -3424,6 +3422,20 @@
           "start": "2026-12-28T03:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/5star.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900150@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - South America season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 1",
+          "home": "DEN",
+          "away": "FAKEDOI",
+          "homeLogo": "assets/team-logos/cs2-dendele-cs.png",
+          "awayLogo": null,
+          "start": "2027-01-02T15:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/dendele-cs.ics",
           "timeZone": "UTC"
         },
         {
@@ -3441,6 +3453,62 @@
           "timeZone": "UTC"
         },
         {
+          "id": "cs2:pandascore-match-1900137@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - Europe season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 3",
+          "home": "FNC",
+          "away": "JS",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2027-01-02T16:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fnatic.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900152@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - South America season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 3",
+          "home": "IMP",
+          "away": "Telas",
+          "homeLogo": "assets/team-logos/cs2-imperial.png",
+          "awayLogo": null,
+          "start": "2027-01-02T21:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/imperial.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900136@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - Europe season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 2",
+          "home": "ICE",
+          "away": "KOI",
+          "homeLogo": "assets/team-logos/cs2-inner-circle-esports.png",
+          "awayLogo": null,
+          "start": "2027-01-02T13:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/inner-circle-esports.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900138@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - Europe season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 4",
+          "home": "VP",
+          "away": "LUN",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2027-01-02T19:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/luntiki.ics",
+          "timeZone": "UTC"
+        },
+        {
           "id": "cs2:pandascore-match-1865898@esport-ics",
           "sport": "cs2",
           "league": "VOID Masters - 2026 - Playoffs",
@@ -3453,10 +3521,38 @@
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/lynn-vision.ics",
           "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900153@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - South America season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 4",
+          "home": "paiN",
+          "away": "tt",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2027-01-03T00:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/pain.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900151@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - South America season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 2",
+          "home": "SHIN",
+          "away": "TdP",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2027-01-02T18:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/shinden.ics",
+          "timeZone": "UTC"
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-27T16:59:23.523Z",
+      "lastAttemptAt": "2026-12-27T22:25:27.886Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3467,7 +3563,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-27T16:59:23.523Z",
+      "updatedAt": "2026-12-27T22:25:27.886Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -3807,7 +3903,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-27T16:59:23.523Z",
+      "lastAttemptAt": "2026-12-27T22:25:27.886Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3818,7 +3914,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-27T16:59:23.523Z",
+      "updatedAt": "2026-12-27T22:25:27.886Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -22982,7 +23078,7 @@
           "away": "Miami Marlins",
           "homeLogo": "assets/team-logos/mlb-143.png",
           "awayLogo": "assets/team-logos/mlb-146.png",
-          "start": "2027-05-19T17:35:00.000Z",
+          "start": "2027-05-19T17:05:00.000Z",
           "sourceDate": "2027-05-19",
           "status": "Scheduled",
           "sourceUrl": "https://www.mlb.com/gameday/852879",
@@ -49965,22 +50061,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "mlb:852419",
-          "sport": "baseball",
-          "league": "MLB",
-          "stage": "2027 Season · Regular Season",
-          "season": "2027",
-          "home": "St. Louis Cardinals",
-          "away": "Pittsburgh Pirates",
-          "homeLogo": "assets/team-logos/mlb-138.png",
-          "awayLogo": "assets/team-logos/mlb-134.png",
-          "start": "2027-09-26T18:15:00.000Z",
-          "sourceDate": "2027-09-26",
-          "status": "Scheduled",
-          "sourceUrl": "https://www.mlb.com/gameday/852419",
-          "timeZone": "UTC"
-        },
-        {
           "id": "mlb:854369",
           "sport": "baseball",
           "league": "MLB",
@@ -50157,6 +50237,22 @@
           "timeZone": "UTC"
         },
         {
+          "id": "mlb:852419",
+          "sport": "baseball",
+          "league": "MLB",
+          "stage": "2027 Season · Regular Season",
+          "season": "2027",
+          "home": "St. Louis Cardinals",
+          "away": "Pittsburgh Pirates",
+          "homeLogo": "assets/team-logos/mlb-138.png",
+          "awayLogo": "assets/team-logos/mlb-134.png",
+          "start": "2027-09-26T19:15:00.000Z",
+          "sourceDate": "2027-09-26",
+          "status": "Scheduled",
+          "sourceUrl": "https://www.mlb.com/gameday/852419",
+          "timeZone": "UTC"
+        },
+        {
           "id": "mlb:853802",
           "sport": "baseball",
           "league": "MLB",
@@ -50205,7 +50301,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-27T16:59:23.523Z",
+      "lastAttemptAt": "2026-12-27T22:25:27.886Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
