@@ -3,56 +3,8 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-29T12:42:55.623Z",
+      "updatedAt": "2026-12-29T21:16:55.159Z",
       "matches": [
-        {
-          "id": "openfootball:61cf059c2286a4a63c012004",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 18",
-          "season": "2026/27",
-          "home": "Hull City AFC",
-          "away": "Leeds United FC",
-          "homeLogo": "assets/team-logos/hull-city.png",
-          "awayLogo": "assets/team-logos/leeds-united.png",
-          "start": "2026-12-29T19:30:00.000Z",
-          "sourceDate": "2026-12-29",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
-        {
-          "id": "openfootball:01b143b5b614a7d3decc1ed3",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 18",
-          "season": "2026/27",
-          "home": "Tottenham Hotspur FC",
-          "away": "Brighton & Hove Albion FC",
-          "homeLogo": "assets/team-logos/tottenham-hotspur.png",
-          "awayLogo": "assets/team-logos/brighton-hove-albion.png",
-          "start": "2026-12-29T19:30:00.000Z",
-          "sourceDate": "2026-12-29",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
-        {
-          "id": "openfootball:20f47b9cd36a8147b3963a23",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 18",
-          "season": "2026/27",
-          "home": "Everton FC",
-          "away": "Manchester City FC",
-          "homeLogo": "assets/team-logos/everton.png",
-          "awayLogo": "assets/team-logos/manchester-city.png",
-          "start": "2026-12-29T20:15:00.000Z",
-          "sourceDate": "2026-12-29",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
         {
           "id": "openfootball:8e2428768dcac00f41759551",
           "sport": "football",
@@ -3369,7 +3321,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-29T12:42:55.623Z",
+      "lastAttemptAt": "2026-12-29T21:16:55.159Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3378,11 +3330,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-29T12:42:55.623Z",
+      "updatedAt": "2026-12-29T21:16:55.159Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-29T12:42:55.623Z",
+      "lastAttemptAt": "2026-12-29T21:16:55.159Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-29T06:55:24.931Z",
@@ -3394,7 +3346,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-29T12:42:55.623Z",
+      "updatedAt": "2026-12-29T21:16:55.159Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1900135@esport-ics",
@@ -3436,6 +3388,20 @@
           "start": "2027-01-02T07:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/5star.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1903126@esport-ics",
+          "sport": "cs2",
+          "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
+          "stage": "Quarterfinal 1",
+          "home": "PCIFIC",
+          "away": "BBV",
+          "homeLogo": null,
+          "awayLogo": "assets/team-logos/cs2-bad-beavers.png",
+          "start": "2027-01-03T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/bad-beavers.ics",
           "timeZone": "UTC"
         },
         {
@@ -3495,15 +3461,43 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1903120@esport-ics",
+          "id": "cs2:pandascore-match-1904253@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - South America season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 3",
+          "home": "IMP",
+          "away": "DKR",
+          "homeLogo": "assets/team-logos/cs2-imperial.png",
+          "awayLogo": null,
+          "start": "2027-01-02T21:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/dkr.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1903127@esport-ics",
           "sport": "cs2",
           "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
-          "stage": "Round 1 match 3",
-          "home": "NXT",
+          "stage": "Quarterfinal 2",
+          "home": "EAC",
+          "away": "KOMANDA",
+          "homeLogo": "assets/team-logos/cs2-esport-academy-copenhagen.png",
+          "awayLogo": null,
+          "start": "2027-01-03T11:30:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/esport-academy-copenhagen.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1903158@esport-ics",
+          "sport": "cs2",
+          "league": "European Pro League - Regular season 8 2026 - Group D",
+          "stage": "Winners match",
+          "home": "South Park",
           "away": "EAC",
           "homeLogo": null,
           "awayLogo": "assets/team-logos/cs2-esport-academy-copenhagen.png",
-          "start": "2026-12-29T14:00:00Z",
+          "start": "2027-01-07T11:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/esport-academy-copenhagen.ics",
           "timeZone": "UTC"
@@ -3520,20 +3514,6 @@
           "start": "2027-01-02T16:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fnatic.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1903122@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
-          "stage": "Round 1 match 4",
-          "home": "KOMANDA",
-          "away": "FOR",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-29T16:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fortress.ics",
           "timeZone": "UTC"
         },
         {
@@ -3582,7 +3562,7 @@
           "id": "cs2:pandascore-match-1900152@esport-ics",
           "sport": "cs2",
           "league": "RES Showdown - South America season 5 2027 - Playoffs",
-          "stage": "Quarterfinal 3",
+          "stage": "Stage TBD",
           "home": "IMP",
           "away": "Telas",
           "homeLogo": "assets/team-logos/cs2-imperial.png",
@@ -3705,12 +3685,26 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1900153@esport-ics",
+          "id": "cs2:pandascore-match-1903159@esport-ics",
+          "sport": "cs2",
+          "league": "European Pro League - Regular season 8 2026 - Group D",
+          "stage": "Elimination match",
+          "home": "PSN.A",
+          "away": "OldMix",
+          "homeLogo": "assets/team-logos/cs2-passion-academy.png",
+          "awayLogo": null,
+          "start": "2027-01-07T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/oldmix.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1904254@esport-ics",
           "sport": "cs2",
           "league": "RES Showdown - South America season 5 2027 - Playoffs",
           "stage": "Quarterfinal 4",
           "home": "paiN",
-          "away": "tt",
+          "away": "Telas",
           "homeLogo": null,
           "awayLogo": null,
           "start": "2027-01-03T00:00:00Z",
@@ -3719,17 +3713,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1903159@esport-ics",
+          "id": "cs2:pandascore-match-1900153@esport-ics",
           "sport": "cs2",
-          "league": "European Pro League - Regular season 8 2026 - Group D",
-          "stage": "Elimination match",
-          "home": "PSN.A",
-          "away": "TBD",
-          "homeLogo": "assets/team-logos/cs2-passion-academy.png",
+          "league": "RES Showdown - South America season 5 2027 - Playoffs",
+          "stage": "Stage TBD",
+          "home": "paiN",
+          "away": "tt",
+          "homeLogo": null,
           "awayLogo": null,
-          "start": "2027-01-07T09:00:00Z",
+          "start": "2027-01-03T00:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/passion-academy.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/pain.ics",
           "timeZone": "UTC"
         },
         {
@@ -3744,6 +3738,20 @@
           "start": "2027-01-05T14:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/prestige-academy.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1904252@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - South America season 5 2027 - Playoffs",
+          "stage": "Quarterfinal 2",
+          "home": "SHIN",
+          "away": "tt",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2027-01-02T18:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/shinden.ics",
           "timeZone": "UTC"
         },
         {
@@ -3775,20 +3783,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1903158@esport-ics",
-          "sport": "cs2",
-          "league": "European Pro League - Regular season 8 2026 - Group D",
-          "stage": "Winners match",
-          "home": "TBD",
-          "away": "South Park",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2027-01-07T11:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/south-park.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1900164@esport-ics",
           "sport": "cs2",
           "league": "Asian Champions League - Challenger season 1 2027 - Playoffs",
@@ -3815,24 +3809,10 @@
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/wimok.ics",
           "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1903126@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
-          "stage": "Quarterfinal 1",
-          "home": "PCIFIC",
-          "away": "TBD",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2027-01-03T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/wraith-pcific.ics",
-          "timeZone": "UTC"
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-29T12:42:55.623Z",
+      "lastAttemptAt": "2026-12-29T21:16:55.159Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3843,7 +3823,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-29T12:42:55.623Z",
+      "updatedAt": "2026-12-29T21:16:55.159Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4295,7 +4275,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-29T12:42:55.623Z",
+      "lastAttemptAt": "2026-12-29T21:16:55.159Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4306,7 +4286,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-29T12:42:55.623Z",
+      "updatedAt": "2026-12-29T21:16:55.159Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50693,7 +50673,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-29T12:42:55.623Z",
+      "lastAttemptAt": "2026-12-29T21:16:55.159Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
