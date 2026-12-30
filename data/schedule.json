@@ -3,88 +3,8 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-30T11:57:57.002Z",
+      "updatedAt": "2026-12-30T19:40:17.526Z",
       "matches": [
-        {
-          "id": "openfootball:8e2428768dcac00f41759551",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 18",
-          "season": "2026/27",
-          "home": "Fulham FC",
-          "away": "Arsenal FC",
-          "homeLogo": "assets/team-logos/fulham.png",
-          "awayLogo": "assets/team-logos/arsenal.png",
-          "start": "2026-12-30T19:30:00.000Z",
-          "sourceDate": "2026-12-30",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
-        {
-          "id": "openfootball:77a2ef4d7d47add3132d94ad",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 18",
-          "season": "2026/27",
-          "home": "Coventry City FC",
-          "away": "Brentford FC",
-          "homeLogo": "assets/team-logos/coventry-city.png",
-          "awayLogo": "assets/team-logos/brentford.png",
-          "start": "2026-12-30T19:30:00.000Z",
-          "sourceDate": "2026-12-30",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
-        {
-          "id": "openfootball:3fdaff7994f1c3f7b21fa423",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 18",
-          "season": "2026/27",
-          "home": "Newcastle United FC",
-          "away": "Nottingham Forest FC",
-          "homeLogo": "assets/team-logos/newcastle-united.png",
-          "awayLogo": "assets/team-logos/nottingham-forest.png",
-          "start": "2026-12-30T19:30:00.000Z",
-          "sourceDate": "2026-12-30",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
-        {
-          "id": "openfootball:d29e4061a5b5543407d4b0bc",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 18",
-          "season": "2026/27",
-          "home": "Manchester United FC",
-          "away": "Sunderland AFC",
-          "homeLogo": "assets/team-logos/manchester-united.png",
-          "awayLogo": "assets/team-logos/sunderland.png",
-          "start": "2026-12-30T19:30:00.000Z",
-          "sourceDate": "2026-12-30",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
-        {
-          "id": "openfootball:e8c0d56d096e41f5d5726090",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 18",
-          "season": "2026/27",
-          "home": "Crystal Palace FC",
-          "away": "AFC Bournemouth",
-          "homeLogo": "assets/team-logos/crystal-palace.png",
-          "awayLogo": "assets/team-logos/bournemouth.png",
-          "start": "2026-12-30T19:30:00.000Z",
-          "sourceDate": "2026-12-30",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
         {
           "id": "openfootball:301c129d7d4f90b0a2363f1d",
           "sport": "football",
@@ -3321,7 +3241,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
+      "lastAttemptAt": "2026-12-30T19:40:17.526Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3330,11 +3250,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-30T11:57:57.002Z",
+      "updatedAt": "2026-12-30T19:40:17.526Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
+      "lastAttemptAt": "2026-12-30T19:40:17.526Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2026-12-30T05:59:16.001Z",
@@ -3346,7 +3266,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-30T11:57:57.002Z",
+      "updatedAt": "2026-12-30T19:40:17.526Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1900135@esport-ics",
@@ -3615,20 +3535,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1903125@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
-          "stage": "Round 1 match 8",
-          "home": "OldMix",
-          "away": "TheChampionGG",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-30T16:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/oldmix.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1903159@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Regular season 8 2026 - Group D",
@@ -3668,6 +3574,20 @@
           "start": "2027-01-03T00:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/pain.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1903129@esport-ics",
+          "sport": "cs2",
+          "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
+          "stage": "Quarterfinal 3",
+          "home": "TOOBISIE",
+          "away": "PSN.A",
+          "homeLogo": null,
+          "awayLogo": "assets/team-logos/cs2-passion-academy.png",
+          "start": "2027-01-03T14:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/passion-academy.ics",
           "timeZone": "UTC"
         },
         {
@@ -3713,20 +3633,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1903124@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
-          "stage": "Round 1 match 7",
-          "home": "South Park",
-          "away": "WIMOK",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-30T14:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/south-park.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1900164@esport-ics",
           "sport": "cs2",
           "league": "Asian Champions League - Challenger season 1 2027 - Playoffs",
@@ -3756,7 +3662,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
+      "lastAttemptAt": "2026-12-30T19:40:17.526Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3767,7 +3673,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-30T11:57:57.002Z",
+      "updatedAt": "2026-12-30T19:40:17.526Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4219,7 +4125,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
+      "lastAttemptAt": "2026-12-30T19:40:17.526Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4230,7 +4136,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-30T11:57:57.002Z",
+      "updatedAt": "2026-12-30T19:40:17.526Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50617,7 +50523,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
+      "lastAttemptAt": "2026-12-30T19:40:17.526Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
