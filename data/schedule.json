@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-30T02:45:40.351Z",
+      "updatedAt": "2026-12-30T11:57:57.002Z",
       "matches": [
         {
           "id": "openfootball:8e2428768dcac00f41759551",
@@ -3321,7 +3321,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-30T02:45:40.351Z",
+      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3330,15 +3330,15 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-30T02:45:40.351Z",
+      "updatedAt": "2026-12-30T11:57:57.002Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-30T02:45:40.351Z",
+      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
       "error": null,
       "availability": "empty",
-      "upstreamLastModified": "2026-12-29T06:55:24.931Z",
-      "upstreamGeneratedAt": "2026-12-29T06:55:24.931Z",
+      "upstreamLastModified": "2026-12-30T05:59:16.001Z",
+      "upstreamGeneratedAt": "2026-12-30T05:59:16.001Z",
       "coverageNote": null
     },
     "cs2": {
@@ -3346,7 +3346,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-30T02:45:40.351Z",
+      "updatedAt": "2026-12-30T11:57:57.002Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1900135@esport-ics",
@@ -3360,20 +3360,6 @@
           "start": "2027-01-02T10:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/1113.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1865903@esport-ics",
-          "sport": "cs2",
-          "league": "VOID Masters - 2026 - Playoffs",
-          "stage": "Grand Final",
-          "home": "5S",
-          "away": "TBD",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-30T05:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/5star.ics",
           "timeZone": "UTC"
         },
         {
@@ -3416,20 +3402,6 @@
           "start": "2027-01-06T11:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/bad-beavers.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1903121@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
-          "stage": "Round 1 match 5",
-          "home": "TOOBISIE",
-          "away": "BALU TEAM",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2026-12-30T09:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/balu-team.ics",
           "timeZone": "UTC"
         },
         {
@@ -3545,20 +3517,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1903123@esport-ics",
-          "sport": "cs2",
-          "league": "United21 - Christmas Cup season 2 2026 - Playoffs",
-          "stage": "Round 1 match 6",
-          "home": "PSN.A",
-          "away": "HDC LAB",
-          "homeLogo": "assets/team-logos/cs2-passion-academy.png",
-          "awayLogo": null,
-          "start": "2026-12-30T11:30:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/hdc-lab.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1900152@esport-ics",
           "sport": "cs2",
           "league": "RES Showdown - South America season 5 2027 - Playoffs",
@@ -3626,20 +3584,6 @@
           "start": "2027-01-02T19:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/luntiki.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1865902@esport-ics",
-          "sport": "cs2",
-          "league": "VOID Masters - 2026 - Playoffs",
-          "stage": "Lower Bracket Final",
-          "home": "LVG",
-          "away": "WXM",
-          "homeLogo": "assets/team-logos/cs2-lynn-vision.png",
-          "awayLogo": null,
-          "start": "2026-12-30T03:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/lynn-vision.ics",
           "timeZone": "UTC"
         },
         {
@@ -3812,7 +3756,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-30T02:45:40.351Z",
+      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3823,7 +3767,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-30T02:45:40.351Z",
+      "updatedAt": "2026-12-30T11:57:57.002Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4275,7 +4219,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-30T02:45:40.351Z",
+      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4286,7 +4230,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-30T02:45:40.351Z",
+      "updatedAt": "2026-12-30T11:57:57.002Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50673,7 +50617,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-30T02:45:40.351Z",
+      "lastAttemptAt": "2026-12-30T11:57:57.002Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
