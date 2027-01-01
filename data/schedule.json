@@ -3,24 +3,8 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2027-01-01T16:46:44.854Z",
+      "updatedAt": "2027-01-01T23:48:51.999Z",
       "matches": [
-        {
-          "id": "openfootball:4f04e01b7e680da67cbdd942",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 19",
-          "season": "2026/27",
-          "home": "Leeds United FC",
-          "away": "Everton FC",
-          "homeLogo": "assets/team-logos/leeds-united.png",
-          "awayLogo": "assets/team-logos/everton.png",
-          "start": "2027-01-01T20:00:00.000Z",
-          "sourceDate": "2027-01-01",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
         {
           "id": "openfootball:dbef17aef456776f6e853e00",
           "sport": "football",
@@ -3209,7 +3193,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2027-01-01T16:46:44.854Z",
+      "lastAttemptAt": "2027-01-01T23:48:51.999Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3218,11 +3202,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2027-01-01T16:46:44.854Z",
+      "updatedAt": "2027-01-01T23:48:51.999Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2027-01-01T16:46:44.854Z",
+      "lastAttemptAt": "2027-01-01T23:48:51.999Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2027-01-01T06:31:23.917Z",
@@ -3234,7 +3218,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2027-01-01T16:46:44.854Z",
+      "updatedAt": "2027-01-01T23:48:51.999Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1900135@esport-ics",
@@ -3644,7 +3628,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2027-01-01T16:46:44.854Z",
+      "lastAttemptAt": "2027-01-01T23:48:51.999Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3655,7 +3639,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2027-01-01T16:46:44.854Z",
+      "updatedAt": "2027-01-01T23:48:51.999Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4443,7 +4427,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2027-01-01T16:46:44.854Z",
+      "lastAttemptAt": "2027-01-01T23:48:51.999Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4454,7 +4438,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2027-01-01T16:46:44.854Z",
+      "updatedAt": "2027-01-01T23:48:51.999Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50841,7 +50825,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2027-01-01T16:46:44.854Z",
+      "lastAttemptAt": "2027-01-01T23:48:51.999Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
