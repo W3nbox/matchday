@@ -3,7 +3,7 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2026-12-31T23:41:33.300Z",
+      "updatedAt": "2027-01-01T07:08:30.123Z",
       "matches": [
         {
           "id": "openfootball:4f04e01b7e680da67cbdd942",
@@ -3209,7 +3209,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-31T23:41:33.300Z",
+      "lastAttemptAt": "2027-01-01T07:08:30.123Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3218,15 +3218,15 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2026-12-31T23:41:33.300Z",
+      "updatedAt": "2027-01-01T07:08:30.123Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2026-12-31T23:41:33.300Z",
+      "lastAttemptAt": "2027-01-01T07:08:30.123Z",
       "error": null,
       "availability": "empty",
-      "upstreamLastModified": "2026-12-31T05:59:55.841Z",
-      "upstreamGeneratedAt": "2026-12-31T05:59:55.841Z",
+      "upstreamLastModified": "2027-01-01T06:31:23.917Z",
+      "upstreamGeneratedAt": "2027-01-01T06:31:23.917Z",
       "coverageNote": null
     },
     "cs2": {
@@ -3234,7 +3234,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-31T23:41:33.300Z",
+      "updatedAt": "2027-01-01T07:08:30.123Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1900135@esport-ics",
@@ -3644,7 +3644,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-31T23:41:33.300Z",
+      "lastAttemptAt": "2027-01-01T07:08:30.123Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3655,7 +3655,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2026-12-31T23:41:33.300Z",
+      "updatedAt": "2027-01-01T07:08:30.123Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4443,7 +4443,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2026-12-31T23:41:33.300Z",
+      "lastAttemptAt": "2027-01-01T07:08:30.123Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4454,7 +4454,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2026-12-31T23:41:33.300Z",
+      "updatedAt": "2027-01-01T07:08:30.123Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50841,7 +50841,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2026-12-31T23:41:33.300Z",
+      "lastAttemptAt": "2027-01-01T07:08:30.123Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
