@@ -3,24 +3,8 @@
     "football": {
       "name": "openfootball · Premier League (community data)",
       "status": "ok",
-      "updatedAt": "2027-01-02T15:26:21.398Z",
+      "updatedAt": "2027-01-02T20:50:07.386Z",
       "matches": [
-        {
-          "id": "openfootball:a5ee9481d5322d3a1822bede",
-          "sport": "football",
-          "league": "Premier League",
-          "stage": "Matchday 19",
-          "season": "2026/27",
-          "home": "AFC Bournemouth",
-          "away": "Aston Villa FC",
-          "homeLogo": "assets/team-logos/bournemouth.png",
-          "awayLogo": "assets/team-logos/aston-villa.png",
-          "start": "2027-01-02T17:30:00.000Z",
-          "sourceDate": "2027-01-02",
-          "status": "Scheduled",
-          "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
-          "timeZone": "Europe/London"
-        },
         {
           "id": "openfootball:662ab29a019914a79fb530fc",
           "sport": "football",
@@ -3097,7 +3081,7 @@
       "sport": "football",
       "sourceUrl": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
       "availability": "scheduled",
-      "lastAttemptAt": "2027-01-02T15:26:21.398Z",
+      "lastAttemptAt": "2027-01-02T20:50:07.386Z",
       "upstreamLastModified": null,
       "error": null,
       "upstreamGeneratedAt": null,
@@ -3106,11 +3090,11 @@
     "lol": {
       "name": "zlypher/lol-events · LPL / Worlds",
       "status": "ok",
-      "updatedAt": "2027-01-02T15:26:21.398Z",
+      "updatedAt": "2027-01-02T20:50:07.386Z",
       "matches": [],
       "sport": "lol",
       "sourceUrl": "https://raw.githubusercontent.com/zlypher/lol-events/main/data/matches.json",
-      "lastAttemptAt": "2027-01-02T15:26:21.398Z",
+      "lastAttemptAt": "2027-01-02T20:50:07.386Z",
       "error": null,
       "availability": "empty",
       "upstreamLastModified": "2027-01-02T05:51:51.829Z",
@@ -3122,7 +3106,7 @@
       "sport": "cs2",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2027-01-02T15:26:21.398Z",
+      "updatedAt": "2027-01-02T20:50:07.386Z",
       "matches": [
         {
           "id": "cs2:pandascore-match-1900165@esport-ics",
@@ -3164,6 +3148,20 @@
           "start": "2027-01-06T11:30:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/bad-beavers.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900139@esport-ics",
+          "sport": "cs2",
+          "league": "RES Showdown - Europe season 5 2027 - Playoffs",
+          "stage": "Semifinal 1",
+          "home": "BIG",
+          "away": "KOI",
+          "homeLogo": "assets/team-logos/big.svg",
+          "awayLogo": null,
+          "start": "2027-01-03T14:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/big.ics",
           "timeZone": "UTC"
         },
         {
@@ -3209,15 +3207,15 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1900137@esport-ics",
+          "id": "cs2:pandascore-match-1900140@esport-ics",
           "sport": "cs2",
           "league": "RES Showdown - Europe season 5 2027 - Playoffs",
-          "stage": "Quarterfinal 3",
+          "stage": "Semifinal 2",
           "home": "FNC",
-          "away": "JS",
+          "away": "TBD",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2027-01-02T16:00:00Z",
+          "start": "2027-01-03T17:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/fnatic.ics",
           "timeZone": "UTC"
@@ -3293,20 +3291,6 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1900138@esport-ics",
-          "sport": "cs2",
-          "league": "RES Showdown - Europe season 5 2027 - Playoffs",
-          "stage": "Quarterfinal 4",
-          "home": "VP",
-          "away": "LUN",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2027-01-02T19:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/luntiki.ics",
-          "timeZone": "UTC"
-        },
-        {
           "id": "cs2:pandascore-match-1903154@esport-ics",
           "sport": "cs2",
           "league": "European Pro League - Regular season 8 2026 - Group C",
@@ -3318,6 +3302,34 @@
           "start": "2027-01-06T09:00:00Z",
           "status": "Scheduled",
           "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/mix5.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900166@esport-ics",
+          "sport": "cs2",
+          "league": "Asian Champions League - Challenger season 1 2027 - Playoffs",
+          "stage": "Semifinal 2",
+          "home": "TYLOO",
+          "away": "MSTAR",
+          "homeLogo": null,
+          "awayLogo": null,
+          "start": "2027-01-03T09:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/morningstar.ics",
+          "timeZone": "UTC"
+        },
+        {
+          "id": "cs2:pandascore-match-1900178@esport-ics",
+          "sport": "cs2",
+          "league": "BLAST Bounty - North American Qualifier season 1 2027 - Playoffs",
+          "stage": "Quarterfinal 3",
+          "home": "WC",
+          "away": "N6",
+          "homeLogo": "assets/team-logos/cs2-wildcard.png",
+          "awayLogo": null,
+          "start": "2027-01-02T23:00:00Z",
+          "status": "Scheduled",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/n6-esports.ics",
           "timeZone": "UTC"
         },
         {
@@ -3391,31 +3403,17 @@
           "timeZone": "UTC"
         },
         {
-          "id": "cs2:pandascore-match-1904252@esport-ics",
+          "id": "cs2:pandascore-match-1900179@esport-ics",
           "sport": "cs2",
-          "league": "RES Showdown - South America season 5 2027 - Playoffs",
-          "stage": "Quarterfinal 2",
-          "home": "SHIN",
-          "away": "tt",
+          "league": "BLAST Bounty - North American Qualifier season 1 2027 - Playoffs",
+          "stage": "Quarterfinal 4",
+          "home": "WaR",
+          "away": "REGAIN",
           "homeLogo": null,
           "awayLogo": null,
-          "start": "2027-01-02T18:00:00Z",
+          "start": "2027-01-03T02:00:00Z",
           "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/shinden.ics",
-          "timeZone": "UTC"
-        },
-        {
-          "id": "cs2:pandascore-match-1900151@esport-ics",
-          "sport": "cs2",
-          "league": "RES Showdown - South America season 5 2027 - Playoffs",
-          "stage": "Quarterfinal 2",
-          "home": "SHIN",
-          "away": "TdP",
-          "homeLogo": null,
-          "awayLogo": null,
-          "start": "2027-01-02T18:00:00Z",
-          "status": "Scheduled",
-          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/shinden.ics",
+          "sourceUrl": "https://github.com/snutij/esport_ics/blob/main/ics/counter_strike/regain.ics",
           "timeZone": "UTC"
         },
         {
@@ -3448,7 +3446,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2027-01-02T15:26:21.398Z",
+      "lastAttemptAt": "2027-01-02T20:50:07.386Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -3459,7 +3457,7 @@
       "sport": "valorant",
       "sourceUrl": "https://github.com/snutij/esport_ics",
       "status": "ok",
-      "updatedAt": "2027-01-02T15:26:21.398Z",
+      "updatedAt": "2027-01-02T20:50:07.386Z",
       "matches": [
         {
           "id": "valorant:pandascore-match-1885099@esport-ics",
@@ -4247,7 +4245,7 @@
         }
       ],
       "availability": "scheduled",
-      "lastAttemptAt": "2027-01-02T15:26:21.398Z",
+      "lastAttemptAt": "2027-01-02T20:50:07.386Z",
       "upstreamLastModified": null,
       "upstreamGeneratedAt": null,
       "error": null,
@@ -4258,7 +4256,7 @@
       "sport": "baseball",
       "sourceUrl": "https://www.mlb.com/schedule",
       "status": "ok",
-      "updatedAt": "2027-01-02T15:26:21.398Z",
+      "updatedAt": "2027-01-02T20:50:07.386Z",
       "matches": [
         {
           "id": "mlb:868573",
@@ -50645,7 +50643,7 @@
           "timeZone": "UTC"
         }
       ],
-      "lastAttemptAt": "2027-01-02T15:26:21.398Z",
+      "lastAttemptAt": "2027-01-02T20:50:07.386Z",
       "error": null,
       "availability": "scheduled",
       "upstreamLastModified": null,
